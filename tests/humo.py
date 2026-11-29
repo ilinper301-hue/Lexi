@@ -191,20 +191,20 @@ try:
                 if 'Lucía' in pg.inner_text('.hoja') or 'Lexi' in pg.inner_text('.hoja'): fallos.append(f'{et}: la hoja lleva nombres o menciona Lexi')
                 pg.click('button[aria-label="Atrás"]'); pg.wait_for_selector('text=Zona del tutor')
                 # «Cómo va la clase» (RE1-RE3): se ve desde el perfil de la clase y se vuelve
-                pg.click('.fila-t:has-text("1.º A")'); pg.click('button:text-is("Cómo va la clase")'); pg.wait_for_selector('.hoja.resumen'); revisa('6resumen')
+                pg.click('.fila-t:has-text("1.º A")'); pg.click('.fila-t:has-text("Cómo va la clase")'); pg.wait_for_selector('.hoja.resumen'); revisa('6resumen')
                 if '1.º A' not in pg.inner_text('.resumen') or 'La conocemos' not in pg.inner_text('.resumen'): fallos.append(f'{et}: el resumen no dice la clase ni los pasos')
-                pg.click('button[aria-label="Atrás"]'); pg.wait_for_selector('#nom'); pg.click('button[aria-label="Atrás"]'); pg.wait_for_selector('text=Zona del tutor')
+                pg.click('button[aria-label="Atrás"]'); pg.wait_for_selector('#nom'); pg.click('.tz-volver'); pg.wait_for_selector('text=Zona del tutor')
                 txt = pg.inner_text('main')
                 if 'Lucía' not in txt or '1.º A' not in txt: fallos.append(f'{et}: faltan perfiles en el tutor')
                 # renombrar y cambiar animal
-                pg.click('.fila-t:has-text("Lucía")'); pg.wait_for_selector('#nom'); pg.fill('#nom', '  '); pg.click('text=Guardar nombre')
+                pg.click('.fila-t:has-text("Lucía")'); pg.wait_for_selector('#nom'); pg.fill('#nom', '  '); pg.click('button:text-is("Guardar")')
                 if 'Escribe un nombre' not in pg.inner_text('#err'): fallos.append(f'{et}: renombrar a vacío debía avisar')
-                pg.fill('#nom', 'Lucía M'); pg.click('text=Guardar nombre'); pg.wait_for_selector('.toast')
+                pg.fill('#nom', 'Lucía M'); pg.click('button:text-is("Guardar")'); pg.wait_for_selector('.toast')
                 pg.click('button[aria-label="Animal 6"]')
-                if '🐙' not in pg.inner_text('.casa-cab'): fallos.append(f'{et}: no cambió el animal')
+                if '🐙' not in pg.inner_text('.tz-cab'): fallos.append(f'{et}: no cambió el animal')
                 revisa('7perfil')
                 # copia de seguridad
-                pg.click('button[aria-label="Atrás"]')
+                pg.click('.tz-volver')
                 with pg.expect_download() as d: pg.click('text=Guardar copia de seguridad')
                 ruta = f'/tmp/copia-{tema}-{w}.json'; d.value.save_as(ruta)
                 import json

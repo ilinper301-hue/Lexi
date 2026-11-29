@@ -33,36 +33,48 @@ function pinTecla(t) {
 }
 
 const fila = (icono, t, sub, fn) => `<button class="fila-t" onclick="${fn}">${ico(icono, 22)}<span class="tx2"><b>${t}</b>${sub ? `<small>${sub}</small>` : ''}</span>${ico('chev', 18)}</button>`;
+/* Diseño de la zona del tutor (29-11-2026, modelo de Iván): cabecera con avatar, secciones con etiqueta en
+   mayúsculas, grupos de filas con separadores, control a la derecha y nota debajo; dos columnas en pantalla ancha. */
+const seccion = (et, cuerpo, nota = '') => `<section class="tz-sec"><h2 class="tz-et">${et}</h2><div class="grupo">${cuerpo}</div>${nota ? `<p class="tz-nota">${nota}</p>` : ''}</section>`;
+const ajuste = (icono, t, sub, ctl) => `<div class="fila-t fija">${ico(icono, 22)}<span class="tx2"><b>${t}</b>${sub ? `<small>${sub}</small>` : ''}</span>${ctl}</div>`;
+const seg = (ops, act, fn) => `<div class="seg" role="group">${ops.map(([v, txt]) => `<button class="${v === act ? 'on' : ''}" onclick="${fn}(${JSON.stringify(v)})" aria-pressed="${v === act}">${txt}</button>`).join('')}</div>`;
+function salirTZ() { TZ.sub = ''; TZ.borrar = ''; go(perfilAct() ? 'casa' : 'inicio'); }
+const cabTZ = (av, titulo, sub, ficha = false) => `<div class="tz-top"><button class="tz-volver" onclick="${ficha ? 'atras()' : 'salirTZ()'}">← ${ficha ? 'Zona del tutor' : 'Inicio'}</button><button class="rnd" onclick="salirTZ()" aria-label="Salir de la zona del tutor">${ico('x', 22)}</button></div>
+  <div class="tz-cab">${av}<div><h1 class="h-t">${titulo}</h1><p class="mu">${sub}</p></div></div>`;
 SC.tz = function () {
   if (TZ.sub.startsWith('p:')) { const p = EST.perfiles.find(x => x.id === TZ.sub.slice(2)); if (p) return vistaPerfilTZ(p); TZ.sub = ''; }
   const fila_p = p => `<button class="fila-t" onclick="TZ.sub='p:${p.id}';TZ.borrar='';ERR='';pintar()">${avatarHTML(p)}<span class="tx2"><b>${esc(p.n)}</b><small>${p.t === 'doc' ? 'Clase' : 'Niño o niña'}${p.id === EST.act ? ' · activo' : ''}</small></span>${ico('chev', 18)}</button>`;
-  const doc = perfilesDe('doc'), fam = perfilesDe('fam');
-  return `<main class="pantalla tutor"><h1 class="h-t">Zona del tutor</h1>
+  const doc = perfilesDe('doc'), fam = perfilesDe('fam'), act = perfilAct();
+  const n = (k, a, b) => `${k} ${k === 1 ? a : b}`;
+  const vacio = t => `<p class="fila-t vacia mu">${t}</p>`;
+  return `<main class="pantalla tutor tzp">${cabTZ(act ? avatarHTML(act) : `<span class="av doc" aria-hidden="true">${ico('lock', 22)}</span>`, 'Zona del tutor', `${n(doc.length, 'clase', 'clases')} · ${n(fam.length, 'niño o niña', 'niños y niñas')}`)}
   ${EST.bloq ? '<p class="aviso">Estos datos son de una versión más nueva de Lexi: no se modifican desde aquí.</p>' : ''}
-  <h2 class="h-s">Clases</h2><div class="lista">${doc.length ? doc.map(fila_p).join('') : '<p class="mu">Aún no hay clases.</p>'}</div>
-  <h2 class="h-s">Niños y niñas</h2><div class="lista">${fam.length ? fam.map(fila_p).join('') : '<p class="mu">Aún no hay niños.</p>'}</div>
-  <h2 class="h-s">Sesión «Hoy»</h2><div class="tarjeta"><b>Palabras nuevas por sesión</b>
-  <div class="dos"><button class="btn${EST.ajustes.nuevas === 1 ? '' : ' sec'}" onclick="nuevasTZ(1)" aria-pressed="${EST.ajustes.nuevas === 1}">1</button><button class="btn${EST.ajustes.nuevas === 1 ? ' sec' : ''}" onclick="nuevasTZ(2)" aria-pressed="${EST.ajustes.nuevas !== 1}">2</button></div>
-  <p class="mu pq">Nunca más de 6 palabras nuevas por semana. Con sesión todos los días van bien 2; con 3 o 4 sesiones a la semana conviene 1.</p></div>
-  <div class="tarjeta"><b>«¿Alguien ha encontrado alguna de nuestras palabras?» al empezar «Hoy»</b>
-  <div class="dos"><button class="btn${EST.ajustes.preg ? '' : ' sec'}" onclick="pregTZ(true)" aria-pressed="${EST.ajustes.preg}">Sí</button><button class="btn${EST.ajustes.preg ? ' sec' : ''}" onclick="pregTZ(false)" aria-pressed="${!EST.ajustes.preg}">No</button></div></div>
-  <h2 class="h-s">Aula</h2><div class="lista">${fila('grad', 'Modo Docente', 'Todo abierto, sin guardar: para explicar', "entrarDocente()")}${fila('download', 'Imprimir tarjetas', 'Para el muro de la clase: grandes o pequeñas', "go('tarj')")}${fila('download', 'Hoja para las familias', 'Las palabras de la semana, para imprimir o guardar en PDF', "go('hoja')")}</div>
-  <p class="mu pq">${TEXTO_ATAJOS}</p>
+  <div class="tz-grid"><div class="tz-col">
+  ${seccion('Clases', doc.length ? doc.map(fila_p).join('') : vacio('Aún no hay clases.'))}
+  ${seccion('Niños y niñas', fam.length ? fam.map(fila_p).join('') : vacio('Aún no hay niños.'))}
+  ${seccion('Aula', fila('grad', 'Modo Docente', 'Todo abierto, sin guardar: para explicar', "entrarDocente()") + fila('download', 'Imprimir tarjetas', 'Para el muro de la clase: grandes o pequeñas', "go('tarj')") + fila('download', 'Hoja para las familias', 'Las palabras de la semana, para imprimir o guardar en PDF', "go('hoja')"), TEXTO_ATAJOS)}
+  </div><div class="tz-col">
+  ${seccion('Sesión «Hoy»', ajuste('book', 'Palabras nuevas por sesión', '', seg([[1, '1'], [2, '2']], EST.ajustes.nuevas === 1 ? 1 : 2, 'nuevasTZ'))
+    + ajuste('spark', '¿La hemos encontrado?', 'Preguntarlo al empezar «Hoy»', seg([[true, 'Sí'], [false, 'No']], !!EST.ajustes.preg, 'pregTZ')),
+    'Nunca más de 6 palabras nuevas por semana. Con sesión todos los días van bien 2; con 3 o 4 sesiones a la semana conviene 1.')}
   ${typeof accSec === 'function' ? accSec() : ''}
-  <h2 class="h-s">Datos</h2><div class="lista">${fila('download', 'Guardar copia de seguridad', 'Archivo con clases, niños y PIN', 'exportar()')}${botonArchivo('Restaurar copia')}${fila('key', 'Cambiar PIN', '', "TZ.fase='nuevo';TZ.pin='';go('pin')")}</div>
-  <button class="btn sec" onclick="go('inicio')">Salir de la zona del tutor</button></main>`;
+  ${seccion('Datos', fila('download', 'Guardar copia de seguridad', 'Archivo con clases, niños y PIN', 'exportar()') + botonArchivo('Restaurar copia') + fila('key', 'Cambiar PIN', '', "TZ.fase='nuevo';TZ.pin='';go('pin')"))}
+  </div></div></main>`;
 };
 function vistaPerfilTZ(p) {
-  const T = TXT[p.t];
-  return `<main class="pantalla tutor"><div class="casa-cab">${avatarHTML(p)}<h1 class="h-t" style="margin:0">${esc(p.n)}</h1></div>
-  <form class="tarjeta" onsubmit="renombrarTZ(event,'${p.id}')" novalidate><h2 class="h-s">Nombre</h2>
-  <input id="nom" class="campo" maxlength="20" autocomplete="off" value="${esc(NUEVO_NOM || p.n)}" aria-label="Nombre" oninput="NUEVO_NOM=this.value;ERR=''">
-  <p class="error" id="err" role="alert">${esc(ERR)}</p><button class="btn" type="submit">Guardar nombre</button></form>
-  ${p.t === 'fam' ? `<div class="tarjeta"><h2 class="h-s">Animal</h2>${elegirAnimal(p.av, `animalTZ`)}</div>` : ''}
-  <div class="tarjeta"><button class="btn sec" onclick="abrirResumen('${p.id}')">${p.t === 'doc' ? 'Cómo va la clase' : 'Cómo va'}</button></div>
-  <div class="tarjeta">${TZ.borrar === p.id
-    ? `<p><b>¿Borrar «${esc(p.n)}»?</b> Se pierde todo lo suyo y no se puede deshacer.${conSesion() ? ' Se borrará también de tu cuenta y de tus otros dispositivos.' : ''} Puedes guardar antes una copia de seguridad.</p><div class="dos"><button class="btn peligro" onclick="borrarTZ('${p.id}')">Sí, borrar</button><button class="btn sec" onclick="TZ.borrar='';pintar()">No</button></div>`
-    : `<button class="btn peligro sec" onclick="TZ.borrar='${p.id}';pintar()">${ico('trash', 20)} Borrar ${p.t === 'doc' ? 'esta clase' : 'este perfil'}</button>`}</div></main>`;
+  const cambia = p.t === 'doc' ? 'Cambiar de clase' : 'Cambiar de niño';
+  return `<main class="pantalla tutor tzp">${cabTZ(avatarHTML(p), esc(p.n), `Zona del tutor · <button class="enlace-tz" onclick="TZ.sub='';TZ.borrar='';ERR='';NUEVO_NOM='';pintar()">${cambia}</button>`, true)}
+  <div class="tz-grid"><div class="tz-col">
+  <section class="tz-sec"><h2 class="tz-et">${p.t === 'doc' ? 'Clase' : 'Niño o niña'}</h2><form class="grupo" onsubmit="renombrarTZ(event,'${p.id}')" novalidate>
+    <div class="fila-t fija">${ico('edit', 22)}<span class="tx2"><b>Nombre</b></span><input id="nom" class="campo mini" maxlength="20" autocomplete="off" value="${esc(NUEVO_NOM || p.n)}" aria-label="Nombre" oninput="NUEVO_NOM=this.value;ERR=''"><button class="bt-mini" type="submit">Guardar</button></div>
+  </form><p class="error tz-nota" id="err" role="alert">${esc(ERR)}</p></section>
+  ${p.t === 'fam' ? seccion('Animal', `<div class="fila-t fija col">${elegirAnimal(p.av, `animalTZ`)}</div>`) : ''}
+  </div><div class="tz-col">
+  ${seccion('Progreso', `<button class="fila-t" onclick="abrirResumen('${p.id}')">${ico('sprout', 22)}<span class="tx2"><b>${p.t === 'doc' ? 'Cómo va la clase' : 'Cómo va'}</b></span>${ico('chev', 18)}</button>`)}
+  ${seccion('Borrar', TZ.borrar === p.id
+    ? `<div class="fila-t fija col"><p><b>¿Borrar «${esc(p.n)}»?</b> Se pierde todo lo suyo y no se puede deshacer.${conSesion() ? ' Se borrará también de tu cuenta y de tus otros dispositivos.' : ''} Puedes guardar antes una copia de seguridad.</p><div class="dos"><button class="btn peligro" onclick="borrarTZ('${p.id}')">Sí, borrar</button><button class="btn sec" onclick="TZ.borrar='';pintar()">No</button></div></div>`
+    : `<button class="fila-t peligro-t" onclick="TZ.borrar='${p.id}';pintar()">${ico('trash', 22)}<span class="tx2"><b>Borrar ${p.t === 'doc' ? 'esta clase' : 'este perfil'}</b><small>Se pierde todo lo suyo</small></span></button>`)}
+  </div></div></main>`;
 }
 function renombrarTZ(ev, id) {
   ev.preventDefault(); const p = EST.perfiles.find(x => x.id === id); if (!p) return;
@@ -70,7 +82,7 @@ function renombrarTZ(ev, id) {
   if (e) { ERR = e; pintar(); return; }
   renombrarPerfil(id, NUEVO_NOM || p.n); NUEVO_NOM = ''; ERR = ''; pintar(); toast('Nombre guardado');
 }
-function pregTZ(b) { fijarPreg(b); pintar(); toast(b ? 'Hoy preguntará por las palabras encontradas' : 'Hoy no preguntará por las palabras encontradas'); }
+function pregTZ(b) { b = !!b; fijarPreg(b); pintar(); toast(b ? 'Hoy preguntará por las palabras encontradas' : 'Hoy no preguntará por las palabras encontradas'); }
 function nuevasTZ(n) { fijarNuevas(n); pintar(); toast(n === 1 ? '1 palabra nueva por sesión' : '2 palabras nuevas por sesión'); }
 function animalTZ(i) { const id = TZ.sub.slice(2); cambiarAnimal(id, i); pintar(); }
 function borrarTZ(id) { borrarPerfil(id); TZ.sub = ''; TZ.borrar = ''; NUEVO_NOM = ''; pintar(); toast('Perfil borrado'); }

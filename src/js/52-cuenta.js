@@ -194,12 +194,12 @@ function accSec() {
   const er = SYNC.err ? `<p class="error" role="alert">${esc(SYNC.err)}</p>` : '';
   if (!FBU) {
     const volviendo = LSR.get('fb') === '1' && !SYNC.err;
-    return `<div id="acc"><h2 class="h-s">Cuenta</h2><div class="tarjeta">${volviendo ? '<p class="mu pq">Reconectando con tu cuenta de Google… Si no hay internet, se reconectará sola cuando vuelva.</p>' : '<p class="mu pq">Entra con tu cuenta de Google para guardar el progreso en la nube y tenerlo igual en todos tus dispositivos.</p>'}
+    return `<div id="acc" class="tz-sec"><h2 class="tz-et">Cuenta</h2><div class="tarjeta grupo pad">${volviendo ? '<p class="mu pq">Reconectando con tu cuenta de Google… Si no hay internet, se reconectará sola cuando vuelva.</p>' : '<p class="mu pq">Entra con tu cuenta de Google para guardar el progreso en la nube y tenerlo igual en todos tus dispositivos.</p>'}
     <button class="btn ggl" onclick="fbLogin()">${GLG} Entrar con Google</button>${er}</div></div>`;
   }
   const quien = esc(FBU.displayName || FBU.email || 'Cuenta de Google'), inicial = esc(((FBU.displayName || FBU.email || 'G')[0] || 'G').toUpperCase());
   const sale = EST.modo === 'fam' ? 'Se cierra tu sesión de Google en este dispositivo.' : 'Se cierra también en tus otras apps de aula de este dispositivo.';
-  return `<div id="acc"><h2 class="h-s">Cuenta</h2><div class="tarjeta"><div class="casa-cab"><span class="av" style="background:var(--lx-claro)" aria-hidden="true">${inicial}</span><div><b>${quien}</b>${FBU.email && FBU.displayName ? `<br><span class="mu pq">${esc(FBU.email)}</span>` : ''}</div></div>
+  return `<div id="acc" class="tz-sec"><h2 class="tz-et">Cuenta</h2><div class="tarjeta grupo pad"><div class="casa-cab"><span class="av" style="background:var(--lx-claro)" aria-hidden="true">${inicial}</span><div><b>${quien}</b>${FBU.email && FBU.displayName ? `<br><span class="mu pq">${esc(FBU.email)}</span>` : ''}</div></div>
   <p class="mu pq">${SYNC.busy ? 'Sincronizando…' : 'Última sincronización: ' + cuando + '.'} Se sincroniza sola al usar la app y al cerrarla.</p>${SYNC.espera ? `<p class="aviso" role="status">${AVISO_ESPERA[SYNC.espera]}</p>${SYNC.espera === 'primera' && SYNC.primera ? '<button class="btn" onclick="go(\'primera\')">Elegir qué hacer</button>' : ''}` : ''}${er}
   ${SYNC.cerrar ? cerrarHTML(sale) : `<div class="dos"><button class="btn" onclick="syncMano()"${SYNC.busy ? ' disabled' : ''}>Sincronizar ahora</button><button class="btn sec" onclick="cerrarPedir()">Cerrar sesión</button></div>
   <p class="mu pq">${sale} Los datos se guardan de forma privada: solo tu cuenta puede leerlos.</p>`}</div></div>`;
