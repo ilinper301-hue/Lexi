@@ -9,7 +9,7 @@ function mascotaHTML() {
 }
 const avatarHTML = p => p.t === 'fam'
   ? `<span class="av" style="background:${(AVATARES[p.av] || AVATARES[0])[1]}" aria-hidden="true">${(AVATARES[p.av] || AVATARES[0])[0]}</span>`
-  : '<span class="av" style="background:var(--lx-claro)" aria-hidden="true">📚</span>';
+  : `<span class="av doc" aria-hidden="true">${esc(p.n.replace(/[ºª.\s]/g, '').slice(0, 3).toUpperCase())}</span>`;
 const elegirAnimal = (sel, fn = 'animalNuevo') => `<div class="animales" role="group" aria-label="Elige un animal">${AVATARES.map(([e, c], i) =>
   `<button type="button" class="${i === sel ? 'on' : ''}" style="background:${c}" onclick="${fn}(${i})" aria-pressed="${i === sel}" aria-label="Animal ${i + 1}">${e}</button>`).join('')}</div>`;
 
@@ -43,17 +43,20 @@ function cabeceraCasa(p) {
   return `<div class="hd casa-cab"><div class="brand"><img class="logo" src="icons/icon-192.png" alt="" width="42" height="42"><span class="wm">Lexi</span></div>
   <div class="hr">${der}<button class="rnd" onclick="TEMA.alternar();pintar()" aria-label="Cambiar tema">${ico(osc ? 'sun' : 'moon', 22)}</button></div></div>`;
 }
-const tarjeta = (cls, icono, txt, act) => `<button class="lc${cls}" onclick="${act}"><span class="ico">${ico(icono, 28)}</span>${txt}</button>`;
+const tarjeta = (cls, icono, txt, act, sub = '') => `<button class="lc${cls}" onclick="${act}"><span class="ico">${ico(icono, cls.includes('sm') ? 26 : 28)}</span><span class="tt"><b>${txt}</b>${sub ? `<small>${sub}</small>` : ''}</span></button>`;
 SC.casa = function () {
   const p = MODO_DOCENTE ? null : perfilAct();
   if (!MODO_DOCENTE && !p) { PANT = 'inicio'; return SC.inicio(); }
   const saludo = MODO_DOCENTE ? '¡Modo Docente!' : `¡Hola, ${esc(p.n)}!`;
   const frase = MODO_DOCENTE ? 'Todo abierto y sin guardar' : '¿Aprendemos palabras?';
+  const hecha = p && p.ses === hoy(), cambia = p && p.t === 'doc' ? 'Cambiar de clase' : 'Cambiar de niño';
   return `<main class="casa infantil">${cabeceraCasa(p)}
-  <div class="greet">${mascota(132)}<div><h1 class="hi">${saludo}</h1><p>${frase}</p></div></div>
-  <div class="home-grid">${tarjeta(' hero', 'play', p && p.ses === hoy() ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()')}
-  ${tarjeta('', 'book', `Palabras de la semana ${SEMANA_ACT}`, "go('semana')")}${tarjeta('', 'sprout', tituloMuro(), 'abrirMuro()')}${tarjeta('', 'flower', tituloJardines(), "go('jardines')")}</div>
-  <div class="duo"><button class="hc" onclick="go('explorar')">${ico('compass', 26)}Explorar</button>${MODO_DOCENTE ? '' : `<button class="hc" onclick="go('quien')">${ico('users', 26)}Cambiar ${p.t === 'doc' ? 'de clase' : 'de niño'}</button>`}</div>
+  <div class="casa-cols"><div class="col-i">
+    <div class="greet">${mascota(132)}<div><h1 class="hi">${saludo}</h1><p>${frase}</p></div></div>
+    ${tarjeta(' hero', 'play', hecha ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()', hecha ? 'Ya la hemos hecho' : `Seguimos con la semana ${SEMANA_ACT}`)}</div>
+  <div class="col-d"><div class="home-grid">${tarjeta('', 'book', `Palabras de la semana ${SEMANA_ACT}`, "go('semana')", 'Descubre las palabras nuevas')}${tarjeta('', 'sprout', tituloMuro(), 'abrirMuro()', 'Tu lista de palabras')}</div>
+    <div class="duo">${tarjeta(' sm', 'flower', tituloJardines(), "go('jardines')")}${tarjeta(' sm', 'compass', 'Explorar', "go('explorar')")}</div>
+    ${MODO_DOCENTE ? '' : `<button class="cambia" onclick="go('quien')">${ico('users', 24)}${cambia}</button>`}</div></div>
   <div class="crece">${escalaFila()}</div>
   ${MODO_DOCENTE ? '' : `<button class="tzb" onclick="abrirTutor()" aria-label="Zona del tutor">${ico('lock', 20)}Zona del tutor</button>`}</main>`;
 };

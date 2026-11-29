@@ -24,7 +24,7 @@ try:
                     pg.screenshot(path=f'/tmp/lexi-{tema}-{w}-{que}.png')
                 def hoy_completo(nombre):
                     """Pulsa «Hoy» y recorre la sesión valorando todo «casi todos»; devuelve las partes vistas."""
-                    pg.click('button:text-is("Hoy")'); partes = []
+                    pg.click('.lc.hero'); partes = []
                     for _ in range(80):
                         pg.wait_for_timeout(80)
                         if pg.locator('text=¿Alguien ha encontrado alguna').count(): pg.click('text=Hoy no'); continue # EN1: la primera pantalla de «Hoy»
@@ -54,7 +54,7 @@ try:
                 if len(an) != 4 or an != sorted(an): fallos.append(f'{et}: la escala no crece {an}')
                 revisa('3casa')
                 # Nuestros jardines: vacío (10 huecos con «?») y con 4 avances de muestra (no se guardan)
-                pg.click('button:text-is("Nuestros jardines")'); pg.wait_for_selector('.jar-rejilla'); revisa('3jardines0')
+                pg.click('.lc:has(b:text-is("Nuestros jardines"))'); pg.wait_for_selector('.jar-rejilla'); revisa('3jardines0')
                 if pg.locator('.jar-card.hueco').count() != 10: fallos.append(f'{et}: el jardín vacío debía tener 10 huecos')
                 pg.evaluate("EST.perfiles[0].jar={1:[1,2,3,4]};pintar()"); pg.wait_for_selector('.jar-card:not(.hueco)'); revisa('3jardines4')
                 if pg.locator('.jar-card.hueco').count() != 8 or pg.locator('.jar-card:not(.hueco)').count() != 2: fallos.append(f'{et}: con 4 avances debía haber 2 plantas y 8 huecos')
@@ -105,7 +105,7 @@ try:
                 if 'Hoy · hecha' not in pg.inner_text('main'): fallos.append(f'{et}: falta «Hoy · hecha»')
                 # muro «Nuestras palabras»: ficha de consulta y «Una al azar» (no guardan nada)
                 antes = pg.evaluate("localStorage.getItem('lexi.v1')")
-                pg.click('button:text-is("Nuestras palabras")'); pg.wait_for_selector('.palabras .pal'); revisa('7muro')
+                pg.click('.lc:has(b:text-is("Nuestras palabras"))'); pg.wait_for_selector('.palabras .pal'); revisa('7muro')
                 if 'Ya son' not in pg.inner_text('main'): fallos.append(f'{et}: el muro no dice «Ya son N»')
                 pg.click('.pal >> nth=0'); pg.wait_for_selector('.palabra-g'); revisa('7consulta'); pg.click('button[aria-label="Atrás"]'); pg.wait_for_selector('.palabras .pal')
                 pg.click('button:text-is("Una al azar")'); pg.wait_for_selector('.rotulo'); revisa('7azar'); pg.keyboard.press('Enter'); pg.wait_for_selector('.palabra-g ~ .gr'); pg.keyboard.press('PageDown'); pg.wait_for_selector('.rotulo') # AT2: Ver y Otra con el teclado
@@ -114,7 +114,7 @@ try:
                 # «La hemos encontrado» (paso 5.5): apuntar, deshacer, chispa y ficha; no mueve la escala
                 enc = lambda: pg.evaluate("JSON.parse(localStorage.getItem('lexi.v1')).perfiles.find(p=>p.n==='1.º A').pal")
                 e0 = {k: (v['e'], v['caja'], v['prox']) for k, v in enc().items()}
-                pg.click('button:text-is("Nuestras palabras")'); pg.wait_for_selector('.palabras .pal')
+                pg.click('.lc:has(b:text-is("Nuestras palabras"))'); pg.wait_for_selector('.palabras .pal')
                 pg.click('button:text-is("La hemos encontrado")'); pg.wait_for_selector('.palabras .pal'); revisa('8encpal')
                 pg.click('.pal:has-text("observar")'); pg.wait_for_selector('.enc-btn'); revisa('8enccomo')
                 pg.click('.enc-btn:has-text("oído")'); pg.wait_for_selector('text=¡Apuntada!'); revisa('8enchecha')
@@ -139,10 +139,10 @@ try:
                     pg.wait_for_timeout(100)
                 pg.wait_for_selector('.casa-cab')
                 # Explorar (paso 5.7): con una palabra de la semana 2 puesta a mano salen «Parejas» y «Dos al azar»
-                pg.click('button:text-is("Explorar")'); pg.wait_for_selector('text=Aquí irá Explorar'); revisa('9exp0')
+                pg.click('.lc:has(b:text-is("Explorar"))'); pg.wait_for_selector('text=Aquí irá Explorar'); revisa('9exp0')
                 pg.click('button[aria-label="Atrás"]'); pg.wait_for_selector('.casa-cab')
                 pg.evaluate("""(() => { const e = PALABRAS.find(p => p.id === 'enorme'); PALABRAS.push({ ...e, id: 'diminuto', palabra: 'diminuto', semana: 2, orden: 1, rel: { parecida: [], contraria: ['enorme'] } }); window.__antes = !!perfilAct().pal.enorme; presentarPalabra('enorme'); presentarPalabra('diminuto'); })()""")
-                pg.click('button:text-is("Explorar")'); pg.wait_for_selector('button:text-is("Parejas")'); revisa('9exp1')
+                pg.click('.lc:has(b:text-is("Explorar"))'); pg.wait_for_selector('button:text-is("Parejas")'); revisa('9exp1')
                 if pg.locator('button:text-is("Por grupos")').count() != 0: fallos.append(f'{et}: «Por grupos» no debía salir con menos de 6 palabras')
                 pg.click('button:text-is("Parejas")'); pg.wait_for_selector('.pareja-mini'); revisa('9expparejas'); pg.click('.pareja-mini >> nth=0'); pg.wait_for_selector('.pareja')
                 if 'lo contrario' not in pg.inner_text('main') or pg.locator('.pareja img').count() != 2: fallos.append(f'{et}: la pareja no enseña dos imágenes y su pregunta'); revisa('9exppareja')
@@ -228,12 +228,12 @@ try:
                 # Modo Docente: no guarda
                 antes = pg.evaluate("localStorage.getItem('lexi.v1')")
                 pg.click('text=Modo Docente'); pg.wait_for_selector('.pill-md.salir'); revisa('10docente')
-                pg.wait_for_selector('button:text-is("Hoy")'); partes = hoy_completo('11hoydoc'); pg.wait_for_selector('.pill-md.salir')
+                pg.wait_for_selector('.lc.hero'); partes = hoy_completo('11hoydoc'); pg.wait_for_selector('.pill-md.salir')
                 if partes != ['Recordamos', 'Palabra nueva', 'Jugamos', 'Cierre']: fallos.append(f'{et}: «Hoy» en Modo Docente {partes}')
-                pg.click('button:text-is("Explorar")'); pg.click('button:text-is("Por grupos")'); pg.wait_for_selector('.palabras .pal'); revisa('11expgrupos')
+                pg.click('.lc:has(b:text-is("Explorar"))'); pg.click('button:text-is("Por grupos")'); pg.wait_for_selector('.palabras .pal'); revisa('11expgrupos')
                 if pg.locator('.palabras .pal').count() != 6: fallos.append(f'{et}: «Por grupos» en Modo Docente debía tener las 6 de la semana 1')
                 pg.click('.pal >> nth=0'); pg.wait_for_selector('.palabra-g'); pg.click('button[aria-label="Atrás"]'); pg.wait_for_selector('.palabras .pal') # la ficha vuelve a los grupos
-                pg.click('button[aria-label="Atrás"]'); pg.click('button[aria-label="Atrás"]'); pg.wait_for_selector('button:text-is("Hoy")')
+                pg.click('button[aria-label="Atrás"]'); pg.click('button[aria-label="Atrás"]'); pg.wait_for_selector('.lc.hero')
                 if pg.evaluate("localStorage.getItem('lexi.v1')") != antes: fallos.append(f'{et}: Modo Docente escribió datos')
                 pg.click('text=Salir'); pg.wait_for_selector('.opciones')
                 claves = pg.evaluate('Object.keys(localStorage)')

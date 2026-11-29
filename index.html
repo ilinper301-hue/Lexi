@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lexi: vocabulario</title>
 <meta name="description" content="Palabras nuevas para la clase, con Lexi.">
-<meta name="theme-color" content="#FDFBF2">
+<meta name="theme-color" content="#FCF6F5">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -18,22 +18,22 @@
 @font-face{font-family:'Inter';src:url(fonts/inter-500.woff) format('woff');font-weight:500;font-display:swap}
 @font-face{font-family:'Inter';src:url(fonts/inter-600.woff) format('woff');font-weight:600 700;font-display:swap}
 
-/* ================= Colores: ÚNICO sitio (verdes de Lexi, diseño de Iván 17-11-2026) ================= */
+/* ================= Colores: ÚNICO sitio (coral de Lexi, diseño de Iván 29-11-2026) ================= */
 :root{
-  --bg:#FDFBF2;--card:#fff;--soft:#E1F1D7;--bd:#CFE5C6;--bd2:#B3D4A8;--tx:#113C2C;--mu:#3C6E55;
-  --ac:#1D5637;--acx:#16472D;--acs:#D3EBC8;--aci:#1D5637;--on:#fff;--hero1:#1D5637;--hero2:#2E7A47;--onhero:#fff;
+  --bg:#FCF6F5;--card:#fff;--soft:#FDE4E0;--bd:#F0E1DE;--bd2:#E3C9C4;--tx:#25262E;--mu:#6B6670;
+  --ac:#FA7A6E;--acx:#E8645A;--acs:#FDE2DE;--aci:#C8382F;--on:#25262E;--hero1:#FA7A6E;--hero2:#F96F63;--onhero:#25262E;
   --ok:#15803D;--okbg:#DCFCE7;--no:#DC2626;--nobg:#FEE2E2;
   --md:linear-gradient(135deg,#7C3AED,#14B8A6);
   --fd:'Fredoka',system-ui,sans-serif;--fi:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
-  --sh:0 1px 2px rgba(17,60,44,.05),0 4px 14px rgba(17,60,44,.07);
+  --sh:0 1px 2px rgba(60,30,28,.05),0 4px 14px rgba(60,30,28,.07);
   --lexi-sombra:rgba(26,50,35,.14);
   --m0:#FF6961;--m3:#E6534C;--mojo:#252942;--mlengua:#E95149;
   --lx-hoja:#5FA757;--lx-prof:#1D5637;--lx-claro:#A9D69A;--lx-flor:#E8776A;--lx-tinta:#113C2C;--lx-blanco:#fff;
   --jar-cielo1:#BFE3F0;--jar-cielo2:#EAF6EF;--jar-sol:#F6C453;--jar-nube:#fff;--jar-col1:#A8D58B;--jar-col2:#86C46B;--jar-pasto:#6FB35A;--jar-pastilla:rgba(255,255,255,.9);--jar-pastilla-tx:#113C2C;
 }
 :root[data-theme="dark"]{
-  --bg:#0F1E16;--card:#172A1F;--soft:#21382A;--bd:#2C4736;--bd2:#3D5F49;--tx:#E6F4E4;--mu:#A3C4AD;
-  --ac:#8FCB80;--acx:#73B762;--acs:rgba(115,183,98,.22);--aci:#A9D69A;--on:#0F2A1D;--hero1:#8FCB80;--hero2:#A9D69A;--onhero:#0F2A1D;
+  --bg:#1B1517;--card:#271F21;--soft:#3A2528;--bd:#3A2E31;--bd2:#4D3C40;--tx:#F6ECEA;--mu:#BFAFAD;
+  --ac:#FA7A6E;--acx:#E8645A;--acs:rgba(250,122,110,.2);--aci:#FF9A90;--on:#25262E;--hero1:#FA7A6E;--hero2:#F96F63;--onhero:#25262E;
   --ok:#4ADE80;--okbg:rgba(74,222,128,.15);--no:#F87171;--nobg:rgba(248,113,113,.15);
   --sh:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.3);
   --lexi-sombra:rgba(0,0,0,.35);
@@ -125,7 +125,7 @@ body{font-family:var(--fi);-webkit-text-size-adjust:100%}
 .palabra-g{margin:0;font:400 clamp(3.5rem,16vw,9rem)/1 'FredokaFina',var(--fd);white-space:nowrap;text-align:center;max-width:100%}
 .silabas{margin:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px}
 .sil{display:inline-block;padding:.1em .4em;border-radius:.35em;background:var(--soft);font:700 clamp(2.4rem,11vw,6rem)/1.1 var(--fd)}
-.pt{font:700 clamp(2rem,9vw,5rem) var(--fd);color:var(--ac);font-style:normal}
+.pt{font:700 clamp(2rem,9vw,5rem) var(--fd);color:var(--aci);font-style:normal}
 .escena{display:grid;gap:14px;width:100%;justify-items:center}
 .esc-img{display:block;width:100%;max-width:720px;aspect-ratio:4/3;object-fit:cover;border-radius:18px;background:var(--soft);box-shadow:var(--sh)}
 @media (min-width:760px) and (orientation:landscape){.escena{grid-template-columns:1.1fr 1fr;align-items:center;text-align:left}}
@@ -191,7 +191,7 @@ body{font-family:var(--fi);-webkit-text-size-adjust:100%}
 .tj-p .tj-hoja{gap:6mm}.tj-p figure{border:1px dashed #000}.tj-p figcaption{font-size:20pt}}
 /* «La hemos encontrado» (paso 5.5): chispa de la tarjeta del muro y botones con dibujo */
 .pal{position:relative}
-.chispa{position:absolute;top:14px;right:14px;display:inline-flex;align-items:center;gap:3px;padding:4px 10px 4px 6px;border-radius:999px;background:var(--card);color:var(--ac);border:2px solid var(--ac);font:700 1rem var(--fd);box-shadow:var(--sh)}
+.chispa{position:absolute;top:14px;right:14px;display:inline-flex;align-items:center;gap:3px;padding:4px 10px 4px 6px;border-radius:999px;background:var(--card);color:var(--aci);border:2px solid var(--ac);font:700 1rem var(--fd);box-shadow:var(--sh)}
 .enc-btn{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:12px}
 /* Explorar (paso 5.7): parejas en grande */
 .parejas{display:grid;gap:10px}.pareja-mini{align-items:center;text-align:center}.pareja-mini .pal-n{font:700 1.4rem var(--fd)}
@@ -209,36 +209,51 @@ body{font-family:var(--fi);-webkit-text-size-adjust:100%}
 #app[data-sc="casa"]{padding-top:calc(12px + env(safe-area-inset-top))}
 .casa{width:100%;max-width:640px;display:flex;flex-direction:column;gap:14px;margin:0 auto auto}
 .casa button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.hd.casa-cab{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px}
+.hd.casa-cab{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
 .brand .logo{width:42px;height:42px;border-radius:12px;display:block}
-.wm{font:600 clamp(1.5rem,6.4vw,1.8rem)/1 var(--fd);color:var(--ac)}
+.wm{font:600 clamp(1.5rem,6.4vw,1.8rem)/1 var(--fd);color:var(--tx)}
 .hr{display:flex;gap:8px;align-items:center}
-.rnd{width:48px;height:48px;border-radius:50%;border:2px solid var(--bd);background:var(--card);display:grid;place-items:center;padding:0}
+.rnd{width:48px;height:48px;border-radius:50%;border:2px solid var(--bd);background:var(--card);display:grid;place-items:center;padding:0;color:var(--tx)}
 .av-bt{border:0;background:none;padding:0;border-radius:50%;min-width:48px;min-height:48px;display:grid;place-items:center}
-.av-bt .av{width:52px;height:52px;font-size:1.8rem;box-shadow:0 0 0 3px var(--bd)}
+.av-bt .av{width:48px;height:48px;font-size:1.8rem}
+.av.doc{background:var(--ac);color:var(--on);font:600 1.15rem var(--fd);letter-spacing:-.01em}
+.casa-cols{display:flex;flex-direction:column;gap:14px}
+.col-i,.col-d{display:flex;flex-direction:column;gap:14px}
 .greet{display:flex;align-items:center;justify-content:center;gap:14px;margin:6px 0 4px}
 .greet .mas{flex:none}
 .greet .hi{font:600 clamp(1.7rem,7vw,2.2rem)/1.1 var(--fd);margin:0}
 .greet p{margin:4px 0 0;color:var(--mu);font-size:1.15rem}
 .home-grid{display:flex;flex-direction:column;gap:12px}
-.lc{display:flex;align-items:center;gap:16px;width:100%;min-height:88px;text-align:left;padding:14px 16px;border-radius:26px;border:2px solid var(--bd);background:var(--card);box-shadow:var(--sh);transition:transform .08s}
+.lc{display:flex;align-items:center;gap:16px;width:100%;min-height:88px;text-align:left;padding:14px 16px;border-radius:28px;border:2px solid var(--bd);background:var(--card);box-shadow:var(--sh);transition:transform .08s}
 .lc .ico{width:60px;height:60px;border-radius:18px;background:var(--acs);color:var(--aci);display:grid;place-items:center;flex:none}
-.lc{text-wrap:balance;font-weight:500!important;font-size:1.45rem!important;line-height:1.15!important}
+.lc .tt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.lc b{font-weight:600;font-size:1.45rem;line-height:1.15;text-wrap:balance}
+.lc small{font-size:1.05rem;line-height:1.2;font-weight:400;color:var(--mu)}
 .lc.hero{min-height:112px;background:linear-gradient(135deg,var(--hero1),var(--hero2));border-color:transparent;color:var(--onhero)}
-.lc.hero .ico{width:72px;height:72px;background:rgba(255,255,255,.16);color:var(--onhero)}
-:root[data-theme="dark"] .lc.hero .ico{background:rgba(15,42,29,.12)}
-.lc.hero{font-size:1.9rem!important;font-weight:600!important}
+.lc.hero .ico{width:72px;height:72px;background:rgba(255,255,255,.3);color:var(--onhero)}
+.lc.hero b{font-size:1.9rem;font-weight:600}
+.lc.hero small{color:var(--onhero);opacity:.85}
+.lc.sm{min-height:72px;gap:12px;padding:10px 14px;border-radius:24px}
+.lc.sm .ico{width:48px;height:48px;border-radius:14px}
+.lc.sm b{font-size:1.2rem}
 .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:12px}
-.hc{display:flex;align-items:center;justify-content:center;gap:10px;min-height:72px;padding:12px;border-radius:22px;border:2px solid var(--bd);background:var(--card);box-shadow:var(--sh);font-size:1.2rem!important;text-align:center}
-.hc svg{color:var(--aci);flex:none}
+.cambia{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:12px;border-radius:24px;border:2px dashed var(--bd2);background:none;color:var(--mu)!important;font-size:1.15rem!important}
 .crece{padding:4px 12px 0;border-radius:22px;background:var(--card);border:2px solid var(--bd)}
 .crece .escala-fila{margin:6px auto 10px}
-.tzb{display:flex;align-items:center;justify-content:center;gap:8px;min-height:60px;padding:14px;border-radius:24px;border:2px dashed var(--bd2);background:none;color:var(--mu)!important;font-size:1.15rem!important}
-.lc:active,.hc:active,.rnd:active,.tzb:active{transform:scale(.97)}
-@media (min-width:700px){.home-grid{display:grid;grid-template-columns:1fr 1fr}.home-grid .lc.hero{grid-column:1/-1}}
-@media (min-width:700px) and (min-height:900px) and (orientation:portrait){.casa{max-width:760px;gap:20px}.greet .hi{font-size:2.6rem}.greet p{font-size:1.35rem}.lc{font-size:1.6rem!important}.lc.hero{font-size:2.2rem!important}}
-@media (orientation:landscape) and (min-width:820px){.casa{max-width:900px}.greet .hi{font-size:2.4rem}.greet p{font-size:1.25rem}}
+.tzb{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px;border-radius:24px;border:0;background:none;color:var(--mu)!important;font-size:1rem!important}
+.lc:active,.rnd:active,.tzb:active,.cambia:active{transform:scale(.97)}
+@media (min-width:700px){.home-grid{display:grid;grid-template-columns:1fr 1fr}}
+@media (min-width:700px) and (min-height:900px) and (orientation:portrait){.casa{max-width:760px;gap:20px}.greet .hi{font-size:2.6rem}.greet p{font-size:1.35rem}.lc b{font-size:1.6rem}.lc.hero b{font-size:2.2rem}.lc.sm b{font-size:1.3rem}}
+@media (orientation:landscape) and (min-width:820px){
+  .casa{max-width:1180px;gap:22px}
+  .casa-cols{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:stretch}
+  .col-i{justify-content:space-between;gap:22px}
+  .greet{flex-direction:column;text-align:center;gap:6px;margin:0;flex:1;justify-content:center}
+  .greet .mas{width:min(300px,100%);height:auto}
+  .greet .hi{font-size:2.6rem}.greet p{font-size:1.35rem}
+  .home-grid{grid-template-columns:1fr}
+}
 
 /* Nuestros jardines (docs/jardines.md): una escena de jardín con las macetas en filas sobre el césped; aviso del cierre */
 .jar-rejilla{position:relative;width:100%;max-width:640px;margin:0 auto;padding:0 0 18px;border-radius:26px;overflow:hidden;border:2px solid var(--bd);
@@ -310,7 +325,7 @@ const palabraPorId = id => PALABRAS.find(p => p.id === id);
 /* ---- js/10-tema.js ---- */
 /* Tema claro/oscuro (clave lexi.th) */
 const TEMA = {
-  aplicar(t) { document.documentElement.dataset.theme = t; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = t === 'dark' ? '#0F1E16' : '#FDFBF2'; },
+  aplicar(t) { document.documentElement.dataset.theme = t; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = t === 'dark' ? '#1B1517' : '#FCF6F5'; },
   inicial() { const g = LS.get('th', null); return g || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); },
   alternar() { const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; LS.set('th', t); this.aplicar(t); }
 };
@@ -1186,7 +1201,7 @@ function mascotaHTML() {
 }
 const avatarHTML = p => p.t === 'fam'
   ? `<span class="av" style="background:${(AVATARES[p.av] || AVATARES[0])[1]}" aria-hidden="true">${(AVATARES[p.av] || AVATARES[0])[0]}</span>`
-  : '<span class="av" style="background:var(--lx-claro)" aria-hidden="true">📚</span>';
+  : `<span class="av doc" aria-hidden="true">${esc(p.n.replace(/[ºª.\s]/g, '').slice(0, 3).toUpperCase())}</span>`;
 const elegirAnimal = (sel, fn = 'animalNuevo') => `<div class="animales" role="group" aria-label="Elige un animal">${AVATARES.map(([e, c], i) =>
   `<button type="button" class="${i === sel ? 'on' : ''}" style="background:${c}" onclick="${fn}(${i})" aria-pressed="${i === sel}" aria-label="Animal ${i + 1}">${e}</button>`).join('')}</div>`;
 
@@ -1220,17 +1235,20 @@ function cabeceraCasa(p) {
   return `<div class="hd casa-cab"><div class="brand"><img class="logo" src="icons/icon-192.png" alt="" width="42" height="42"><span class="wm">Lexi</span></div>
   <div class="hr">${der}<button class="rnd" onclick="TEMA.alternar();pintar()" aria-label="Cambiar tema">${ico(osc ? 'sun' : 'moon', 22)}</button></div></div>`;
 }
-const tarjeta = (cls, icono, txt, act) => `<button class="lc${cls}" onclick="${act}"><span class="ico">${ico(icono, 28)}</span>${txt}</button>`;
+const tarjeta = (cls, icono, txt, act, sub = '') => `<button class="lc${cls}" onclick="${act}"><span class="ico">${ico(icono, cls.includes('sm') ? 26 : 28)}</span><span class="tt"><b>${txt}</b>${sub ? `<small>${sub}</small>` : ''}</span></button>`;
 SC.casa = function () {
   const p = MODO_DOCENTE ? null : perfilAct();
   if (!MODO_DOCENTE && !p) { PANT = 'inicio'; return SC.inicio(); }
   const saludo = MODO_DOCENTE ? '¡Modo Docente!' : `¡Hola, ${esc(p.n)}!`;
   const frase = MODO_DOCENTE ? 'Todo abierto y sin guardar' : '¿Aprendemos palabras?';
+  const hecha = p && p.ses === hoy(), cambia = p && p.t === 'doc' ? 'Cambiar de clase' : 'Cambiar de niño';
   return `<main class="casa infantil">${cabeceraCasa(p)}
-  <div class="greet">${mascota(132)}<div><h1 class="hi">${saludo}</h1><p>${frase}</p></div></div>
-  <div class="home-grid">${tarjeta(' hero', 'play', p && p.ses === hoy() ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()')}
-  ${tarjeta('', 'book', `Palabras de la semana ${SEMANA_ACT}`, "go('semana')")}${tarjeta('', 'sprout', tituloMuro(), 'abrirMuro()')}${tarjeta('', 'flower', tituloJardines(), "go('jardines')")}</div>
-  <div class="duo"><button class="hc" onclick="go('explorar')">${ico('compass', 26)}Explorar</button>${MODO_DOCENTE ? '' : `<button class="hc" onclick="go('quien')">${ico('users', 26)}Cambiar ${p.t === 'doc' ? 'de clase' : 'de niño'}</button>`}</div>
+  <div class="casa-cols"><div class="col-i">
+    <div class="greet">${mascota(132)}<div><h1 class="hi">${saludo}</h1><p>${frase}</p></div></div>
+    ${tarjeta(' hero', 'play', hecha ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()', hecha ? 'Ya la hemos hecho' : `Seguimos con la semana ${SEMANA_ACT}`)}</div>
+  <div class="col-d"><div class="home-grid">${tarjeta('', 'book', `Palabras de la semana ${SEMANA_ACT}`, "go('semana')", 'Descubre las palabras nuevas')}${tarjeta('', 'sprout', tituloMuro(), 'abrirMuro()', 'Tu lista de palabras')}</div>
+    <div class="duo">${tarjeta(' sm', 'flower', tituloJardines(), "go('jardines')")}${tarjeta(' sm', 'compass', 'Explorar', "go('explorar')")}</div>
+    ${MODO_DOCENTE ? '' : `<button class="cambia" onclick="go('quien')">${ico('users', 24)}${cambia}</button>`}</div></div>
   <div class="crece">${escalaFila()}</div>
   ${MODO_DOCENTE ? '' : `<button class="tzb" onclick="abrirTutor()" aria-label="Zona del tutor">${ico('lock', 20)}Zona del tutor</button>`}</main>`;
 };
