@@ -56,9 +56,9 @@ SC.casa = function () {
     ${tarjeta(' hero', 'play', hecha ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()', hecha ? 'Ya la hemos hecho' : `Seguimos con la semana ${SEMANA_ACT}`)}</div>
   <div class="col-d"><div class="home-grid">${tarjeta('', 'book', `Palabras de la semana ${SEMANA_ACT}`, "go('semana')", 'Descubre las palabras nuevas')}${tarjeta('', 'sprout', tituloMuro(), 'abrirMuro()', 'Tu lista de palabras')}</div>
     <div class="duo">${tarjeta(' sm', 'flower', tituloJardines(), "go('jardines')")}${tarjeta(' sm', 'compass', 'Explorar', "go('explorar')")}</div>
-    ${MODO_DOCENTE ? '' : `<button class="cambia" onclick="go('quien')">${ico('users', 24)}${cambia}</button>`}</div></div>
-  <div class="crece">${escalaFila()}</div>
-  ${MODO_DOCENTE ? '' : `<button class="tzb" onclick="abrirTutor()" aria-label="Zona del tutor">${ico('lock', 20)}Zona del tutor</button>`}</main>`;
+    ${MODO_DOCENTE ? '' : `<button class="cambia" onclick="go('quien')">${ico('users', 24)}${cambia}</button>`}
+    <div class="crece">${escalaFila()}</div>
+    ${MODO_DOCENTE ? '' : `<button class="tzb" onclick="abrirTutor()" aria-label="Zona del tutor">${ico('lock', 20)}Zona del tutor</button>`}</div></div></main>`;
 };
 let NUEVO_NOM = '';
 function pintar() {

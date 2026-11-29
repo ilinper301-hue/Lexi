@@ -240,6 +240,19 @@ body{font-family:var(--fi);-webkit-text-size-adjust:100%}
   .greet .mas{width:min(300px,100%);height:auto}
   .greet .hi{font-size:2.6rem}.greet p{font-size:1.35rem}
   .home-grid{grid-template-columns:1fr}
+  .col-d{gap:12px}.col-i{gap:16px}
+  .greet .mas{width:min(300px,40vh,100%)}
+  .crece .escala-fila figure .escala{max-width:88px}
+  .crece .escala-fila{margin:4px auto 6px}
+}
+@media (orientation:landscape) and (min-width:820px) and (max-height:820px){
+  .casa{gap:10px}.hd.casa-cab{min-height:48px}.casa-cols{gap:24px}
+  .lc{min-height:84px;padding:12px 16px}.lc .ico{width:56px;height:56px}.lc b{font-size:1.4rem}.lc small{font-size:1rem}
+  .lc.hero{min-height:108px}.lc.hero .ico{width:68px;height:68px}.lc.hero b{font-size:1.9rem}
+  .lc.sm{min-height:70px}.lc.sm .ico{width:46px;height:46px}.lc.sm b{font-size:1.2rem}
+  .cambia{min-height:56px}.greet .hi{font-size:2.3rem}.greet p{font-size:1.2rem}
+  .crece .escala-fila figure .escala{max-width:84px}.crece .escala-fila figcaption{font-size:.95rem;margin-top:3px}
+  .tzb{min-height:44px}
 }
 
 /* Nuestros jardines (docs/jardines.md): una escena de jardín con las macetas en filas sobre el césped; aviso del cierre */
