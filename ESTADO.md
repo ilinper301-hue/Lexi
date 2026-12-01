@@ -491,7 +491,20 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
     106) los ejemplos de `causa` y `consecuencia` son parejas con flecha («Pisar un charco → los
     calcetines mojados»); 107) `ejemplo` no lleva tarea `familia` ni pregunta de `relaciona`, y
     `rehacer` comparte con `repetir` la pregunta «volver a hacer» («También vale»)
-  - [ ] Semanas 9 y 10 (piezas `-oso` y `-ero, -era`) · Opus, esfuerzo alto
+  - [x] Semanas 9 y 10 (02-12-2026, Opus): `docs/2-semana-09.md` (pieza `oso`) y `docs/2-semana-10.md`
+    (pieza `ero`); peticiones de imágenes 19 y 20. Llevan `fam` 5 de las 12 (sin ella: convencer,
+    peligroso, herramienta, oficio, sólido, líquido, localidad). El comprobador pasa: 240 palabras y 10
+    piezas; **las 60 fichas de la lista de 2.º están escritas** (37 con `fam`). De paso, como decían las
+    notas de la semana 4: «vergonzoso» entra en `fam` de `avergonzado` (pieza `oso`). Todos los tests pasan.
+    **Para Iván (puntos 108 a 113; si dice que no, se cambia):** 108) la pieza `-oso` suma ruidoso (1.º)
+    a los cinco aprobados, y la `-ero, -era` suma cartero; 109) parejas con la misma historia:
+    `peligroso`-`seguro` (Sergio y la pelota en la carretera) y `sólido`-`líquido` (Vera y el cubito que
+    se derrite); 110) `sólido` y `líquido` **no** se preguntan como contrarias en `relaciona` (también
+    está el gas); `peligroso` y `seguro`, sí; 111) segundos significados: `acordar` («acordarse» =
+    recordar), `seguro` («estoy seguro»), `justo` («justo a las nueve») y `sólido` («una casa sólida»);
+    112) bloques: acordar, convencer, disculparse y justo en «Para convivir»; la semana 10 entera en
+    «El mundo que nos rodea», como la 10 de 1.º; 113) `herramienta` se queda sin `fam` y sin pregunta
+    de `relaciona` (le quedan `acaba` y `habla`)
   - [ ] **Lista de las semanas 11 a 30 de 2.º** (120 palabras y 20 piezas) en `docs/lista-2-semanas-11-30.md`,
     con los criterios de la lista de 1.º (`docs/lista-1-semanas-11-30.md`): sin repetir ninguna de las 180
     de 1.º ni de las 60 de 2.º, y cada pieza con ejemplos que se desmonten (P6). Plan corto y esperar el sí

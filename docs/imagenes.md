@@ -447,9 +447,31 @@ Mismo estilo y mismo formato de entrega. Los `id` no se repiten con los de 1.º.
 | `invisible` | **La misma niña** de `visible` en su cuarto, junto a un niño que mira una hoja en blanco a contraluz, por un lado y por el otro, con cara de extrañeza; en la mesa, medio limón y un pincel. |
 | `sincero` | Un niño en la entrada de una casa, junto a una maceta rota en el suelo y un balón; mira a su madre a los ojos, con una mano levantada como quien confiesa. Ella lo escucha. |
 
+### Petición 19 · 2.º, semana 9
+
+| id | Qué debe verse |
+|---|---|
+| `acordar` | Un niño y una niña en el patio, sentados frente a frente en un banco, dándose la mano como quien cierra un trato y sonriendo; a un lado, una comba; al otro, un balón. |
+| `convencer` | Un niño en el salón hablando con su abuela, sentada en el sofá; él cuenta razones con los dedos y señala la ventana, por donde se ve un parque con sol. La abuela sonríe y coge su bolso. |
+| `disculparse` | En el pasillo del colegio, un niño agachado ayuda a una niña a recoger pinturas de colores del suelo; él pone cara de «lo siento» y ella lo mira ya más tranquila. |
+| `peligroso` | Un niño en la acera de una calle, junto a su padre, que lo sujeta suavemente del brazo; una pelota ha rodado a la carretera, por donde pasa un coche. Nada que dé miedo: el niño está a salvo en la acera. |
+| `seguro` | **El mismo niño y el mismo padre** de `peligroso` cruzando de la mano por un paso de cebra; los coches, parados, y el muñeco del semáforo de peatones en verde. Sin letras. |
+| `justo` | Cuatro niños alrededor de una mesa con una pizza cortada en cuatro trozos iguales; una niña da un trozo a cada uno. |
+
+### Petición 20 · 2.º, semana 10
+
+| id | Qué debe verse |
+|---|---|
+| `habitat` | Una charca en el campo con juncos, nenúfares y una libélula; una rana verde sobre una hoja. En la orilla, un niño con mochila de excursión la mira agachado. |
+| `herramienta` | Una madre apretando con un destornillador el tornillo de la pata de una silla de madera; una niña sujeta la silla y mira; en el suelo, una caja de herramientas abierta con un martillo y unos alicates. |
+| `oficio` | Una peluquera de pie junto a la pizarra de una clase, enseñando unas tijeras y un peine a los niños sentados; un niño de la primera fila sonríe orgulloso. Sin letras. |
+| `solido` | Una niña en la cocina sujetando un cubito de hielo entre dos dedos, encima de un plato blanco en la mesa; detrás, el congelador abierto. |
+| `liquido` | **La misma niña y la misma cocina** de `solido`: en el plato ya no hay cubito, sino un charquito de agua que corre hacia el borde; ella lo seca con un trapo. |
+| `localidad` | Vista desde el asiento de atrás de un coche: por la ventanilla se ve la entrada de un pueblo pequeño, con casas blancas, una plaza con fuente y un campanario; una niña se asoma, contenta. Sin carteles con letras. |
+
 ### Peticiones siguientes
 
-Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 9 a 30 de 2.º).
+Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 11 a 30 de 2.º).
 
 ## Avisos para todas
 
@@ -457,8 +479,8 @@ Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 
   (`repetir`) van **sin letras**, solo con dibujo.
 - Parejas que comparten historia y deben mostrar a los mismos niños: `problema`-`solucion`,
   `ancho`-`estrecho`, `preocupado`-`aliviado`, `flexible`-`rigido`, `transparente`-`opaco`,
-  `cercano`-`lejano`, `humedo`-`seco`, `posible`-`imposible`, `causa`-`consecuencia` y
-  `visible`-`invisible`.
+  `cercano`-`lejano`, `humedo`-`seco`, `posible`-`imposible`, `causa`-`consecuencia`,
+  `visible`-`invisible`, `peligroso`-`seguro` y `solido`-`liquido`.
 - Si la otra IA mete texto o números en la imagen, mejor repetirla que arreglarla.
 - Si Iván cambia alguna palabra de la lista, se cambia también su fila aquí.
 

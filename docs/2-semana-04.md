@@ -215,7 +215,8 @@ PALABRA({
   fam: {
     si: [
       { p: 'vergüenza', t: 'Me dio mucha ___ cantar delante de todos.' },
-      { p: 'avergonzarse', t: 'Equivocarse es normal: no hay por qué ___.' }
+      { p: 'avergonzarse', t: 'Equivocarse es normal: no hay por qué ___.' },
+      { p: 'vergonzoso', t: 'Mi primo es muy ___: le cuesta hablar con gente que no conoce.', pieza: 'oso' }
     ],
     no: [
       { p: 'verde', por: 'Verde es un color; no tiene que ver con estar avergonzado.' },
@@ -275,7 +276,7 @@ PIEZA({
 - **`familia`:** la llevan investigar, anotar y avergonzado. `consultar`, `transparente` y `opaco`
   solo tienen una palabra de su familia que un niño de 7 años haya oído (regla F10).
 - «investigación» y «anotación» llevan la pieza `cion` (semana 2); «investigador» e «investigadora»,
-  la pieza `or` (semana 3). «vergonzoso» está en `rel.familia`, pero no en `fam`: llevará la pieza
-  `-oso` de la semana 9 y se puede añadir entonces.
+  la pieza `or` (semana 3). «vergonzoso» lleva la pieza `-oso` de la semana 9: se añadió a `fam` al
+  escribir esa semana (02-12-2026).
 - La pieza `parecidas` recupera `descubrir`, `preguntar` y `señalar` de 1.º, e `indicar` de la semana 1.
   «averiguar» y «apuntar» no son palabras del paquete: salen como texto (regla P5).
