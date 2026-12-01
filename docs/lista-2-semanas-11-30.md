@@ -1,6 +1,6 @@
 # Paquete de 2.º · semanas 11 a 30 (120 palabras y 20 piezas)
 
-**Borrador de Opus (02-12-2026), pendiente del sí de Iván.** Con las semanas 1 a 10
+**Propuesta de Opus (02-12-2026). Iván dijo «sí a todo» el mismo día: lista aprobada para escribir las fichas.** Con las semanas 1 a 10
 (`docs/lista-2-borrador.md`), el paquete de 2.º queda en **30 semanas y 180 palabras**, como 1.º
 (una semana por cada avance de su jardín, `docs/jardines.md`).
 
@@ -68,7 +68,7 @@ Bloques: pensar 48 · cómo son 32 · sentir y convivir 16 · medio 24.
 | 29 | Contrarias de 2.º | prudente, imprudente, cobarde | cobarde ↔ valiente, egoísta ↔ generoso, caro ↔ barato, presente ↔ ausente, temprano ↔ tarde, prudente ↔ imprudente |
 | 30 | `ante-`: lo que va antes | antepasado | ayer → anteayer, noche → anteanoche, brazo → antebrazo, pasado → antepasado |
 
-## Para decidir (puntos 114 a 120; si Iván dice que no, se cambia)
+## Decidido (puntos 114 a 120, aprobados por Iván el 02-12-2026)
 
 114. **Dos tipos de pieza nuevos**, con la misma pantalla de 4 pasos: `compuesta` (semana 17: «saca +
      puntas → sacapuntas») y `significados` (semana 21: la palabra y sus dos dibujos de idea). Son temario

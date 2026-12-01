@@ -484,7 +484,7 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
     consecuencia, ejemplo). El comprobador pasa: 228 palabras y 8 piezas. De paso, lo que dejaban
     preparado las notas de la semana 5: «desagradecido» entra en `fam` de `agradecido` (pieza `des`) y
     las 5 preguntas del punto 53 ya están en las fichas. `test_docs` y `test_contenido` pasan.
-    **Para Iván (puntos 103 a 107; si dice que no, se cambia):** 103) la pieza `des-` suma desatar,
+    **Puntos 103 a 107, aprobados por Iván («sí a todo», 02-12-2026):** 103) la pieza `des-` suma desatar,
     descolocar y desagradable a deshacer, desordenar y desunir; 104) la pieza `in-, im-` suma incómodo
     e inútil (de `cómodo` y `útil`, 1.º); 105) parejas con la misma historia: `posible`-`imposible`
     (Lola y los saltos), `causa`-`consecuencia` (Bruno y la ventana) y `visible`-`invisible` (Nerea);
@@ -496,7 +496,7 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
     peligroso, herramienta, oficio, sólido, líquido, localidad). El comprobador pasa: 240 palabras y 10
     piezas; **las 60 fichas de la lista de 2.º están escritas** (37 con `fam`). De paso, como decían las
     notas de la semana 4: «vergonzoso» entra en `fam` de `avergonzado` (pieza `oso`). Todos los tests pasan.
-    **Para Iván (puntos 108 a 113; si dice que no, se cambia):** 108) la pieza `-oso` suma ruidoso (1.º)
+    **Puntos 108 a 113, aprobados por Iván («sí a todo», 02-12-2026):** 108) la pieza `-oso` suma ruidoso (1.º)
     a los cinco aprobados, y la `-ero, -era` suma cartero; 109) parejas con la misma historia:
     `peligroso`-`seguro` (Sergio y la pelota en la carretera) y `sólido`-`líquido` (Vera y el cubito que
     se derrite); 110) `sólido` y `líquido` **no** se preguntan como contrarias en `relaciona` (también
@@ -511,8 +511,9 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
     de Iván · Opus o Fable, esfuerzo alto
     - [x] **Borrador escrito** (02-12-2026, Opus): tabla, las 20 piezas con ancla y ejemplos, notas.
       Comprobado con un script: ninguna repite palabra, `fam` ni ejemplo de pieza.
-    - [ ] **Esperando el sí de Iván** a la lista y a los puntos 114 a 120 (tipos de pieza nuevos
-      `compuesta` y `significados`, dichos, `-ero` otra vez, gentilicios, temas de Medio, pistas de `rel`)
+    - [x] **Iván dijo «sí a todo» (02-12-2026)**: lista aprobada y puntos 114 a 120 (tipos de pieza nuevos
+      `compuesta` y `significados`, dichos, `-ero` otra vez, gentilicios, temas de Medio, pistas de `rel`).
+      Se queda `vivíparo`.
   - [ ] Fichas de las semanas 11 a 30 de 2.º, de dos en dos, y una revisión independiente por Sonnet al final
 - [ ] 2.2 `curso` y `pie` en los datos, dentro del paso 3.1 (tests 118-120) · Sonnet, esfuerzo alto
 - [ ] 2.3 Pieza: `PIEZA`, presentación, su sitio en «Hoy» y séptima tarjeta (tests 121-127), después
