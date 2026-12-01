@@ -509,6 +509,10 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
     con los criterios de la lista de 1.º (`docs/lista-1-semanas-11-30.md`): sin repetir ninguna de las 180
     de 1.º ni de las 60 de 2.º, y cada pieza con ejemplos que se desmonten (P6). Plan corto y esperar el sí
     de Iván · Opus o Fable, esfuerzo alto
+    - [x] **Borrador escrito** (02-12-2026, Opus): tabla, las 20 piezas con ancla y ejemplos, notas.
+      Comprobado con un script: ninguna repite palabra, `fam` ni ejemplo de pieza.
+    - [ ] **Esperando el sí de Iván** a la lista y a los puntos 114 a 120 (tipos de pieza nuevos
+      `compuesta` y `significados`, dichos, `-ero` otra vez, gentilicios, temas de Medio, pistas de `rel`)
   - [ ] Fichas de las semanas 11 a 30 de 2.º, de dos en dos, y una revisión independiente por Sonnet al final
 - [ ] 2.2 `curso` y `pie` en los datos, dentro del paso 3.1 (tests 118-120) · Sonnet, esfuerzo alto
 - [ ] 2.3 Pieza: `PIEZA`, presentación, su sitio en «Hoy» y séptima tarjeta (tests 121-127), después

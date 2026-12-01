@@ -1,8 +1,8 @@
 # Paquete de 2.º · lista aprobada (60 palabras)
 
 **Lista aprobada por Iván el 15-11-2026.** Fichas escritas: semanas 1 a 10 (`docs/2-semana-01.md` …
-`docs/2-semana-10.md`; de la 1 a la 6, aprobadas; de la 7 a la 10, pendientes de su revisión). **El 02-12-2026 Iván decidió que 2.º tenga 30 semanas, como 1.º:** las semanas 11 a 30 irán en
-una lista aparte.
+`docs/2-semana-10.md`; de la 1 a la 6, aprobadas; de la 7 a la 10, pendientes de su revisión). **El 02-12-2026 Iván decidió que 2.º tenga 30 semanas, como 1.º:** las semanas 11 a 30 van en
+`docs/lista-2-semanas-11-30.md` (borrador del 02-12-2026, pendiente de su sí).
 Propuesta de Fable (13-11-2026), revisada con Iván el 15-11-2026. Mismos criterios que 1.º: nivel 2,
 primero las palabras de los enunciados, parejas de contrarias y 6 por semana.
 
