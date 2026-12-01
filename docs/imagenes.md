@@ -425,9 +425,31 @@ Mismo estilo y mismo formato de entrega. Los `id` no se repiten con los de 1.º.
 | `seco` | **El mismo niño y la misma toalla** de `humedo`: la toalla está tendida y bien estirada al sol en un tendedero; el niño la toca con la mano abierta, contento. |
 | `decepcionado` | Un niño saliendo de un cine con un cubo de palomitas casi lleno, los hombros caídos y cara de chasco; detrás, un cartel con el dibujo de un dragón, sin letras. |
 
+### Petición 17 · 2.º, semana 7
+
+| id | Qué debe verse |
+|---|---|
+| `deshacer` | Un niño sentado en un banco, con una zapatilla en el regazo, tirando con los dedos de un nudo muy apretado de los cordones; el nudo empieza a aflojarse. |
+| `rehacer` | Una niña en un parque, de rodillas, levantando otra vez una cabaña pequeña de palos; a su lado, palos tirados por el suelo y hojas que se lleva el viento. |
+| `corregir` | Un niño en la pizarra con una tiza en la mano y el borrador en la otra, borrando una sola cifra de una cuenta; la miga de tiza se ve en el aire. Sin números que se puedan leer. |
+| `posible` | Una niña en plena carrera saltando por encima de un charco pequeño en la acera, con botas de agua, contenta. |
+| `imposible` | **La misma niña** de `posible`, parada en la orilla de un río muy ancho, riéndose, con las manos en la cintura; la otra orilla se ve muy lejos. |
+| `responsable` | Un niño en el aula echando comida con una cucharita en una pecera; al lado, en la pared, un cuadro de encargos con dibujitos (un pez, una planta, una regadera), sin letras. |
+
+### Petición 18 · 2.º, semana 8
+
+| id | Qué debe verse |
+|---|---|
+| `causa` | Un niño en la puerta de su clase mirando, sorprendido, una ventana abierta de par en par con la cortina mojada; por la ventana se ven nubes grises. |
+| `consecuencia` | **El mismo niño y la misma clase** de `causa`: ahora mira el suelo encharcado y unos cuadernos empapados en una estantería, con cara de «vaya». La ventana, abierta al fondo. |
+| `ejemplo` | Una maestra junto a la pizarra enseñando una lámina grande con una perra tumbada y sus cachorros mamando; un niño de la clase sonríe, como quien por fin entiende. Sin letras. |
+| `visible` | Una casa con una ventana en la que hay pegado un sol grande dibujado en negro sobre papel blanco; en la acera, un abuelo lo mira y saluda con la mano a una niña que se asoma. |
+| `invisible` | **La misma niña** de `visible` en su cuarto, junto a un niño que mira una hoja en blanco a contraluz, por un lado y por el otro, con cara de extrañeza; en la mesa, medio limón y un pincel. |
+| `sincero` | Un niño en la entrada de una casa, junto a una maceta rota en el suelo y un balón; mira a su madre a los ojos, con una mano levantada como quien confiesa. Ella lo escucha. |
+
 ### Peticiones siguientes
 
-Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 7 a 10 de 2.º).
+Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 9 a 30 de 2.º).
 
 ## Avisos para todas
 
@@ -435,7 +457,8 @@ Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 
   (`repetir`) van **sin letras**, solo con dibujo.
 - Parejas que comparten historia y deben mostrar a los mismos niños: `problema`-`solucion`,
   `ancho`-`estrecho`, `preocupado`-`aliviado`, `flexible`-`rigido`, `transparente`-`opaco`,
-  `cercano`-`lejano` y `humedo`-`seco`.
+  `cercano`-`lejano`, `humedo`-`seco`, `posible`-`imposible`, `causa`-`consecuencia` y
+  `visible`-`invisible`.
 - Si la otra IA mete texto o números en la imagen, mejor repetirla que arreglarla.
 - Si Iván cambia alguna palabra de la lista, se cambia también su fila aquí.
 

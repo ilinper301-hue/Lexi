@@ -137,7 +137,9 @@ Salieron al escribir las semanas 1 y 2 de 2.º (15-11-2026). Están aplicados en
 40. **«indicación» y «preocupación»** (semana 1) llevan la pieza `-ción` de la semana 2: hasta que se
     presente esa pieza, `indicar` y `preocupado` no tienen tarea `familia`.
 
-## Para decidir (2.º: apartado hasta el curso 2027-28)
+## Decidido con Iván (2.º)
+**Iván dijo «sí a todo» el 02-12-2026: los puntos 41 a 53 están aprobados** tal cual están escritos.
+
 Salieron al escribir las semanas 3 y 4 de 2.º (15-11-2026). Están aplicados en las fichas; si Iván
 dice que no a alguno, se cambia:
 
@@ -456,8 +458,9 @@ Dudas que salieron al programar el paso 3.2 (17-11-2026). Está hecha la lectura
   `docs/segundo.md` (pieza de la semana, reglas P1-P8; tarea `familia`, F1-F10; curso del perfil,
   C1-C4; datos; tests 118-140)
 - [x] Iván aprueba los puntos 29 a 35 (15-11-2026)
-**Apartado hasta el curso 2027-28 (decisión de Iván, 17-11-2026):** 1.º está listo y 2.º no se toca hasta
-el curso que viene. Los puntos 41 a 53 siguen sin respuesta y se retoman entonces.
+**Se retoma el 02-12-2026 (decisión de Iván).** Estaba apartado hasta el curso 2027-28. Iván aprueba
+los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por avance de su jardín): las
+10 de la lista aprobada y 20 más (120 palabras y 20 piezas nuevas).
 - [ ] 2.1 Contenido: `docs/2-semana-NN.md`, de dos en dos semanas, cada una con sus 6 fichas, su pieza
   y su petición de imágenes · Fable u Opus, esfuerzo alto
   - [x] Semanas 1 y 2 (15-11-2026, Fable): `docs/2-semana-01.md` (pieza `contrarias`) y
@@ -476,8 +479,24 @@ el curso que viene. Los puntos 41 a 53 siguen sin respuesta y se retoman entonce
     (pieza `re`); peticiones de imágenes 15 y 16. Llevan `fam` 8 de las 12 (sin ella: mientras, en
     cambio, por eso, húmedo). El comprobador pasa: 96 palabras y 6 piezas.
     **Pendiente de la revisión de Iván** (ver «Para decidir», puntos 47 a 53)
-  - [ ] Semanas 7 y 8 (piezas `des-` e `in-, im-`)
-  - [ ] Semanas 9 y 10 (piezas `-oso` y `-ero, -era`)
+  - [x] Semanas 7 y 8 (02-12-2026, Opus): `docs/2-semana-07.md` (pieza `des`) y `docs/2-semana-08.md`
+    (pieza `in`); peticiones de imágenes 17 y 18. Llevan `fam` 9 de las 12 (sin ella: causa,
+    consecuencia, ejemplo). El comprobador pasa: 228 palabras y 8 piezas. De paso, lo que dejaban
+    preparado las notas de la semana 5: «desagradecido» entra en `fam` de `agradecido` (pieza `des`) y
+    las 5 preguntas del punto 53 ya están en las fichas. `test_docs` y `test_contenido` pasan.
+    **Para Iván (puntos 103 a 107; si dice que no, se cambia):** 103) la pieza `des-` suma desatar,
+    descolocar y desagradable a deshacer, desordenar y desunir; 104) la pieza `in-, im-` suma incómodo
+    e inútil (de `cómodo` y `útil`, 1.º); 105) parejas con la misma historia: `posible`-`imposible`
+    (Lola y los saltos), `causa`-`consecuencia` (Bruno y la ventana) y `visible`-`invisible` (Nerea);
+    106) los ejemplos de `causa` y `consecuencia` son parejas con flecha («Pisar un charco → los
+    calcetines mojados»); 107) `ejemplo` no lleva tarea `familia` ni pregunta de `relaciona`, y
+    `rehacer` comparte con `repetir` la pregunta «volver a hacer» («También vale»)
+  - [ ] Semanas 9 y 10 (piezas `-oso` y `-ero, -era`) · Opus, esfuerzo alto
+  - [ ] **Lista de las semanas 11 a 30 de 2.º** (120 palabras y 20 piezas) en `docs/lista-2-semanas-11-30.md`,
+    con los criterios de la lista de 1.º (`docs/lista-1-semanas-11-30.md`): sin repetir ninguna de las 180
+    de 1.º ni de las 60 de 2.º, y cada pieza con ejemplos que se desmonten (P6). Plan corto y esperar el sí
+    de Iván · Opus o Fable, esfuerzo alto
+  - [ ] Fichas de las semanas 11 a 30 de 2.º, de dos en dos, y una revisión independiente por Sonnet al final
 - [ ] 2.2 `curso` y `pie` en los datos, dentro del paso 3.1 (tests 118-120) · Sonnet, esfuerzo alto
 - [ ] 2.3 Pieza: `PIEZA`, presentación, su sitio en «Hoy» y séptima tarjeta (tests 121-127), después
   del paso 3.3 · Sonnet, esfuerzo medio
