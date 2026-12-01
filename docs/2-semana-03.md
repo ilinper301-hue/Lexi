@@ -4,7 +4,7 @@ Seis palabras y la pieza de la semana, escritas con las normas de `docs/pedagogi
 `docs/segundo.md`. Al programar, cada ficha pasa tal cual a `src/js/palabras/2s03-<id>.js` y la pieza
 a `src/js/piezas/2s03-or.js`.
 
-**Pendiente de la revisión de Iván.**
+**Aprobada por Iván el 02-12-2026** (puntos 41 a 53 de `ESTADO.md`).
 
 ## Las seis palabras
 

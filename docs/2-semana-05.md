@@ -7,7 +7,7 @@ a `src/js/piezas/2s05-enlaces.js`.
 Esta semana trae tres palabras de tipo `enlace` (mientras, en cambio, por eso), como la semana 5 de
 1.º. Lee las notas del final antes de programarlas.
 
-**Pendiente de la revisión de Iván.**
+**Aprobada por Iván el 02-12-2026** (puntos 41 a 53 de `ESTADO.md`).
 
 ## Las seis palabras
 
@@ -17,6 +17,7 @@ PALABRA({
   tipo: 'enlace', nivel: 2, curso: 2, semana: 5, bloque: 'pensar',
   def: 'Decimos «mientras» para contar dos cosas que pasan a la vez, al mismo tiempo.',
   otro: null,
+  pregunta: '¿Pueden pasar a la vez?',
   escena: { img: 'mientras.webp', texto: 'Es la hora de la cena. El padre de Noelia fríe las croquetas. A la vez, Noelia coloca los vasos y los platos. Noelia pone la mesa mientras su padre cocina.' },
   contextos: [
     'Mientras la maestra lee el cuento, nosotros escuchamos en silencio.',
@@ -48,6 +49,7 @@ PALABRA({
   tipo: 'enlace', nivel: 2, curso: 2, semana: 5, bloque: 'pensar',
   def: 'Decimos «en cambio» para contar que una cosa es distinta de la que acabamos de decir.',
   otro: null,
+  pregunta: '¿Está bien dicho con «en cambio»?',
   escena: { img: 'en-cambio.webp', texto: 'Sara y su hermano Diego van a la heladería. Sara pide el helado de fresa, como siempre. A Diego la fresa no le gusta nada. Sara elige fresa; Diego, en cambio, elige chocolate.' },
   contextos: [
     'Mi cuarto es pequeño. El de mi hermana, en cambio, es enorme.',
@@ -79,6 +81,7 @@ PALABRA({
   tipo: 'enlace', nivel: 2, curso: 2, semana: 5, bloque: 'pensar',
   def: 'Decimos «por eso» para contar lo que pasa porque antes ha pasado otra cosa.',
   otro: null,
+  pregunta: '¿Está bien dicho con «por eso»?',
   escena: { img: 'por-eso.webp', texto: 'Anoche Tiago se quedó leyendo hasta muy tarde. Esta mañana se le cierran los ojos y bosteza sin parar. «¿Qué te pasa?», pregunta su abuela. Tiago durmió poco; por eso tiene tanto sueño.' },
   contextos: [
     'Ha llovido mucho; por eso hay charcos en el patio.',
@@ -110,6 +113,7 @@ PALABRA({
   tipo: 'cualidad', nivel: 2, curso: 2, semana: 5, bloque: 'como-son',
   def: 'Algo es cercano cuando está a poca distancia: se llega enseguida.',
   otro: 'También es cercana una persona con la que tienes mucha confianza.',
+  pregunta: '¿Es cercano para nosotros, aquí?',
   escena: { img: 'cercano.webp', texto: 'Vega sale de casa con su mochila. Cruza una calle, dobla la esquina y ya está en la puerta del cole. Tarda solo dos minutos andando. Vega va a un colegio cercano a su casa.' },
   contextos: [
     'Compramos el pan en una tienda cercana a casa.',
@@ -151,6 +155,7 @@ PALABRA({
   tipo: 'cualidad', nivel: 2, curso: 2, semana: 5, bloque: 'como-son',
   def: 'Algo es lejano cuando está a mucha distancia: se tarda mucho en llegar.',
   otro: 'También es lejano lo que pasó hace muchísimo tiempo: «en tiempos lejanos».',
+  pregunta: '¿Es lejano para nosotros, aquí?',
   escena: { img: 'lejano.webp', texto: 'En verano, Vega visita a sus abuelos. Sale en coche por la mañana, come por el camino y sigue viajando toda la tarde. Cuando llega, ya es de noche. Los abuelos de Vega viven en un pueblo lejano.' },
   contextos: [
     'Las estrellas son soles muy lejanos.',
@@ -214,11 +219,12 @@ PALABRA({
   ],
   acaba: ['Estoy agradecido a… porque…', 'Cuando estoy agradecido a alguien, yo…'],
   habla: 'Piensa en alguien que te ha ayudado esta semana. Cuéntale a tu compañero quién fue y cómo le diste las gracias.',
-  rel: { parecida: ['que quiere dar las gracias'], contraria: [], familia: ['agradecer', 'gracias', 'agradecimiento'], mas: ['desagradecido', 'reconocido'] },
+  rel: { parecida: ['que quiere dar las gracias'], contraria: [], familia: ['agradecer', 'gracias', 'agradecimiento', 'desagradecido'], mas: ['reconocido'] },
   fam: {
     si: [
       { p: 'agradecer', t: 'Te quiero ___ que me hayas esperado.' },
-      { p: 'gracias', t: 'Cuando alguien te ayuda, le dices: «¡Muchas ___!».' }
+      { p: 'gracias', t: 'Cuando alguien te ayuda, le dices: «¡Muchas ___!».' },
+      { p: 'desagradecido', t: 'Le ayudé y ni me lo agradeció: ¡qué ___!', pieza: 'des' }
     ],
     no: [
       { p: 'agrio', por: 'Agrio es el sabor del limón; no tiene que ver con estar agradecido.' },
@@ -264,7 +270,7 @@ PIEZA({
   `ser-vivo`. Las palmadas son tres: en-cam-bio, por-e-so.
 - **Palabras de tipo `enlace`:** valen las notas de `docs/semana-05.md` (1.º). En la tarea `ejemplo`
   cada texto es una frase o una pareja de acciones, y la pregunta en pantalla no puede ser «¿Es o no
-  es…?». Preguntas para el campo `pregunta` (pendiente, punto 3 de `ESTADO.md`):
+  es…?». Preguntas del campo `pregunta` (ya escritas en las fichas, punto 53 de `ESTADO.md`):
   - `mientras`: «¿Pueden pasar a la vez?». Los tres «no» son cosas que van una detrás de otra.
   - `en cambio`: «¿Está bien dicho con "en cambio"?».
   - `por eso`: «¿Está bien dicho con "por eso"?».
@@ -292,8 +298,8 @@ PIEZA({
 - `agradecido`: su gesto es el de `generoso` (semana 3) **al revés**: allí se da, aquí se recibe. No
   ponerlos juntos en «¿Qué palabra es?». El no-ejemplo «Ganar tú solo una carrera» lo separa de
   `orgulloso` (1.º): agradecido se está siempre **a alguien**.
-- **`familia`:** la llevan cercano, lejano y agradecido. «desagradecido» está en `rel.mas`: llevará la
-  pieza `des-` de la semana 7 y se puede añadir a `fam` entonces.
+- **`familia`:** la llevan cercano, lejano y agradecido. «desagradecido» lleva la pieza `des-` de la
+  semana 7: se añadió a `fam` al escribir esa semana (02-12-2026) y espera a que la pieza esté presentada.
 - En la pieza, el campo `b` de cada ejemplo dice para qué sirve el enlace (en las otras piezas es la
   segunda palabra de la pareja). Los ejemplos van en el orden de la historia, no por cursos.
 - La pieza `enlaces` recupera `primero`, `después` y `finalmente` de 1.º. Si la clase no hizo 1.º con
