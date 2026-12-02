@@ -192,7 +192,7 @@ PALABRA({
   ],
   acaba: ['Soy cariñoso con… cuando…', 'Para demostrar que quiero a alguien, yo…'],
   habla: 'Contad entre los dos quién es la persona más cariñosa que conocéis. ¿Qué hace?',
-  rel: { parecida: ['tierno'], contraria: [], familia: ['cariño'], mas: ['amable', 'educado', 'mimoso'] }
+  rel: { parecida: [], contraria: [], familia: ['cariño'], mas: ['amable', 'educado', 'mimoso', 'tierno'] }
 });
 ```
 

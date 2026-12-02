@@ -130,7 +130,7 @@ PALABRA({
   ],
   acaba: ['Mi juguete más resistente es… porque…', 'Una mochila tiene que ser resistente porque…'],
   habla: '¿Qué cosa resistente tienes desde hace mucho tiempo y no se rompe?',
-  rel: { parecida: ['fuerte', 'duro'], contraria: ['frágil', 'delicado'], familia: ['resistir', 'resistencia'] }
+  rel: { parecida: ['fuerte'], contraria: ['frágil', 'delicado'], familia: ['resistir', 'resistencia'], mas: ['duro'] }
 });
 
 PALABRA({

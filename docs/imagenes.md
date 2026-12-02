@@ -607,6 +607,28 @@ Sin números ni letras: las cuentas, con puntos y signos dibujados.
 | `macizo` | **El mismo bosque, la misma niña y el mismo abuelo** de `hueco`: un tronco recién cortado, con el corte redondo lleno de madera y anillos; la niña da golpecitos con los nudillos y el abuelo se apoya en un hacha pequeña. |
 | `despistado` | La puerta de una clase al salir al recreo: una niña distraída, mirando hacia arriba, sale con una chaqueta que le queda enorme; detrás, un niño la señala riéndose y en una mesa se ve su bocadillo olvidado. |
 
+### Petición 33 · 2.º, semana 23
+
+| id | Qué debe verse |
+|---|---|
+| `al-principio` | Una piscina cubierta partida en dos mitades: a la izquierda, un niño pequeño agarrado al borde con cara de miedo y lágrimas; a la derecha, **el mismo niño** saltando contento al agua. |
+| `por-fin` | La puerta de un autobús escolar: una niña con mochila sube el escalón con los brazos en alto, muy contenta; su madre la despide desde la acera. |
+| `aunque` | El patio de un colegio con un partido de fútbol: en primer plano, un niño sentado en un banco con un pie vendado, animando a su equipo con los brazos levantados. |
+| `temprano` | La puerta de un colegio todavía cerrada, con el cielo de amanecer (rosa y azul claro) y las farolas aún encendidas; un niño con mochila y su padre esperan delante, solos. |
+| `tarde` | **El mismo colegio, el mismo niño y el mismo padre** de `temprano`, a pleno día: el niño entra corriendo por la puerta de la clase, despeinado, y al fondo sus compañeros ya están sentados leyendo. |
+| `intrigado` | Una clase: una niña de pie junto a la mesa de la maestra mira muy de cerca una caja de cartón cerrada con agujeritos, con los ojos entornados y una mano en la barbilla. |
+
+### Petición 34 · 2.º, semana 24
+
+| id | Qué debe verse |
+|---|---|
+| `comprender` | Un dormitorio a oscuras: una abuela ilumina con una linterna una pelota que sostiene en la mano; a su lado, un niño en pijama mira la pelota y sonríe con la boca abierta, como quien acaba de entender. |
+| `ilustrar` | Una mesa de clase: una niña dibuja con lápices de colores un dragón asustado escondido detrás de una roca, en una hoja pegada al lado de otra hoja con renglones escritos (rayas grises, sin letras que se lean). |
+| `dato` | Una mesa de clase vista desde arriba: una hoja con el dibujo de un autobús lleno de niños y otros niños subiendo; una mano de niña rodea con un lápiz a los niños que suben. Sin números ni letras. |
+| `tierno` | Una panadería: una abuela y su nieto; el niño sostiene una barra de pan recién hecha y la aprieta un poco con los dedos, y el pan se hunde. Se ve el vapor del pan calentito. |
+| `duro` | **El mismo niño** de `tierno`, en la cocina de su casa: intenta morder un trozo de la misma barra de pan, ya del día siguiente, con cara de esfuerzo; el pan no cede. |
+| `arrepentido` | Un patio de recreo: en primer plano, un niño quieto con la pelota en los brazos y cara de pena, mirando a una niña que llora sentada en un rincón al fondo. |
+
 ### Peticiones siguientes
 
 Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 11 a 30 de 2.º).
@@ -620,7 +642,7 @@ Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 
   `cercano`-`lejano`, `humedo`-`seco`, `posible`-`imposible`, `causa`-`consecuencia`,
   `visible`-`invisible`, `peligroso`-`seguro`, `solido`-`liquido`, `anterior`-`posterior`,
   `agil`-`torpe`, `dulce`-`amargo`, `tenso`-`flojo`, `vertebrado`-`invertebrado`, `oviparo`-`viviparo`,
-  `herbivoro`-`carnivoro`, `grueso`-`fino`, `horizontal`-`vertical`, `liso`-`rugoso`, `caro`-`barato`, `olivo`-`cosecha`, `par`-`impar` y `hueco`-`macizo`.
+  `herbivoro`-`carnivoro`, `grueso`-`fino`, `horizontal`-`vertical`, `liso`-`rugoso`, `caro`-`barato`, `olivo`-`cosecha`, `par`-`impar`, `hueco`-`macizo`, `temprano`-`tarde` y `tierno`-`duro`.
 - Si la otra IA mete texto o números en la imagen, mejor repetirla que arreglarla.
 - Si Iván cambia alguna palabra de la lista, se cambia también su fila aquí.
 

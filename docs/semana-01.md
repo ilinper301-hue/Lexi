@@ -156,7 +156,7 @@ PALABRA({
   ],
   acaba: ['Hay que tener cuidado con las cosas frágiles porque…', 'En mi casa hay algo frágil: …'],
   habla: '¿Qué cosa frágil hay en tu casa? ¿Cómo la cuidáis?',
-  rel: { parecida: ['delicado'], contraria: ['resistente', 'duro'], familia: ['fragilidad'] }
+  rel: { parecida: ['delicado'], contraria: ['resistente'], familia: ['fragilidad'], mas: ['duro'] }
 });
 
 PALABRA({

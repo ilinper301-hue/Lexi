@@ -71,8 +71,8 @@ t('35. rotación: paso 2 sentido, ejemplo, elige, sentido…; paso 3 acaba, habl
   let a = reg(2), v = [];
   for (let i = 0; i < 7; i++) { const x = elegirTarea(a, FRAGIL, d(17), { otras: 2 }); v.push(x); a = tareaHecha(a, x); }
   igual(v, ['sentido', 'ejemplo', 'elige', 'gesto', 'sentido', 'ejemplo', 'elige']);
-  a = reg(3); v = [];
-  for (let i = 0; i < 6; i++) { const x = elegirTarea(a, FRAGIL, d(17), { otras: 2 }); v.push(x); a = tareaHecha(a, x); }
+  a = reg(3); v = [];  /* `enorme`: tiene pregunta de `relaciona` sin otras palabras presentadas («gigante») */
+  for (let i = 0; i < 6; i++) { const x = elegirTarea(a, ficha('enorme'), d(17), { otras: 2 }); v.push(x); a = tareaHecha(a, x); }
   igual(v, ['acaba', 'habla', 'relaciona', 'acaba', 'habla', 'relaciona']);
   /* gana la que menos veces se ha hecho; a igualdad, el orden fijo */
   assert.strictEqual(elegirTarea(reg(2, { sentido: 3, ejemplo: 1, elige: 2, gesto: 2 }, 'elige'), FRAGIL, d(17), { otras: 2 }), 'ejemplo');
@@ -205,16 +205,16 @@ const { preguntaRelaciona } = A;
 const R_ = (id, palabra, rel) => ({ ...JSON.parse(JSON.stringify(A.palabraPorId('observar'))), id, palabra, rel: { parecida: [], contraria: [], familia: [], ...rel } });
 const DIM = R_('diminuto', 'diminuto', { parecida: ['muy pequeño'], contraria: ['enorme'] });
 const DEL = R_('delicado', 'delicado', { parecida: ['frágil'], contraria: ['resistente', 'fuerte'] });
-const RES = R_('resistente', 'resistente', { parecida: ['fuerte', 'duro'], contraria: ['frágil', 'delicado'] });
+const RES = R_('resistente', 'resistente', { parecida: ['fuerte'], contraria: ['frágil', 'delicado'] });
 const sinT = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), ENORME = ficha('enorme'), qs = (p, pr) => A.preguntasRelaciona(p, pr).map(x => x.q);
 t('67. `relaciona` no está disponible para comparar, curioso, ser vivo ni estación (L3)', () => {
   for (const id of ['comparar', 'curioso']) assert(!tareasDisponibles(ficha(id), 2, A.PALABRAS).includes('relaciona'), id);
   for (const p of [R_('ser-vivo', 'ser vivo', {}), R_('estacion', 'estación', {})]) assert(!tareasDisponibles(p, 2, [p]).includes('relaciona'), p.id);
   assert(tareasDisponibles(ENORME, 2, []).includes('relaciona'));
 });
-t('68. `frágil`: solo vale «duro»; con delicado y resistente presentadas valen las tres (L2)', () => {
-  igual(qs(FRAGIL, [FRAGIL]), ['duro']);
-  igual(qs(FRAGIL, [FRAGIL, DEL, RES]).sort(), ['delicado', 'duro', 'resistente']);
+t('68. `frágil`: sin delicado ni resistente presentadas no tiene pregunta; con ellas valen las dos (L2; «duro» va en rel.mas desde 2.º, semana 24)', () => {
+  igual(qs(FRAGIL, [FRAGIL]), []);
+  igual(qs(FRAGIL, [FRAGIL, DEL, RES]).sort(), ['delicado', 'resistente']);
 });
 t('69. orden de `enorme`: gigante, diminuto, muy grande; sin `diminuto` presentada: gigante, muy grande (L4)', () => {
   igual(qs(ENORME, [ENORME, DIM]), ['gigante', 'diminuto', 'muy grande']); igual(qs(ENORME, [ENORME]), ['gigante', 'muy grande']);

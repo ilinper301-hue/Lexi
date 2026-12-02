@@ -114,7 +114,7 @@ Sin marca: ya está así en la ficha. **↷** pasa a `rel.mas` (no se pregunta; 
 | 1 | comparar | — | — | |
 | 1 | ordenar | — | mezclar | ↷ desordenar · colocar (no son lo mismo) |
 | 1 | enorme | gigante · muy grande | diminuto\* | |
-| 1 | frágil | delicado\* | resistente\* · duro | |
+| 1 | frágil | delicado\* | resistente\* | ↷ duro (palabra de 2.º, semana 24) |
 | 1 | curioso | — | — | |
 | 2 | señalar | marcar | — | ↷ indicar |
 | 2 | completar | terminar · rellenar | dejar a medias | |
@@ -136,7 +136,7 @@ Sin marca: ya está así en la ficha. **↷** pasa a `rel.mas` (no se pregunta; 
 | 4 | agotado | muy cansado | descansado | ↷ rendido |
 | 5 | primero | para empezar · antes de nada | finalmente\* · por último | |
 | 5 | después | luego · más tarde | antes | |
-| 5 | finalmente | por último · al final · por fin | primero\* | |
+| 5 | finalmente | por último · al final | primero\* | ↷ por fin (palabra de 2.º, semana 23) |
 | 5 | antiguo | de hace mucho tiempo | moderno\* · nuevo | |
 | 5 | moderno | nuevo | antiguo\* | ↷ actual |
 | 5 | proteger | cuidar · defender | dañar | |
@@ -155,7 +155,7 @@ Sin marca: ya está así en la ficha. **↷** pasa a `rel.mas` (no se pregunta; 
 | 8 | problema | lío | solución\* | ↷ dificultad |
 | 8 | solución | arreglo · respuesta | problema\* | |
 | 8 | pista | ✎ una ayuda para adivinar | — | ↷ señal, ayuda |
-| 8 | resistente | fuerte · duro | frágil\* · delicado\* | |
+| 8 | resistente | fuerte | frágil\* · delicado\* | ↷ duro (palabra de 2.º, semana 24) |
 | 8 | delicado | frágil\* | resistente\* · fuerte | ↷ fino |
 | 8 | nervioso | inquieto | tranquilo\* · calmado | ↷ intranquilo |
 | 9 | compartir | repartir · dar una parte | ✎ quedárselo todo | ↷ guardarse |
@@ -227,7 +227,7 @@ una palabra de cada pareja. Mientras tanto, esta lista se guarda como dato para 
 65. Paso 2 con dos días buenos, los dos de `gesto`: no sube. Con uno de `gesto` y otro de `sentido`: sube (G8).
 66. «Pocos» en `gesto`: baja un paso y borra los días buenos, como cualquier tarea de entender (G9).
 67. `relaciona` no está disponible para comparar, curioso, ser vivo ni estación (L3).
-68. `frágil` en la semana 1: solo vale «duro»; con `delicado` y `resistente` presentadas valen las tres (L2).
+68. `frágil` en la semana 1: no tiene pregunta; con `delicado` y `resistente` presentadas valen las dos (L2). Hasta el 02-12-2026 valía también «duro», que pasó a `rel.mas` al ser palabra de 2.º.
 69. Orden de preguntas de `enorme`: gigante, diminuto, muy grande; si `diminuto` no está presentada: gigante, muy grande (L4).
 70. Nunca la misma pregunta dos veces seguidas si la palabra tiene más de una (L4, T7).
 71. Antes de «Ver la respuesta» el HTML no contiene la palabra ni su imagen; con «Una pista», la imagen sí (L5).

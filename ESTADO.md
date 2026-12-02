@@ -591,8 +591,32 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
       mano; anclas: operación, tabla y derecho; 145) pieza `-ero, -era`: se suma «llavero», y en `prueba`
       «panadero» es un «no» para recordar la otra idea de la pieza (semana 10); `despistado` se dice con
       «está»
-    - [ ] Semanas 23 y 24 (pieza enlaces para contar un cuento y `-eza, -ura`) · Opus o Fable, esfuerzo
-      alto · **chat nuevo recomendado**
+    - [x] Semanas 23 y 24 (02-12-2026, Opus): `docs/2-semana-23.md` (pieza `enlaces-cuento`) y
+      `docs/2-semana-24.md` (pieza `eza-ura`); peticiones de imágenes 33 y 34. Llevan `fam` 4 de las 12
+      (tarde, comprender, ilustrar, duro). Comprobador: 324 palabras y 24 piezas, sin errores; todos los
+      tests y la prueba de humo pasan. Punto 119 aplicado (abajo, 151); `sw.js` = `lexi-pwa-65`.
+      **Para Iván (puntos 146 a 153; si dice que no, se cambia):** 146) parejas con la misma historia:
+      `temprano`-`tarde` (Lucas y su padre: la puerta del cole aún cerrada y la clase ya empezada) y
+      `tierno`-`duro` (Daniel y su abuela: la barra de pan recién hecha y al día siguiente); 147) `tierno`
+      lleva de primer significado «blandito, fácil de cortar o morder» (por eso es pareja de `duro`) y de
+      segundo, el bebé o el gatito tiernos; la lista lo tenía al revés. «ternura», en la pieza, sale del
+      segundo y la frase lo explica; 148) segundos significados: `tarde` (la tarde) y `duro` («un trabajo
+      duro»; la lista decía «un examen duro»); 149) preguntas de `relaciona`: `al principio`, «al comienzo»
+      (no «para empezar», que es de `primero`) y «lo contrario de al final»; `por fin`, «al fin»; `aunque`,
+      «a pesar de que»; `tierno`, «fácil de morder» («blandito» es de `suave`); `duro`, «lo contrario de
+      blando» y de `tierno`; `dato` sin pregunta; 150) `intrigado` y `arrepentido` se dicen con «está»;
+      sin `fam`: los tres enlaces, `temprano`, `intrigado`, `dato`, `tierno` y `arrepentido`; 151) punto
+      119: «duro» pasa a `rel.mas` de `frágil` (el cristal es duro y frágil) y de `resistente`, y «por fin»
+      a `rel.mas` de `finalmente`, también en `src/` (tests 35 y 68 ajustados: `frágil` se queda sin
+      pregunta de `relaciona` hasta presentar `delicado` o `resistente`); «tierno» pasa a `rel.mas` de
+      `cariñoso` (1.º, semana 28, solo `docs/`), que se queda sin pregunta de `relaciona` (si prefieres,
+      «mimoso» puede ser su parecida); 152) «anchura», «torpeza» y «dulzura» (fichas hechas) no llevan
+      `pieza: 'eza-ura'`: tienen solo 2 palabras de familia y se quedarían sin tarea `familia` hasta la
+      semana 24; 153) gestos a vigilar: `al principio` (abrir un libro) con `finalmente` y `consultar`;
+      `aunque` con `esforzarse`; `temprano` con `aburrido`; `comprender` (encajar un puzle) con `unir`;
+      `ilustrar` con `artista`
+    - [ ] Semanas 25 y 26 (Medio: la localidad y sus servicios, pieza `-ería`; pieza `-ble`) · Opus o
+      Fable, esfuerzo alto
 - [ ] 2.2 `curso` y `pie` en los datos, dentro del paso 3.1 (tests 118-120) · Sonnet, esfuerzo alto
 - [ ] 2.3 Pieza: `PIEZA`, presentación, su sitio en «Hoy» y séptima tarjeta (tests 121-127), después
   del paso 3.3 · Sonnet, esfuerzo medio

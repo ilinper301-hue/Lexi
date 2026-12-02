@@ -100,7 +100,7 @@ PALABRA({
   pregunta: '¿Es lo último?',
   acaba: ['Me levanté, desayuné, me vestí y, finalmente, …', 'Esperamos mucho rato en la parada y, finalmente, …'],
   habla: 'Cuenta tres cosas que haces antes de dormir. Usa «primero», «después» y «finalmente».',
-  rel: { parecida: ['por último', 'al final', 'por fin'], contraria: ['primero'], familia: ['final', 'finalizar'] }
+  rel: { parecida: ['por último', 'al final'], contraria: ['primero'], familia: ['final', 'finalizar'], mas: ['por fin'] }
 });
 
 PALABRA({
