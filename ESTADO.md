@@ -574,8 +574,25 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
       con «ha sido» (lo que hizo), no «es»; 139) segundo significado de `cosecha` (lo que se recoge) y
       sin preguntas de `relaciona`: `cifra`, `docena` (su parecida sería «doce», de su familia), `tallo`,
       `fruto` y `olivo`
-    - [ ] Semanas 21 y 22 (pieza «Una palabra, dos significados», tipo nuevo `significados`, y `-ero, -era`
-      otra vez) · Opus o Fable, esfuerzo alto · **chat nuevo recomendado**
+    - [x] Semanas 21 y 22 (02-12-2026, Opus): `docs/2-semana-21.md` (pieza `significados`, tipo nuevo) y
+      `docs/2-semana-22.md` (pieza `ero-guardar`, `-ero, -era` otra vez); peticiones de imágenes 31 y 32.
+      Llevan `fam` 2 de las 12 (par, despistado). Comprobador: 312 palabras y 22 piezas, sin errores;
+      todos los tests y la prueba de humo pasan. Puntos 119 y 120 aplicados (abajo). `sw.js` = `lexi-pwa-64`.
+      **Para Iván (puntos 140 a 145; si dice que no, se cambia):** 140) parejas con la misma historia:
+      `par`-`impar` (Educación Física con el mismo maestro: ocho niños y siete) y `hueco`-`macizo` (Lola y
+      su abuelo en el bosque: el tronco viejo y el recién cortado); 141) `par` e `impar` no se preguntan la
+      una a la otra (misma familia, como el punto 127) y se quedan sin pregunta de `relaciona`;
+      142) primeros significados: `tabla` es la tabla de datos de los enunciados y `derecho`, los derechos
+      de los niños; segundos (`otro`): `operación` (la del médico), `tabla` (de madera), `par` (un par de
+      calcetines), `derecho` (recto) y `hueco` (un sitio libre); 143) punto 119: «derecho» pasa a `rel.mas`
+      de `recto` y `torcido` (1.º, semana 19, solo `docs/`), y `recto` se queda sin «Se parece a…»; punto
+      120: «despistado» sale de la familia de `pista` (también en `src/`); 144) pieza `significados`: en
+      `a` la palabra y en `b` sus dos significados separados por « · »; la clase hace un 1 y un 2 con la
+      mano; anclas: operación, tabla y derecho; 145) pieza `-ero, -era`: se suma «llavero», y en `prueba`
+      «panadero» es un «no» para recordar la otra idea de la pieza (semana 10); `despistado` se dice con
+      «está»
+    - [ ] Semanas 23 y 24 (pieza enlaces para contar un cuento y `-eza, -ura`) · Opus o Fable, esfuerzo
+      alto · **chat nuevo recomendado**
 - [ ] 2.2 `curso` y `pie` en los datos, dentro del paso 3.1 (tests 118-120) · Sonnet, esfuerzo alto
 - [ ] 2.3 Pieza: `PIEZA`, presentación, su sitio en «Hoy» y séptima tarjeta (tests 121-127), después
   del paso 3.3 · Sonnet, esfuerzo medio

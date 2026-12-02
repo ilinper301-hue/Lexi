@@ -130,7 +130,7 @@ PALABRA({
   ],
   acaba: ['En mi clase hay algo recto: …', 'Para hacer una raya recta, yo…'],
   habla: 'Busca en la clase tres cosas rectas y enséñaselas a tu compañero.',
-  rel: { parecida: ['derecho'], contraria: ['torcido', 'curvo'], familia: ['recta', 'rectángulo'] }
+  rel: { parecida: [], contraria: ['torcido', 'curvo'], familia: ['recta', 'rectángulo'], mas: ['derecho'] }
 });
 
 PALABRA({
@@ -161,7 +161,7 @@ PALABRA({
   ],
   acaba: ['Una vez se me quedó algo torcido: …', 'Si veo un cuadro torcido, yo…'],
   habla: 'Cuenta a tu compañero algo que se te torció y cómo lo arreglaste.',
-  rel: { parecida: ['doblado'], contraria: ['recto', 'derecho'], familia: ['torcer'], mas: ['ladeado', 'curvo'] }
+  rel: { parecida: ['doblado'], contraria: ['recto'], familia: ['torcer'], mas: ['ladeado', 'curvo', 'derecho'] }
 });
 
 PALABRA({
@@ -210,9 +210,9 @@ PALABRA({
 - `continuar` frente a `repetir` (semana 7): continuar es seguir **por donde te quedaste**; repetir es
   hacerlo **otra vez**. El no-ejemplo «Leer el mismo cuento otra vez desde el principio» es justo
   repetir. Su pregunta «Se parece a…» es `seguir` y «Lo contrario de…», `parar`.
-- `recto` y `torcido` son contrarias (`sep: 'recto-torcido'`). `derecho` es la pregunta «Se parece a…»
-  de `recto` y «Lo contrario de…» de `torcido`: son preguntas distintas y no chocan (como `difícil` con
-  `complicado` y `sencillo`). Ojo: «derecho» aquí es «recto», no «la mano derecha».
+- `recto` y `torcido` son contrarias (`sep: 'recto-torcido'`). «derecho» va en `rel.mas` de las dos
+  (punto 119, 02-12-2026): ahora es palabra de 2.º (semana 21), con «los derechos de los niños» como
+  primer significado y «recto» como segundo. `recto` se queda sin pregunta «Se parece a…».
 - `aburrido`: segundo significado, «una película aburrida» (`otro`). La lista lo ponía contrario de
   `curioso`, pero no lo es: va en `rel.mas`, y la pregunta «Lo contrario de…» es `entretenido`. Su
   no-ejemplo cercano es estar cansado (`agotado`, semana 4).

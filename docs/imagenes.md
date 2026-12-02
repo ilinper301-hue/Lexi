@@ -583,6 +583,30 @@ Plantas reconocibles, sin texto.
 | `olivo` | Un campo de Andalucía: una niña y su abuelo junto a un olivo de tronco retorcido y hojas plateadas, con aceitunas verdes y negras colgando. |
 | `cosecha` | **El mismo campo, la misma niña y el mismo abuelo** de `olivo`, en invierno: unas mantas grandes en el suelo bajo el olivo, llenas de aceitunas; el abuelo mueve una rama con un palo y la niña mete aceitunas en una caja. |
 
+### Petición 31 · 2.º, semana 21
+
+Sin números ni letras: las cuentas, con puntos y signos dibujados.
+
+| id | Qué debe verse |
+|---|---|
+| `multiplicar` | Una mesa de cocina con tres platos iguales en fila y dos galletas en cada plato; un niño termina de poner el último plato y su hermana mayor señala los platos uno a uno con el dedo. |
+| `operacion` | Una pizarra de clase con tres puntos gordos, un signo más grande y cuatro puntos gordos; una niña de pie delante señala los puntos y sonríe, con la mano de la otra niña levantada al fondo. |
+| `tabla` | Una pizarra con una cuadrícula dibujada con tiza: en la primera columna, un plátano, una fresa y una naranja dibujados; en cada fila, varias cruces. Un niño pone una cruz y la clase mira desde las mesas. |
+| `par` | Un gimnasio de colegio: ocho niños y niñas cogidos de la mano de dos en dos, formando cuatro parejas, y un maestro con silbato que los mira contento. Que se cuenten bien: ocho, sin nadie suelto. |
+| `impar` | **El mismo gimnasio y el mismo maestro** de `par`: siete niños, tres parejas cogidas de la mano y un niño solo a un lado, mirando a los demás con las manos abiertas. |
+| `derecho` | Una asamblea de clase: niños sentados en corro en el suelo y una maestra que enseña un cartel grande con dibujos de niños de distintos países que van al cole, juegan y comen juntos (sin letras); una niña levanta la mano. |
+
+### Petición 32 · 2.º, semana 22
+
+| id | Qué debe verse |
+|---|---|
+| `recipiente` | Una cocina: una niña con la mochila de excursión abierta; su padre le da una botella de agua, una caja de galletas y una fiambrera con fresas. |
+| `capacidad` | Una cocina: un niño y su madre llenando una jarra de cristal con limonada desde un vaso; la jarra está llena hasta arriba y la limonada empieza a salirse por el borde. Tres vasos vacíos al lado. |
+| `litro` | Un pasillo de una tienda de barrio: un niño coge de la estantería un cartón de leche (sin letras ni marca) y se lo enseña a su abuela, que lleva la cesta. |
+| `hueco` | Un bosque: un tronco viejo tumbado en el suelo, hueco de lado a lado; una niña agachada mira por un extremo y, al otro lado del tronco, se ve la cara de su abuelo agachado que la saluda. |
+| `macizo` | **El mismo bosque, la misma niña y el mismo abuelo** de `hueco`: un tronco recién cortado, con el corte redondo lleno de madera y anillos; la niña da golpecitos con los nudillos y el abuelo se apoya en un hacha pequeña. |
+| `despistado` | La puerta de una clase al salir al recreo: una niña distraída, mirando hacia arriba, sale con una chaqueta que le queda enorme; detrás, un niño la señala riéndose y en una mesa se ve su bocadillo olvidado. |
+
 ### Peticiones siguientes
 
 Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 11 a 30 de 2.º).
@@ -596,7 +620,7 @@ Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 
   `cercano`-`lejano`, `humedo`-`seco`, `posible`-`imposible`, `causa`-`consecuencia`,
   `visible`-`invisible`, `peligroso`-`seguro`, `solido`-`liquido`, `anterior`-`posterior`,
   `agil`-`torpe`, `dulce`-`amargo`, `tenso`-`flojo`, `vertebrado`-`invertebrado`, `oviparo`-`viviparo`,
-  `herbivoro`-`carnivoro`, `grueso`-`fino`, `horizontal`-`vertical`, `liso`-`rugoso`, `caro`-`barato` y `olivo`-`cosecha`.
+  `herbivoro`-`carnivoro`, `grueso`-`fino`, `horizontal`-`vertical`, `liso`-`rugoso`, `caro`-`barato`, `olivo`-`cosecha`, `par`-`impar` y `hueco`-`macizo`.
 - Si la otra IA mete texto o números en la imagen, mejor repetirla que arreglarla.
 - Si Iván cambia alguna palabra de la lista, se cambia también su fila aquí.
 
