@@ -515,6 +515,15 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
       `compuesta` y `significados`, dichos, `-ero` otra vez, gentilicios, temas de Medio, pistas de `rel`).
       Se queda `vivíparo`.
   - [ ] Fichas de las semanas 11 a 30 de 2.º, de dos en dos, y una revisión independiente por Sonnet al final
+    - [x] Semanas 11 y 12 (02-12-2026, Opus): `docs/2-semana-11.md` (pieza `ito`) y `docs/2-semana-12.md`
+      (pieza `mente`); peticiones de imágenes 21 y 22. Llevan `fam` 7 de las 12 (sin ella: anterior,
+      posterior, trazar, repasar, harto). Comprobador: 252 palabras y 12 piezas, sin errores. Parejas con
+      la misma historia: `anterior`-`posterior` (la fila del comedor) y `agil`-`torpe` (el circuito).
+      Punto 119 aplicado: «agrupar» pasa a `rel.mas` de `clasificar` (también en `src/`, `sw.js` =
+      `lexi-pwa-62`), «repasar» a `rel.mas` de `revisar`; punto 120: «anterior» sale de la familia de
+      `antes`. `torpe` se dice con «está» (un momento, no cómo es alguien). Todos los tests y la prueba
+      de humo pasan
+    - [ ] Semanas 13 y 14 (pieza `a-, en-` y `-ista`)
 - [ ] 2.2 `curso` y `pie` en los datos, dentro del paso 3.1 (tests 118-120) · Sonnet, esfuerzo alto
 - [ ] 2.3 Pieza: `PIEZA`, presentación, su sitio en «Hoy» y séptima tarjeta (tests 121-127), después
   del paso 3.3 · Sonnet, esfuerzo medio

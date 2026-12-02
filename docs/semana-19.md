@@ -36,7 +36,7 @@ PALABRA({
   pregunta: '¿Está bien dicho con «antes»?',
   acaba: ['Antes de venir al cole, yo…', 'Antes de dormir, en mi casa…'],
   habla: '¿Qué haces cada mañana antes de salir de casa? Cuéntaselo a tu compañero.',
-  rel: { parecida: [], contraria: ['después'], familia: ['anterior'], mas: ['primero', 'más pronto'] }
+  rel: { parecida: [], contraria: ['después'], familia: [], mas: ['primero', 'más pronto', 'anterior'] }
 });
 
 PALABRA({

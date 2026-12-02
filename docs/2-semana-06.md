@@ -120,7 +120,7 @@ PALABRA({
   ],
   acaba: ['Antes de entregar un trabajo lo reviso para…', 'Al revisar mi mochila me di cuenta de que…'],
   habla: '¿Qué revisas tú antes de salir de casa por la mañana? Cuéntaselo a tu compañero.',
-  rel: { parecida: ['repasar', 'mirar otra vez'], contraria: [], familia: ['revisión', 'revisor', 'revisora'], mas: ['comprobar', 'examinar', 'corregir'] },
+  rel: { parecida: ['mirar otra vez'], contraria: [], familia: ['revisión', 'revisor', 'revisora'], mas: ['comprobar', 'examinar', 'corregir', 'repasar'] },
   fam: {
     si: [
       { p: 'revisión', t: 'El coche pasó la ___ y estaba todo bien.' },

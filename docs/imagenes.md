@@ -469,6 +469,28 @@ Mismo estilo y mismo formato de entrega. Los `id` no se repiten con los de 1.º.
 | `liquido` | **La misma niña y la misma cocina** de `solido`: en el plato ya no hay cubito, sino un charquito de agua que corre hacia el borde; ella lo seca con un trapo. |
 | `localidad` | Vista desde el asiento de atrás de un coche: por la ventanilla se ve la entrada de un pueblo pequeño, con casas blancas, una plaza con fuente y un campanario; una niña se asoma, contenta. Sin carteles con letras. |
 
+### Petición 21 · 2.º, semana 11
+
+| id | Qué debe verse |
+|---|---|
+| `numerar` | Una niña en su pupitre con cuatro viñetas de un cuento delante (un pollito que sale del huevo, en cuatro momentos); con un lápiz escribe un número pequeño en la esquina de la última. Los números se ven como trazos, sin más letras. |
+| `agrupar` | Un niño sentado en el suelo de la clase con muchos palillos de colores; delante tiene tres montoncitos de diez atados con una goma y unos pocos sueltos al lado. |
+| `trozo` | Una mesa de cumpleaños con una tarta redonda de chocolate a la que le falta una porción; un niño con gorro de fiesta sostiene un plato con ese trozo y sonríe. |
+| `anterior` | Una fila de tres niños en la puerta del comedor del cole, vistos de lado: un niño delante, una niña en medio y otro niño detrás. Una monitora toca el hombro de la niña del medio y todos miran al niño de delante. |
+| `posterior` | **La misma fila y los mismos niños** de `anterior`: ahora el niño de detrás levanta la mano y la monitora lo mira. |
+| `ilusionado` | Una niña en su cuarto, de noche, junto a una mochila preparada con gorra y cantimplora; en la pared, un calendario con varios días tachados y un dibujo de un conejo en uno de ellos. Cara de muchas ganas. |
+
+### Petición 22 · 2.º, semana 12
+
+| id | Qué debe verse |
+|---|---|
+| `emparejar` | Un niño sentado en la cama con un montón de calcetines de colores y rayas; ya ha doblado juntos varios pares iguales y sostiene dos de rayas iguales, uno en cada mano. |
+| `trazar` | Primer plano de una mano de niña sujetando una regla sobre una ficha y pasando el lápiz por el borde, de un punto a otro; la línea está a medio hacer. |
+| `repasar` | Un niño en la mesa de la cocina leyendo una lista de palabras en una hoja (rayas en vez de letras); a su lado, su hermana mayor con la hoja en la mano, preguntándole. |
+| `agil` | Un patio de Educación Física con un circuito de aros en el suelo, conos y una cuerda baja: una niña pasa ágil por debajo de la cuerda; al fondo, otro niño espera su turno. |
+| `torpe` | **El mismo circuito y los mismos niños** de `agil`: ahora el niño lleva unas botas de adulto enormes, tropieza con un aro y tira un cono; la niña y otros niños se ríen con él, y él también se ríe. |
+| `harto` | Una niña asomada a la ventana de su casa, tapándose los oídos y resoplando; abajo, en la calle, un coche aparcado con unas líneas que salen de él como sonido. Cara de «¡otra vez no!», sin enfado fuerte. |
+
 ### Peticiones siguientes
 
 Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 11 a 30 de 2.º).
@@ -480,7 +502,8 @@ Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 
 - Parejas que comparten historia y deben mostrar a los mismos niños: `problema`-`solucion`,
   `ancho`-`estrecho`, `preocupado`-`aliviado`, `flexible`-`rigido`, `transparente`-`opaco`,
   `cercano`-`lejano`, `humedo`-`seco`, `posible`-`imposible`, `causa`-`consecuencia`,
-  `visible`-`invisible`, `peligroso`-`seguro` y `solido`-`liquido`.
+  `visible`-`invisible`, `peligroso`-`seguro`, `solido`-`liquido`, `anterior`-`posterior` y
+  `agil`-`torpe`.
 - Si la otra IA mete texto o números en la imagen, mejor repetirla que arreglarla.
 - Si Iván cambia alguna palabra de la lista, se cambia también su fila aquí.
 

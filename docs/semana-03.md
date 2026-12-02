@@ -94,7 +94,7 @@ PALABRA({
   ],
   acaba: ['Puedo clasificar mis juguetes por…', 'Si clasifico los animales por dónde viven, el pez va con…'],
   habla: '¿Cómo clasificarías lo que hay en tu estuche? Cuéntaselo a tu compañero.',
-  rel: { parecida: ['agrupar', 'separar por grupos'], contraria: [], familia: ['clasificación', 'clase'], mas: ['mezclar'] }
+  rel: { parecida: ['separar por grupos'], contraria: [], familia: ['clasificación', 'clase'], mas: ['mezclar', 'agrupar'] }
 });
 
 PALABRA({

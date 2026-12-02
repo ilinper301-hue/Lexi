@@ -124,7 +124,7 @@ Sin marca: ya está así en la ficha. **↷** pasa a `rel.mas` (no se pregunta; 
 | 2 | valiente | atrevido | miedoso · cobarde | |
 | 3 | explicar | ✎ contar para que se entienda | — | ↷ aclarar |
 | 3 | elegir | escoger | — | |
-| 3 | clasificar | agrupar · separar por grupos | — | ↷ mezclar (es de `ordenar`) |
+| 3 | clasificar | separar por grupos | — | ↷ mezclar (es de `ordenar`), agrupar (2.º, semana 11) |
 | 3 | parecido | ✎ casi igual | diferente\* | ↷ semejante |
 | 3 | diferente | distinto | igual · parecido\* | |
 | 3 | sorprendido | ✎ que no se lo esperaba | — | ↷ asombrado |
