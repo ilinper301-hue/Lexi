@@ -513,6 +513,30 @@ Mismo estilo y mismo formato de entrega. Los `id` no se repiten con los de 1.º.
 | `flojo` | **La misma tienda, el mismo niño y el mismo padre** de `tenso`, por la mañana: una de las cuerdas cuelga suelta hacia el suelo y ese lado de la tienda está arrugado; el niño la señala. |
 | `presumido` | El patio del colegio: un niño camina con la barbilla levantada, levantando mucho los pies para que se vean sus zapatillas con lucecitas; otros niños lo miran, unos con risa y otros sin hacerle caso. |
 
+### Petición 25 · 2.º, semana 15
+
+Un animal por imagen, sin sangre ni caza.
+
+| id | Qué debe verse |
+|---|---|
+| `vertebrado` | Una sala de museo de ciencias con el esqueleto blanco de un caballo sobre una base; un niño lo mira de cerca y señala la fila de huesecitos de la espalda. |
+| `invertebrado` | **El mismo niño** de `vertebrado`, ahora agachado en el jardín de un colegio, mirando un caracol que avanza por una hoja con los cuernos fuera. |
+| `oviparo` | Una granja escuela: una gallina de pie junto a su nido de paja con huevos, y un pollito asomando de un huevo con la cáscara rota; una niña lo mira desde detrás de una valla baja. |
+| `viviparo` | **La misma granja y la misma niña** de `oviparo`: una vaca con su ternero recién nacido de pie a su lado, que busca la leche de la madre. Sin escena de parto. |
+| `herbivoro` | Un zoo: una jirafa estira el cuello y arranca hojas de un árbol con la boca; delante del cercado, una niña y su abuelo la miran. |
+| `carnivoro` | **El mismo zoo, la misma niña y el mismo abuelo** de `herbivoro`: un cuidador con un cubo cerrado camina hacia un león que se acerca tranquilo. No se ve la carne ni sangre. |
+
+### Petición 26 · 2.º, semana 16
+
+| id | Qué debe verse |
+|---|---|
+| `exagerar` | Un niño en clase con los brazos abiertos de par en par y la boca muy abierta, contando algo; encima de él, una nube de pensamiento con un perro gigante (sin letras). A su lado, una niña con media sonrisa enseña con las manos un tamaño pequeño. |
+| `justificar` | Una niña en su pupitre escribiendo en una ficha con un lápiz; en la ficha se ven dos grupos de canicas dibujados y unas rayas de escritura debajo (sin letras ni números legibles). |
+| `total` | Una niña en una mesa juntando cromos: un montoncito de cinco a un lado, otro de tres al otro, y con las manos los está juntando en uno solo. |
+| `grueso` | Una cocina por la mañana: un abuelo con un cuchillo de pan junto a una hogaza, y su nieta riéndose con una rebanada de pan muy gorda en la mano. |
+| `fino` | **La misma cocina, el mismo abuelo y la misma niña** de `grueso`: la niña levanta una loncha de queso muy fina delante de un ojo y mira a través de ella. |
+| `travieso` | Un niño escondido detrás de una cortina, riéndose con la mano en la boca; en primer plano, una bañera con varias zapatillas de distintos tamaños dentro. |
+
 ### Peticiones siguientes
 
 Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 11 a 30 de 2.º).
@@ -525,7 +549,8 @@ Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 
   `ancho`-`estrecho`, `preocupado`-`aliviado`, `flexible`-`rigido`, `transparente`-`opaco`,
   `cercano`-`lejano`, `humedo`-`seco`, `posible`-`imposible`, `causa`-`consecuencia`,
   `visible`-`invisible`, `peligroso`-`seguro`, `solido`-`liquido`, `anterior`-`posterior`,
-  `agil`-`torpe`, `dulce`-`amargo` y `tenso`-`flojo`.
+  `agil`-`torpe`, `dulce`-`amargo`, `tenso`-`flojo`, `vertebrado`-`invertebrado`, `oviparo`-`viviparo`,
+  `herbivoro`-`carnivoro` y `grueso`-`fino`.
 - Si la otra IA mete texto o números en la imagen, mejor repetirla que arreglarla.
 - Si Iván cambia alguna palabra de la lista, se cambia también su fila aquí.
 

@@ -535,7 +535,19 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
       bizcocho) y `tenso`-`flojo` (Jorge y su padre, la tienda de campaña); 124) sin preguntas de
       `relaciona`: `memorizar` y `artista`; `flojo` pregunta también «lo contrario de apretado»;
       125) `presumido`, `tenso` y `flojo` se dicen con «está» (un momento, no cómo es alguien)
-    - [ ] Semanas 15 y 16 (Medio: los animales, contrarias de los animales; pieza `-ón, -azo, -aza`)
+    - [x] Semanas 15 y 16 (02-12-2026, Opus): `docs/2-semana-15.md` (Medio: los animales; pieza
+      `contrarias-animales`) y `docs/2-semana-16.md` (pieza `on`); peticiones de imágenes 25 y 26. Llevan
+      `fam` 5 de las 12 (vertebrado, invertebrado, carnívoro, exagerar, fino). Comprobador: 276 palabras y
+      16 piezas, sin errores; todos los tests pasan. Solo `docs/`.
+      **Para Iván (puntos 126 a 129; si dice que no, se cambia):** 126) cuatro parejas con la misma
+      historia: `vertebrado`-`invertebrado` (Leo en el museo y el caracol), `ovíparo`-`vivíparo` (Paula en
+      la granja), `herbívoro`-`carnívoro` (Ana y su abuelo en el zoo) y `grueso`-`fino` (Iris y su abuelo
+      en el desayuno); 127) `vertebrado` e `invertebrado` no se preguntan la una a la otra (misma familia,
+      como `visible`-`invisible`); `herbívoro` y `carnívoro` sí, aunque existan los omnívoros (son como
+      frío y caliente con «templado»; «omnívoro» sale en la pieza); 128) segundo significado de `fino`
+      (persona educada); `travieso` se dice con «está» y su sentido separa la travesura de hacer daño;
+      129) en la pieza `-ón, -azo, -aza` la idea dice «muy grande o muy fuerte», por «golazo»
+    - [ ] Semanas 17 y 18 (pieza compuestas, tipo nuevo, y parecidas 2) · chat nuevo recomendado
 - [ ] 2.2 `curso` y `pie` en los datos, dentro del paso 3.1 (tests 118-120) · Sonnet, esfuerzo alto
 - [ ] 2.3 Pieza: `PIEZA`, presentación, su sitio en «Hoy» y séptima tarjeta (tests 121-127), después
   del paso 3.3 · Sonnet, esfuerzo medio
