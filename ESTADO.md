@@ -682,3 +682,8 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
   de 4 pasos en una tarjeta; «Zona del tutor» con borde discontinuo abajo. Modo Docente: «¡Modo Docente!» y
   botón «Salir» con el degradado. Código: `SC.casa` y `cabeceraCasa` (40-inicio.js), bloque final de
   estilos.css, iconos nuevos en 12-iconos.js. sw.js → lexi-pwa-35.
+
+## 02-12-2026 · Traspaso fuera de Claude
+- [x] `TRASPASO.md` (guía técnica: arquitectura, archivos, datos, Firebase y reglas) y `CONTINUAR_FUERA.md`
+  (cómo seguir con otra IA, editar en GitHub, probar en el ordenador y hacer copia de seguridad). Sin
+  ramas pendientes de fusionar. El siguiente paso sigue siendo el primero sin marcar de arriba.
