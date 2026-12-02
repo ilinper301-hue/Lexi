@@ -35,7 +35,7 @@ PALABRA({
   ],
   acaba: ['Si practico mucho…, al final…', 'Lo que más practico es… porque…'],
   habla: 'Contad entre los dos algo que os salía mal y ahora os sale bien. ¿Cómo lo practicasteis?',
-  rel: { parecida: ['entrenar', 'ensayar'], contraria: [], familia: ['práctica'], mas: ['repetir', 'mejorar', 'esforzarse'] }
+  rel: { parecida: ['entrenar'], contraria: [], familia: ['práctica'], mas: ['ensayar', 'repetir', 'mejorar', 'esforzarse'] }
 });
 
 PALABRA({
@@ -202,7 +202,8 @@ PALABRA({
   practicar es **hacerlo muchas veces para que salga mejor**; repetir es solo volver a hacerlo;
   intentar es probar una vez; esforzarse es poner muchas ganas. Mejorar es **el resultado**: que salga
   mejor que antes. Por eso `practicar` y `mejorar` no se presentan el mismo día (`sep: 'practicar-mejorar'`).
-  `practicar` pregunta «entrenar» y «ensayar».
+  `practicar` pregunta «entrenar». «ensayar» pasó a `rel.mas` el 02-12-2026 (punto 119): es palabra de 2.º
+  (semana 14) y no significa lo mismo (se ensaya antes de enseñarlo a los demás).
 - `mejorar`: la definición dice «aunque todavía no te salga perfecto», a propósito (se mejora poco a
   poco). Segundo significado nuevo: ponerse bien de salud. Pregunta «avanzar» y «lo contrario de
   empeorar». El «habla» pide decirle al compañero en qué ha mejorado: sin comparar entre niños.

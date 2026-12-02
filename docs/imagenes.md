@@ -491,6 +491,28 @@ Mismo estilo y mismo formato de entrega. Los `id` no se repiten con los de 1.º.
 | `torpe` | **El mismo circuito y los mismos niños** de `agil`: ahora el niño lleva unas botas de adulto enormes, tropieza con un aro y tira un cono; la niña y otros niños se ríen con él, y él también se ríe. |
 | `harto` | Una niña asomada a la ventana de su casa, tapándose los oídos y resoplando; abajo, en la calle, un coche aparcado con unas líneas que salen de él como sonido. Cara de «¡otra vez no!», sin enfado fuerte. |
 
+### Petición 23 · 2.º, semana 13
+
+| id | Qué debe verse |
+|---|---|
+| `memorizar` | Un niño de pie en la cocina de su casa, con los ojos mirando al techo y una mano tapando un papel pegado en la nevera (el papel con rayas, sin números); mueve los labios como quien repite algo. |
+| `olvidar` | Un niño en clase de Música, mirando dentro de su mochila abierta encima de la mesa, con una mano en la frente y cara de «¡no está!»; los demás niños, al fondo, ya tienen su flauta en la mano. |
+| `descomponer` | Una niña en su mesa con tres barras de diez cubitos de colores a un lado y cuatro cubitos sueltos al otro, bien separados; en la pizarra del fondo, solo rayas de tiza (sin números). |
+| `dulce` | Una cocina de casa: una abuela y una niña haciendo un bizcocho; la abuela echa miel de un tarro en un bol con masa y la niña se chupa un dedo con cara de gusto. |
+| `amargo` | **La misma cocina, la misma abuela y la misma niña** de `dulce`: la abuela ralla una naranja y la niña, con un trocito de piel blanca en la mano, pone cara de «¡puaj!» con la lengua fuera. |
+| `interrumpir` | Una asamblea de clase en corro: un niño habla con las manos abiertas y, a su lado, una niña se ha puesto de pie gritando con la mano levantada; el niño se queda callado, con la boca cerrada y cara de pena. |
+
+### Petición 24 · 2.º, semana 14
+
+| id | Qué debe verse |
+|---|---|
+| `ensayar` | El escenario de un salón de actos de colegio con varios niños disfrazados (un árbol, un sol, un lobo) actuando; las sillas del público están vacías y la maestra los mira desde abajo. |
+| `recitar` | Una niña de pie delante de su clase, con las manos detrás de la espalda y la boca abierta como quien dice algo con ritmo; no lleva ningún papel. Sus compañeros la escuchan sentados. |
+| `artista` | Una plaza con una fuente; una mujer pinta la fuente en un lienzo sobre un caballete, con colores muy vivos, y dos o tres personas se han parado detrás a mirar el cuadro. |
+| `tenso` | Un niño y su padre en el campo montando una tienda de campaña: el niño tira con fuerza de una cuerda que va recta y estirada desde la tienda hasta una estaca clavada en el suelo. |
+| `flojo` | **La misma tienda, el mismo niño y el mismo padre** de `tenso`, por la mañana: una de las cuerdas cuelga suelta hacia el suelo y ese lado de la tienda está arrugado; el niño la señala. |
+| `presumido` | El patio del colegio: un niño camina con la barbilla levantada, levantando mucho los pies para que se vean sus zapatillas con lucecitas; otros niños lo miran, unos con risa y otros sin hacerle caso. |
+
 ### Peticiones siguientes
 
 Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 11 a 30 de 2.º).
@@ -502,8 +524,8 @@ Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 
 - Parejas que comparten historia y deben mostrar a los mismos niños: `problema`-`solucion`,
   `ancho`-`estrecho`, `preocupado`-`aliviado`, `flexible`-`rigido`, `transparente`-`opaco`,
   `cercano`-`lejano`, `humedo`-`seco`, `posible`-`imposible`, `causa`-`consecuencia`,
-  `visible`-`invisible`, `peligroso`-`seguro`, `solido`-`liquido`, `anterior`-`posterior` y
-  `agil`-`torpe`.
+  `visible`-`invisible`, `peligroso`-`seguro`, `solido`-`liquido`, `anterior`-`posterior`,
+  `agil`-`torpe`, `dulce`-`amargo` y `tenso`-`flojo`.
 - Si la otra IA mete texto o números en la imagen, mejor repetirla que arreglarla.
 - Si Iván cambia alguna palabra de la lista, se cambia también su fila aquí.
 

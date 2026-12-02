@@ -49,7 +49,7 @@ Bloques: pensar 48 · cómo son 32 · sentir y convivir 16 · medio 24.
 |---|---|---|---|
 | 11 | `-ito, -ita`: más pequeño o con cariño | trozo | casa → casita, perro → perrito, libro → librito, mesa → mesita, gato → gatito, trozo → trocito |
 | 12 | `-mente`: cómo se hace algo | ágil, torpe | rápido → rápidamente, tranquilo → tranquilamente, suave → suavemente, ágil → ágilmente, torpe → torpemente |
-| 13 | `a-, en-`: hacer que algo se ponga así | dulce, amargo | dulce → endulzar, amargo → amargar, frío → enfriar, sucio → ensuciar, largo → alargar, grande → agrandar |
+| 13 | `a-, en-`: hacer que algo se ponga así | dulce | dulce → endulzar, frío → enfriar, sucio → ensuciar, largo → alargar, corto → acortar, grande → agrandar *(punto 121: «amargo → amargar» no se desmonta)* |
 | 14 | `-ista`: quien toca, hace o conduce algo | artista | piano → pianista, guitarra → guitarrista, taxi → taxista, fútbol → futbolista, tenis → tenista, arte → artista |
 | 15 | Contrarias de los animales | las 6 | vertebrado ↔ invertebrado, ovíparo ↔ vivíparo, herbívoro ↔ carnívoro, salvaje ↔ doméstico (1.º) |
 | 16 | `-ón, -azo, -aza`: más grande | exagerar | cuchara → cucharón, gota → goterón, perro → perrazo, mano → manaza, gol → golazo |

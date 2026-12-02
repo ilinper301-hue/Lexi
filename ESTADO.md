@@ -523,7 +523,19 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
       `lexi-pwa-62`), «repasar» a `rel.mas` de `revisar`; punto 120: «anterior» sale de la familia de
       `antes`. `torpe` se dice con «está» (un momento, no cómo es alguien). Todos los tests y la prueba
       de humo pasan
-    - [ ] Semanas 13 y 14 (pieza `a-, en-` y `-ista`)
+    - [x] Semanas 13 y 14 (02-12-2026, Opus): `docs/2-semana-13.md` (pieza `a-en`) y `docs/2-semana-14.md`
+      (pieza `ista`); peticiones de imágenes 23 y 24. Llevan `fam` 4 de las 12 (olvidar, dulce, artista,
+      flojo). Comprobador: 264 palabras y 14 piezas, sin errores; todos los tests pasan. Punto 119:
+      `recordar` no cambia (`olvidar` y `recordar` se preguntan la una a la otra) y en `practicar` (1.º,
+      semana 27) «ensayar» pasa a `rel.mas`. Solo `docs/`: nada cambia en la app.
+      **Para Iván (puntos 121 a 125; si dice que no, se cambia):** 121) en la pieza `a-, en-` se quita
+      «amargo → amargar» (no se desmonta: amargo ya empieza por a) y entra «corto → acortar»; la ancla
+      es solo `dulce`; 122) segundos significados nuevos: `descomponer` (la fruta que se pudre) y `dulce`
+      (una persona dulce); 123) parejas con la misma historia: `dulce`-`amargo` (Sara y su abuela, el
+      bizcocho) y `tenso`-`flojo` (Jorge y su padre, la tienda de campaña); 124) sin preguntas de
+      `relaciona`: `memorizar` y `artista`; `flojo` pregunta también «lo contrario de apretado»;
+      125) `presumido`, `tenso` y `flojo` se dicen con «está» (un momento, no cómo es alguien)
+    - [ ] Semanas 15 y 16 (Medio: los animales, contrarias de los animales; pieza `-ón, -azo, -aza`)
 - [ ] 2.2 `curso` y `pie` en los datos, dentro del paso 3.1 (tests 118-120) · Sonnet, esfuerzo alto
 - [ ] 2.3 Pieza: `PIEZA`, presentación, su sitio en «Hoy» y séptima tarjeta (tests 121-127), después
   del paso 3.3 · Sonnet, esfuerzo medio
