@@ -4,7 +4,7 @@
 | Carpeta o archivo | Qué es |
 |---|---|
 | `CONTINUAR_FUERA.md` | Este archivo. Empieza por aquí. |
-| `Lexi/` | El repositorio completo, **con todo el historial de git** (137 commits). Dentro: el código, `TRASPASO.md` (guía técnica), `ESTADO.md` (plan y diario), `CLAUDE.md` (instrucciones de trabajo), `ECOSISTEMA.md` y `docs/`. |
+| `Lexi/` | El repositorio completo, **con todo el historial de git** (139 commits, a 02-12-2026). Dentro: el código, `TRASPASO.md` (guía técnica), `ESTADO.md` (plan y diario), `CLAUDE.md` (instrucciones de trabajo), `ECOSISTEMA.md` y `docs/`. |
 | `Lexi-historial.bundle` | Copia de seguridad del historial en un solo archivo. Se restaura con `git clone Lexi-historial.bundle Lexi`. |
 | `pendiente/` | Lo que falta por subir o programar. Lee `pendiente/LEEME.md`. |
 
@@ -22,8 +22,7 @@
 
 ## 3. Trabajo pendiente y cómo fusionarlo
 - **No hay ramas sin fusionar**: todo está ya en `main`.
-- Solo falta subir **`TRASPASO.md`** (la guía técnica creada para este ZIP). Lo más fácil: en GitHub,
-  «Add file» → «Upload files» → arrastra `Lexi/TRASPASO.md` → «Commit changes».
+- `TRASPASO.md` y este archivo ya están subidos a GitHub.
 - La lista de lo que queda por programar está en `pendiente/LEEME.md` y, con todo detalle, en
   `Lexi/ESTADO.md` (el primer paso sin marcar `[ ]` es por donde se sigue).
 
