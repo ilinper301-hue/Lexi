@@ -89,7 +89,7 @@ function revisaPieza(z, sem, idsSemana, e) {
     if (!z.id || !/^[a-z-]+$/.test(z.id)) e('id de pieza mal');
     if (z.curso !== 2) e('las piezas son de 2.º');
     if (z.semana !== sem) e('semana mal');
-    if (!['sufijo', 'prefijo', 'contrarias', 'parecidas', 'enlaces'].includes(z.tipo)) e('tipo de pieza desconocido');
+    if (!['sufijo', 'prefijo', 'contrarias', 'parecidas', 'enlaces', 'compuesta', 'significados'].includes(z.tipo)) e('tipo de pieza desconocido');
     if (!z.forma) e('falta forma');
     if (!z.idea || nPal(z.idea) > 18) e('idea de ' + nPal(z.idea || '') + ' palabras');
     if (!/[.…]$/.test(z.idea || '')) e('idea sin punto final');

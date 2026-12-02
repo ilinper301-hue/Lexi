@@ -537,6 +537,28 @@ Un animal por imagen, sin sangre ni caza.
 | `fino` | **La misma cocina, el mismo abuelo y la misma niña** de `grueso`: la niña levanta una loncha de queso muy fina delante de un ojo y mira a través de ella. |
 | `travieso` | Un niño escondido detrás de una cortina, riéndose con la mano en la boca; en primer plano, una bañera con varias zapatillas de distintos tamaños dentro. |
 
+### Petición 27 · 2.º, semana 17
+
+| id | Qué debe verse |
+|---|---|
+| `mediodia` | Un aula de día: un reloj de pared redondo con las dos agujas juntas apuntando hacia arriba; por la ventana, un sol muy alto y un patio casi sin sombras. Un niño mira el reloj con la mano en la tripa. |
+| `localizar` | Una niña en su pupitre con un mapa sencillo de dibujos (montañas y una línea azul de río, sin nombres ni letras); tiene el dedo puesto sobre el río, entre dos montañas, con cara de «¡aquí está!». |
+| `instruccion` | Un niño y su padre en un jardín: la cometa ya vuela alta; en el suelo, junto a ellos, una hoja con dibujos de pasos numerados con flechas (sin letras legibles). |
+| `horizontal` | Una playa: un niño tumbado boca arriba sobre una toalla extendida en la arena, y su madre a su lado; al fondo, la línea del mar recta. |
+| `vertical` | **La misma playa, el mismo niño y la misma madre** de `horizontal`: la madre acaba de clavar una sombrilla con el palo bien derecho; el niño, sentado en la toalla, mira el palo de abajo arriba. |
+| `satisfecho` | Una niña sentada a una mesa delante de un puzle grande ya terminado (un paisaje); sonríe con los ojos medio cerrados, tranquila, con la última pieza recién puesta. |
+
+### Petición 28 · 2.º, semana 18
+
+| id | Qué debe verse |
+|---|---|
+| `resumir` | Dos niños sentados en un banco del patio: la niña habla y enseña dos dedos; encima de ella, un bocadillo sin letras con un perro y una casa. El niño escucha. |
+| `suponer` | Un niño saliendo por la puerta del colegio: la calle está mojada, con charcos, y el cielo con nubes que se van; él mira los charcos con cara de «aquí ha llovido». No llueve. |
+| `acertar` | Una caseta de feria: un niño acaba de tirar una pelota y una torre de latas se está cayendo; él levanta el puño, contento. |
+| `liso` | La orilla de un río con piedras: una niña y su abuelo agachados; la niña sostiene una piedra redonda y muy lisa y la acaricia con un dedo. |
+| `rugoso` | **El mismo río, la misma niña y el mismo abuelo** de `liso`: la niña pasa la palma de la mano por la corteza llena de surcos de un árbol viejo de la orilla. |
+| `conversar` | Una niña y su abuela sentadas en un banco del parque, mirándose y hablando tranquilas: la abuela habla con las manos y la niña escucha sonriendo. |
+
 ### Peticiones siguientes
 
 Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 11 a 30 de 2.º).
@@ -550,7 +572,7 @@ Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 
   `cercano`-`lejano`, `humedo`-`seco`, `posible`-`imposible`, `causa`-`consecuencia`,
   `visible`-`invisible`, `peligroso`-`seguro`, `solido`-`liquido`, `anterior`-`posterior`,
   `agil`-`torpe`, `dulce`-`amargo`, `tenso`-`flojo`, `vertebrado`-`invertebrado`, `oviparo`-`viviparo`,
-  `herbivoro`-`carnivoro` y `grueso`-`fino`.
+  `herbivoro`-`carnivoro`, `grueso`-`fino`, `horizontal`-`vertical` y `liso`-`rugoso`.
 - Si la otra IA mete texto o números en la imagen, mejor repetirla que arreglarla.
 - Si Iván cambia alguna palabra de la lista, se cambia también su fila aquí.
 

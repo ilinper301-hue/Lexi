@@ -19,7 +19,7 @@ van escribiendo en `docs/2-semana-NN.md` (ver `ESTADO.md`, paso 2.1). **Iván ap
 
 ## 2. La pieza de la semana
 
-Cada semana de 2.º lleva una pieza. Hay cinco tipos y todas se enseñan con la misma pantalla:
+Cada semana de 2.º lleva una pieza. Hay siete tipos (los dos últimos, desde el 02-12-2026) y todas se enseñan con la misma pantalla:
 
 | Tipo | Semanas | Cómo se dibuja cada ejemplo |
 |---|---|---|
@@ -28,6 +28,8 @@ Cada semana de 2.º lleva una pieza. Hay cinco tipos y todas se enseñan con la 
 | `contrarias` | 1 | ancho **↔** estrecho |
 | `parecidas` | 4 | investigar **≈** descubrir, con su matiz |
 | `enlaces` | 5 | la frase, con el enlace resaltado |
+| `compuesta` | 17 | saca **+** puntas **→** sacapuntas (punto 114) |
+| `significados` | 21 | la palabra y sus dos significados (punto 114) |
 
 ### Presentación (unos 3 minutos, 4 pasos con «Siguiente»)
 

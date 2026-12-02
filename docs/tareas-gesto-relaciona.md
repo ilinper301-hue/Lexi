@@ -131,7 +131,7 @@ Sin marca: ya está así en la ficha. **↷** pasa a `rel.mas` (no se pregunta; 
 | 4 | rodear | encerrar en un círculo | — | |
 | 4 | unir | juntar | separar | ↷ conectar |
 | 4 | descubrir | encontrar | esconder | ↷ averiguar |
-| 4 | suave | blandito · liso | áspero\* | |
+| 4 | suave | blandito | áspero\* | ↷ liso (2.º, semana 18) |
 | 4 | áspero | ✎ que raspa | suave\* · liso | ↷ rasposo, rugoso |
 | 4 | agotado | muy cansado | descansado | ↷ rendido |
 | 5 | primero | para empezar · antes de nada | finalmente\* · por último | |

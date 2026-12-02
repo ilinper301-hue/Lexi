@@ -35,7 +35,7 @@ PALABRA({
   ],
   acaba: ['Adiviné que mi regalo era… porque…', 'Si me tapan los ojos, sé quién es porque…'],
   habla: 'Piensa en un animal y da una pista. ¿Lo adivina tu compañero?',
-  rel: { parecida: ['acertar'], contraria: [], familia: ['adivinanza'], mas: ['suponer'] }
+  rel: { parecida: [], contraria: [], familia: ['adivinanza'], mas: ['suponer', 'acertar'] }
 });
 
 PALABRA({

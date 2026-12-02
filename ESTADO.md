@@ -547,7 +547,22 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
       frío y caliente con «templado»; «omnívoro» sale en la pieza); 128) segundo significado de `fino`
       (persona educada); `travieso` se dice con «está» y su sentido separa la travesura de hacer daño;
       129) en la pieza `-ón, -azo, -aza` la idea dice «muy grande o muy fuerte», por «golazo»
-    - [ ] Semanas 17 y 18 (pieza compuestas, tipo nuevo, y parecidas 2) · chat nuevo recomendado
+    - [x] Semanas 17 y 18 (02-12-2026, Opus): `docs/2-semana-17.md` (pieza `compuestas`, tipo nuevo
+      `compuesta`) y `docs/2-semana-18.md` (pieza `parecidas-dos`); peticiones de imágenes 27 y 28. Llevan
+      `fam` 2 de las 12 (localizar, rugoso). Comprobador: 288 palabras y 18 piezas, sin errores; todos los
+      tests y la prueba de humo pasan. El comprobador acepta los tipos `compuesta` y `significados` (punto
+      114) y `docs/segundo.md` los lista. Punto 119: «acertar» pasa a `rel.mas` de `adivinar` (1.º, semana
+      16, solo `docs/`) y «liso» a `rel.mas` de `suave` (1.º, semana 4, también en `src/`; `sw.js` =
+      `lexi-pwa-63`); `localizar` pregunta «encontrar dónde está» para no chocar con `descubrir`.
+      **Para Iván (puntos 130 a 134; si dice que no, se cambia):** 130) parejas con la misma historia:
+      `horizontal`-`vertical` (Óscar y su madre en la playa: la toalla y la sombrilla) y `liso`-`rugoso`
+      (Elena y su abuelo en el río: la piedra y la corteza); 131) segundos significados: `satisfecho`
+      (haber comido bastante) y `liso` (el pelo liso); 132) `satisfecho` pregunta «lo contrario de
+      decepcionado»; `rugoso` comparte «lo contrario de liso» con `áspero` («También vale»);
+      133) `instrucción` sin pregunta de `relaciona` («orden» se confunde con `ordenar`); 134) la familia
+      de `rugoso` es «arruga, arrugado» (rugoso = con arrugas), con «rugir» y «rueda» de intrusas
+    - [ ] Semanas 19 y 20 (pieza `mal-, bien-`; la 20, Medio: las plantas, pieza `-al, -ar`) · Opus o Fable,
+      esfuerzo alto
 - [ ] 2.2 `curso` y `pie` en los datos, dentro del paso 3.1 (tests 118-120) · Sonnet, esfuerzo alto
 - [ ] 2.3 Pieza: `PIEZA`, presentación, su sitio en «Hoy» y séptima tarjeta (tests 121-127), después
   del paso 3.3 · Sonnet, esfuerzo medio
