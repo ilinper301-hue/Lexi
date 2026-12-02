@@ -561,8 +561,21 @@ los puntos 41 a 53 y decide que **2.º tenga 30 semanas, como 1.º** (una por av
       decepcionado»; `rugoso` comparte «lo contrario de liso» con `áspero` («También vale»);
       133) `instrucción` sin pregunta de `relaciona` («orden» se confunde con `ordenar`); 134) la familia
       de `rugoso` es «arruga, arrugado» (rugoso = con arrugas), con «rugir» y «rueda» de intrusas
-    - [ ] Semanas 19 y 20 (pieza `mal-, bien-`; la 20, Medio: las plantas, pieza `-al, -ar`) · Opus o Fable,
-      esfuerzo alto
+    - [x] Semanas 19 y 20 (02-12-2026, Opus): `docs/2-semana-19.md` (pieza `mal-bien`) y `docs/2-semana-20.md`
+      (Medio: las plantas y el campo; pieza `al`); peticiones de imágenes 29 y 30. Llevan `fam` 3 de las 12
+      (malgastar, fruto, olivo). Comprobador: 300 palabras y 20 piezas, sin errores; `test_docs` y
+      `test_contenido` pasan. Solo `docs/`: nada cambia en la app. Punto 119: «malgastar», «caro», «egoísta»
+      y «tallo» ya eran contrarias de verdad o estaban en `rel.mas`: no cambia ninguna ficha hecha.
+      **Para Iván (puntos 135 a 139; si dice que no, se cambia):** 135) parejas con la misma historia:
+      `caro`-`barato` (Nora y su madre buscan un patinete: juguetería y mercadillo) y `olivo`-`cosecha`
+      (Rocío y su abuelo: el olivo y la recogida de la aceituna; no son contrarias, pero van seguidas);
+      136) en la pieza `mal-, bien-`, «bienvenido» sale de «venido» para que se desmonte; 137) `tallo`
+      cuenta el tronco como un tallo duro (lo dice un ejemplo, para comentarlo); 138) `egoísta` se dice
+      con «ha sido» (lo que hizo), no «es»; 139) segundo significado de `cosecha` (lo que se recoge) y
+      sin preguntas de `relaciona`: `cifra`, `docena` (su parecida sería «doce», de su familia), `tallo`,
+      `fruto` y `olivo`
+    - [ ] Semanas 21 y 22 (pieza «Una palabra, dos significados», tipo nuevo `significados`, y `-ero, -era`
+      otra vez) · Opus o Fable, esfuerzo alto · **chat nuevo recomendado**
 - [ ] 2.2 `curso` y `pie` en los datos, dentro del paso 3.1 (tests 118-120) · Sonnet, esfuerzo alto
 - [ ] 2.3 Pieza: `PIEZA`, presentación, su sitio en «Hoy» y séptima tarjeta (tests 121-127), después
   del paso 3.3 · Sonnet, esfuerzo medio

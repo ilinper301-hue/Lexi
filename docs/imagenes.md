@@ -559,6 +559,30 @@ Un animal por imagen, sin sangre ni caza.
 | `rugoso` | **El mismo río, la misma niña y el mismo abuelo** de `liso`: la niña pasa la palma de la mano por la corteza llena de surcos de un árbol viejo de la orilla. |
 | `conversar` | Una niña y su abuela sentadas en un banco del parque, mirándose y hablando tranquilas: la abuela habla con las manos y la niña escucha sonriendo. |
 
+### Petición 29 · 2.º, semana 19
+
+| id | Qué debe verse |
+|---|---|
+| `cifra` | Una pizarra de clase con un número 25 muy grande escrito con tiza; un niño de pie delante lo mira y señala el 2 con un dedo. Solo ese número, sin más letras. |
+| `docena` | Un niño o una niña con su padre en una tienda de barrio, abriendo una caja de huevos con dos filas de seis huevos; la niña cuenta los huevos con un dedo. |
+| `malgastar` | Una niña lavándose los dientes con el cepillo en la boca y el grifo abierto, el agua cayendo al lavabo; en la puerta del baño, su hermano la mira con la mano en la frente. |
+| `caro` | Una juguetería: una niña y su madre delante de un patinete nuevo y brillante en un escaparate; la madre mira la etiqueta (sin números legibles) con cara de «es mucho». |
+| `barato` | **La misma niña y la misma madre** de `caro`, en un mercadillo al aire libre: la niña sujeta, contenta, un patinete usado pero bonito, y la madre saca una sola moneda o un billete pequeño. |
+| `egoista` | Una mesa de clase con cuatro niños: uno abraza contra sí un montón de plastilina de colores; los otros tres tienen delante solo un trocito de plastilina blanca y lo miran. |
+
+### Petición 30 · 2.º, semana 20
+
+Plantas reconocibles, sin texto.
+
+| id | Qué debe verse |
+|---|---|
+| `tallo` | Un balcón con una maceta: una planta con flor que se doblaba, atada con cuidado a un palito; una niña con una regadera la mira, y su madre termina de hacer el nudo. |
+| `fruto` | Un patio con un limonero: en sus ramas se ven a la vez algunas flores blancas y limones amarillos y verdes; un niño mira un limón de cerca. |
+| `germinar` | Un vaso de cristal en el alféizar de una ventana de clase, con algodón mojado y lentejas; de una lenteja sale una raicita blanca y un brote verde. Una niña la mira con una lupa. |
+| `arbusto` | Un parque: un niño agachado y escondido detrás de un arbusto redondo y bajo, lleno de ramas desde el suelo; al fondo, un árbol alto y otro niño que busca con la mano en los ojos. |
+| `olivo` | Un campo de Andalucía: una niña y su abuelo junto a un olivo de tronco retorcido y hojas plateadas, con aceitunas verdes y negras colgando. |
+| `cosecha` | **El mismo campo, la misma niña y el mismo abuelo** de `olivo`, en invierno: unas mantas grandes en el suelo bajo el olivo, llenas de aceitunas; el abuelo mueve una rama con un palo y la niña mete aceitunas en una caja. |
+
 ### Peticiones siguientes
 
 Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 11 a 30 de 2.º).
@@ -572,7 +596,7 @@ Se añaden aquí, una tabla por semana, cuando se escriba su contenido (semanas 
   `cercano`-`lejano`, `humedo`-`seco`, `posible`-`imposible`, `causa`-`consecuencia`,
   `visible`-`invisible`, `peligroso`-`seguro`, `solido`-`liquido`, `anterior`-`posterior`,
   `agil`-`torpe`, `dulce`-`amargo`, `tenso`-`flojo`, `vertebrado`-`invertebrado`, `oviparo`-`viviparo`,
-  `herbivoro`-`carnivoro`, `grueso`-`fino`, `horizontal`-`vertical` y `liso`-`rugoso`.
+  `herbivoro`-`carnivoro`, `grueso`-`fino`, `horizontal`-`vertical`, `liso`-`rugoso`, `caro`-`barato` y `olivo`-`cosecha`.
 - Si la otra IA mete texto o números en la imagen, mejor repetirla que arreglarla.
 - Si Iván cambia alguna palabra de la lista, se cambia también su fila aquí.
 
