@@ -110,11 +110,12 @@ body{font-family:var(--fi);-webkit-text-size-adjust:100%}
 
 /* ===== Palabras de la semana y presentación ===== */
 .pantalla.ancha{max-width:1100px}
+.sem-nav{display:flex;align-items:center;justify-content:center;gap:12px}.sem-nav .h-pant{margin:0}.sem-nav .btn{min-width:56px}
 .palabras{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
 .pal{display:flex;flex-direction:column;gap:8px;padding:8px;border-radius:18px;border:2px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer;text-align:left;box-shadow:var(--sh)}
 .pal:active{border-color:var(--aci)}
 .pal img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--soft)}
-.pal-pie{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 8px;padding:0 4px 2px}
+.pal-pie{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:0 4px 2px} /* la planta siempre debajo de la palabra */
 .pal-n{font:600 clamp(1.3rem,4.5vw,1.8rem)/1.1 var(--fd);overflow-wrap:normal}
 .pal .escala{width:44px;flex:none}
 .pres{gap:18px}
@@ -1306,8 +1307,8 @@ SC.casa = function () {
   return `<main class="casa infantil">${cabeceraCasa(p)}
   <div class="casa-cols"><div class="col-i">
     <div class="greet">${mascota(132)}<div><h1 class="hi">${saludo}</h1><p>${frase}</p></div></div>
-    ${tarjeta(' hero', 'play', hecha ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()', hecha ? 'Ya la hemos hecho' : `Seguimos con la semana ${SEMANA_ACT}`)}</div>
-  <div class="col-d"><div class="home-grid">${tarjeta('', 'book', `Palabras de la semana ${SEMANA_ACT}`, "go('semana')", 'Descubre las palabras nuevas')}${tarjeta('', 'sprout', tituloMuro(), 'abrirMuro()', 'Tu lista de palabras')}</div>
+    ${tarjeta(' hero', 'play', hecha ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()', hecha ? 'Ya la hemos hecho' : `Seguimos con la semana ${semanaHoy()}`)}</div>
+  <div class="col-d"><div class="home-grid">${tarjeta('', 'book', `Palabras de la semana ${semanaHoy()}`, 'abrirSemana()', 'Descubre las palabras nuevas')}${tarjeta('', 'sprout', tituloMuro(), 'abrirMuro()', 'Tu lista de palabras')}</div>
     <div class="duo">${tarjeta(' sm', 'flower', tituloJardines(), "go('jardines')")}${tarjeta(' sm', 'compass', 'Explorar', "go('explorar')")}</div>
     ${MODO_DOCENTE ? '' : `<button class="cambia" onclick="go('quien')">${ico('users', 24)}${cambia}</button>`}
     <div class="crece">${escalaFila()}</div>
@@ -1366,7 +1367,18 @@ function crearDesdeForm(ev) {
 /* ---- js/45-semana.js ---- */
 /* ===== Palabras de la semana y presentación de una palabra nueva (la guía el docente; la app solo muestra texto) =====
    Orden de docs/pedagogia.md: escena · la decimos · palmadas · explicación · gesto · 3 contextos · fin. */
-const SEMANA_ACT = 1;
+let SEMANA_VER = 0; /* la semana que se está viendo en «Palabras de la semana» (0 = la que toca) */
+const ultimaSemana = () => Math.max(...PALABRAS.map(p => p.semana));
+/** La semana que toca: la de la primera palabra sin presentar, en el orden del paquete; si ya están todas, la última. */
+function semanaEnCurso(pr) {
+  if (!pr) return 1;
+  const sig = ordenPaquete(PALABRAS).find(id => !presentadaEn(pr.pal, id));
+  return sig ? fichaDe(PALABRAS, sig).semana : ultimaSemana();
+}
+const semanaHoy = () => semanaEnCurso(MODO_DOCENTE ? null : perfilAct());
+const semanaVista = () => SEMANA_VER || semanaHoy();
+function verSemana(d) { SEMANA_VER = Math.min(ultimaSemana(), Math.max(1, semanaVista() + d)); pintar(); window.scrollTo(0, 0); }
+function abrirSemana() { SEMANA_VER = 0; go('semana'); }
 let PRES = { id: '', i: 0 };
 const PRES_PASOS = 9;
 /** Las palabras de una semana, en el orden de docs/semana-NN.md (campo `orden`). */
@@ -1374,9 +1386,9 @@ const palabrasSemana = n => PALABRAS.filter(p => p.semana === n).sort((x, y) => 
 const imgPal = p => 'img/palabras/' + p.escena.img;
 
 SC.semana = function () {
-  const pr = MODO_DOCENTE ? null : perfilAct(), lista = palabrasSemana(SEMANA_ACT);
+  const pr = MODO_DOCENTE ? null : perfilAct(), n = semanaVista(), lista = palabrasSemana(n);
   setTimeout(() => lista.forEach(p => { const im = new Image(); im.src = imgPal(p); }), 0); /* el service worker las guarda para usarlas sin conexión */
-  return `<main class="pantalla infantil ancha"><h1 class="h-pant">Semana ${SEMANA_ACT}</h1>
+  return `<main class="pantalla infantil ancha"><div class="sem-nav"><button class="btn sec" onclick="verSemana(-1)" aria-label="Semana anterior"${n <= 1 ? ' disabled' : ''}>‹</button><h1 class="h-pant">Semana ${n}</h1><button class="btn sec" onclick="verSemana(1)" aria-label="Semana siguiente"${n >= ultimaSemana() ? ' disabled' : ''}>›</button></div>
   ${lista.some(x => MODO_DOCENTE || estadoPal(pr, x.id).e >= 2) ? '<button class="btn grande" onclick="empezarJuego()">Jugamos</button>' : '<p class="mu">Presenta alguna palabra para poder jugar con ella.</p>'}
   <p class="mu">Toca una palabra para presentarla a la clase.</p>
   <div class="palabras">${lista.map(p => `<button class="pal" onclick="abrirPalabra('${p.id}')"><img src="${esc(imgPal(p))}" alt="" loading="lazy">
@@ -1439,7 +1451,7 @@ function hoyCola(fichas, pr, titulo) {
 }
 function hoyEntrar() {
   const pr = MODO_DOCENTE ? null : perfilAct(), pal = pr ? pr.pal : {}, dia = hoy();
-  const muestra = MODO_DOCENTE ? palabrasSemana(SEMANA_ACT) : null; /* H9: 2 + 1 + 2 de la semana elegida; no lee ni guarda nada */
+  const muestra = MODO_DOCENTE ? palabrasSemana(semanaVista()) : null; /* H9: 2 + 1 + 2 de la semana elegida; no lee ni guarda nada */
   if (HOY.parte === 'preg') {
     if (!hoyPreguntaEnc(EST.ajustes.preg, MODO_DOCENTE ? palMuro() : pal)) return hoyAvanzar();
     go('hoyPreg');
@@ -1624,7 +1636,7 @@ let CONS = '', CONS_DE = 'muro', AZAR = { id: '', pet: '', k: 0, rev: false };
 /** Las palabras del muro: las presentadas del perfil; en Modo Docente, las de la semana elegida «en La conocemos», de muestra (MU10). */
 function palMuro() {
   if (!MODO_DOCENTE) { const p = perfilAct(); return (p && p.pal) || {}; }
-  const o = {}; palabrasSemana(SEMANA_ACT).forEach(p => { o[p.id] = { ...palabraNueva(), e: 2, pres: hoy() }; }); return o;
+  const o = {}; palabrasSemana(semanaVista()).forEach(p => { o[p.id] = { ...palabraNueva(), e: 2, pres: hoy() }; }); return o;
 }
 const tituloMuro = () => { const p = MODO_DOCENTE ? null : perfilAct(); return p && p.t !== 'doc' ? 'Mis palabras' : 'Nuestras palabras'; };
 const abrirMuro = () => go('muro');
@@ -1673,7 +1685,7 @@ const CON_RESPUESTA = { sentido: true, ejemplo: true, elige: true, gesto: true, 
 const VAL_TXT = { todos: 'Casi todos', mitad: 'La mitad', pocos: 'Pocos' };
 
 /** Palabras con las que se puede jugar: las ya presentadas (en Modo Docente, todas las de la semana). */
-function palabrasJugables(pr) { return palabrasSemana(SEMANA_ACT).filter(p => MODO_DOCENTE || estadoPal(pr, p.id).e >= 2); }
+function palabrasJugables(pr) { return palabrasSemana(semanaVista()).filter(p => MODO_DOCENTE || estadoPal(pr, p.id).e >= 2); }
 /** Fichas que cuentan como presentadas (T2): las del perfil; en Modo Docente, todas. */
 const fichasPresentadas = pr => PALABRAS.filter(p => MODO_DOCENTE || estadoPal(pr, p.id).e >= 2);
 /* En Modo Docente no se guarda nada: las tareas ya enseñadas se recuerdan solo en memoria para que «Otra vez» cambie de tarea y de frase,

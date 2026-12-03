@@ -97,11 +97,12 @@ body{font-family:var(--fi);-webkit-text-size-adjust:100%}
 
 /* ===== Palabras de la semana y presentación ===== */
 .pantalla.ancha{max-width:1100px}
+.sem-nav{display:flex;align-items:center;justify-content:center;gap:12px}.sem-nav .h-pant{margin:0}.sem-nav .btn{min-width:56px}
 .palabras{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
 .pal{display:flex;flex-direction:column;gap:8px;padding:8px;border-radius:18px;border:2px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer;text-align:left;box-shadow:var(--sh)}
 .pal:active{border-color:var(--aci)}
 .pal img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--soft)}
-.pal-pie{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 8px;padding:0 4px 2px}
+.pal-pie{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:0 4px 2px} /* la planta siempre debajo de la palabra */
 .pal-n{font:600 clamp(1.3rem,4.5vw,1.8rem)/1.1 var(--fd);overflow-wrap:normal}
 .pal .escala{width:44px;flex:none}
 .pres{gap:18px}

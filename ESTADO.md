@@ -15,6 +15,7 @@ modelo + esfuerzo + motivo.
   18 palabras como mucho, 2 sí + 2 no, 3 sí + 3 no, gestos sin repetir, escena que acaba en la palabra)
   Desde el 15-11-2026 revisa también 2.º (`docs/2-semana-NN.md`): `node tests/test_docs.js`
 
+- [x] 04-12-2026: «Palabras de la semana» ya no está fija en la 1: muestra la semana que toca (la de la primera palabra sin presentar) y tiene flechas ‹ › para ver otras semanas. La planta de cada tarjeta sale siempre debajo de la palabra. sw 67.
 - [x] 03-12-2026: en «¿Tiene sentido?» y «¿Es o no es?» la primera vez ya no es siempre «sí»: cada palabra empieza por un «sí» o un «no» (regla T8); en Modo Docente, al azar. sw 66.
 - [x] 23-11-2026: presentación de palabra a pantalla completa en pizarra y pantallas apaisadas (imagen y textos más grandes; «Saltar esta parte» en la fila de botones). sw 41.
 

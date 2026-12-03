@@ -1,6 +1,17 @@
 /* ===== Palabras de la semana y presentación de una palabra nueva (la guía el docente; la app solo muestra texto) =====
    Orden de docs/pedagogia.md: escena · la decimos · palmadas · explicación · gesto · 3 contextos · fin. */
-const SEMANA_ACT = 1;
+let SEMANA_VER = 0; /* la semana que se está viendo en «Palabras de la semana» (0 = la que toca) */
+const ultimaSemana = () => Math.max(...PALABRAS.map(p => p.semana));
+/** La semana que toca: la de la primera palabra sin presentar, en el orden del paquete; si ya están todas, la última. */
+function semanaEnCurso(pr) {
+  if (!pr) return 1;
+  const sig = ordenPaquete(PALABRAS).find(id => !presentadaEn(pr.pal, id));
+  return sig ? fichaDe(PALABRAS, sig).semana : ultimaSemana();
+}
+const semanaHoy = () => semanaEnCurso(MODO_DOCENTE ? null : perfilAct());
+const semanaVista = () => SEMANA_VER || semanaHoy();
+function verSemana(d) { SEMANA_VER = Math.min(ultimaSemana(), Math.max(1, semanaVista() + d)); pintar(); window.scrollTo(0, 0); }
+function abrirSemana() { SEMANA_VER = 0; go('semana'); }
 let PRES = { id: '', i: 0 };
 const PRES_PASOS = 9;
 /** Las palabras de una semana, en el orden de docs/semana-NN.md (campo `orden`). */
@@ -8,9 +19,9 @@ const palabrasSemana = n => PALABRAS.filter(p => p.semana === n).sort((x, y) => 
 const imgPal = p => 'img/palabras/' + p.escena.img;
 
 SC.semana = function () {
-  const pr = MODO_DOCENTE ? null : perfilAct(), lista = palabrasSemana(SEMANA_ACT);
+  const pr = MODO_DOCENTE ? null : perfilAct(), n = semanaVista(), lista = palabrasSemana(n);
   setTimeout(() => lista.forEach(p => { const im = new Image(); im.src = imgPal(p); }), 0); /* el service worker las guarda para usarlas sin conexión */
-  return `<main class="pantalla infantil ancha"><h1 class="h-pant">Semana ${SEMANA_ACT}</h1>
+  return `<main class="pantalla infantil ancha"><div class="sem-nav"><button class="btn sec" onclick="verSemana(-1)" aria-label="Semana anterior"${n <= 1 ? ' disabled' : ''}>‹</button><h1 class="h-pant">Semana ${n}</h1><button class="btn sec" onclick="verSemana(1)" aria-label="Semana siguiente"${n >= ultimaSemana() ? ' disabled' : ''}>›</button></div>
   ${lista.some(x => MODO_DOCENTE || estadoPal(pr, x.id).e >= 2) ? '<button class="btn grande" onclick="empezarJuego()">Jugamos</button>' : '<p class="mu">Presenta alguna palabra para poder jugar con ella.</p>'}
   <p class="mu">Toca una palabra para presentarla a la clase.</p>
   <div class="palabras">${lista.map(p => `<button class="pal" onclick="abrirPalabra('${p.id}')"><img src="${esc(imgPal(p))}" alt="" loading="lazy">

@@ -25,7 +25,7 @@ function hoyCola(fichas, pr, titulo) {
 }
 function hoyEntrar() {
   const pr = MODO_DOCENTE ? null : perfilAct(), pal = pr ? pr.pal : {}, dia = hoy();
-  const muestra = MODO_DOCENTE ? palabrasSemana(SEMANA_ACT) : null; /* H9: 2 + 1 + 2 de la semana elegida; no lee ni guarda nada */
+  const muestra = MODO_DOCENTE ? palabrasSemana(semanaVista()) : null; /* H9: 2 + 1 + 2 de la semana elegida; no lee ni guarda nada */
   if (HOY.parte === 'preg') {
     if (!hoyPreguntaEnc(EST.ajustes.preg, MODO_DOCENTE ? palMuro() : pal)) return hoyAvanzar();
     go('hoyPreg');

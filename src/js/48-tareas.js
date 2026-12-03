@@ -8,7 +8,7 @@ const CON_RESPUESTA = { sentido: true, ejemplo: true, elige: true, gesto: true, 
 const VAL_TXT = { todos: 'Casi todos', mitad: 'La mitad', pocos: 'Pocos' };
 
 /** Palabras con las que se puede jugar: las ya presentadas (en Modo Docente, todas las de la semana). */
-function palabrasJugables(pr) { return palabrasSemana(SEMANA_ACT).filter(p => MODO_DOCENTE || estadoPal(pr, p.id).e >= 2); }
+function palabrasJugables(pr) { return palabrasSemana(semanaVista()).filter(p => MODO_DOCENTE || estadoPal(pr, p.id).e >= 2); }
 /** Fichas que cuentan como presentadas (T2): las del perfil; en Modo Docente, todas. */
 const fichasPresentadas = pr => PALABRAS.filter(p => MODO_DOCENTE || estadoPal(pr, p.id).e >= 2);
 /* En Modo Docente no se guarda nada: las tareas ya enseñadas se recuerdan solo en memoria para que «Otra vez» cambie de tarea y de frase,

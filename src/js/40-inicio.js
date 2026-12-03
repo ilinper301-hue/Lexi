@@ -53,8 +53,8 @@ SC.casa = function () {
   return `<main class="casa infantil">${cabeceraCasa(p)}
   <div class="casa-cols"><div class="col-i">
     <div class="greet">${mascota(132)}<div><h1 class="hi">${saludo}</h1><p>${frase}</p></div></div>
-    ${tarjeta(' hero', 'play', hecha ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()', hecha ? 'Ya la hemos hecho' : `Seguimos con la semana ${SEMANA_ACT}`)}</div>
-  <div class="col-d"><div class="home-grid">${tarjeta('', 'book', `Palabras de la semana ${SEMANA_ACT}`, "go('semana')", 'Descubre las palabras nuevas')}${tarjeta('', 'sprout', tituloMuro(), 'abrirMuro()', 'Tu lista de palabras')}</div>
+    ${tarjeta(' hero', 'play', hecha ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()', hecha ? 'Ya la hemos hecho' : `Seguimos con la semana ${semanaHoy()}`)}</div>
+  <div class="col-d"><div class="home-grid">${tarjeta('', 'book', `Palabras de la semana ${semanaHoy()}`, 'abrirSemana()', 'Descubre las palabras nuevas')}${tarjeta('', 'sprout', tituloMuro(), 'abrirMuro()', 'Tu lista de palabras')}</div>
     <div class="duo">${tarjeta(' sm', 'flower', tituloJardines(), "go('jardines')")}${tarjeta(' sm', 'compass', 'Explorar', "go('explorar')")}</div>
     ${MODO_DOCENTE ? '' : `<button class="cambia" onclick="go('quien')">${ico('users', 24)}${cambia}</button>`}
     <div class="crece">${escalaFila()}</div>
