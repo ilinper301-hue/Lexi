@@ -118,10 +118,11 @@ t('38. frases: 12 veces `sentido` recorre las 4 sin repetir seguidas; `ejemplo` 
   let a = reg(2), vistas = [];
   for (let i = 0; i < 12; i++) { const k = a.u.sentido | 0; vistas.push(fraseDe(FRAGIL, 'sentido', k).t); a = tareaHecha(a, 'sentido'); }
   assert.strictEqual(new Set(vistas).size, 4); vistas.forEach((v, i) => { if (i) assert.notStrictEqual(v, vistas[i - 1]); });
-  igual(vistas.slice(0, 4), FRAGIL.sentido.map(s => s.t)); igual(vistas.slice(4, 8), vistas.slice(0, 4)); /* al acabar se vuelve a empezar */
+  const d = FRAGIL.sentido.findIndex(s => s.t === vistas[0]); igual(vistas.slice(0, 4), [0, 1, 2, 3].map(i => FRAGIL.sentido[(i + d) % 4].t)); /* en el orden de la ficha, desde su arranque (T8) */
+  igual(vistas.slice(4, 8), vistas.slice(0, 4)); /* al acabar se vuelve a empezar */
   a = reg(2); vistas = [];
   for (let i = 0; i < 12; i++) { const e = fraseDe(FRAGIL, 'ejemplo', a.u.ejemplo | 0); vistas.push(e); a = tareaHecha(a, 'ejemplo'); }
-  vistas.forEach((e, i) => assert.strictEqual(e.ok, i % 2 === 0, `ejemplo ${i}: sí y no alternados`));
+  vistas.forEach((e, i) => { if (i) assert.notStrictEqual(e.ok, vistas[i - 1].ok, `ejemplo ${i}: sí y no alternados`); });
   assert.strictEqual(new Set(vistas.slice(0, 6).map(e => e.t)).size, 6); igual(vistas.slice(6).map(e => e.t), vistas.slice(0, 6).map(e => e.t));
   a = reg(3); vistas = [];
   for (let i = 0; i < 6; i++) { vistas.push(fraseDe(FRAGIL, 'acaba', a.u.acaba | 0)); a = tareaHecha(a, 'acaba'); }
@@ -129,6 +130,9 @@ t('38. frases: 12 veces `sentido` recorre las 4 sin repetir seguidas; `ejemplo` 
   assert.strictEqual(fraseDe(FRAGIL, 'habla', 5), FRAGIL.habla);
   /* sin valorar también avanza la cuenta (R7, T7): la siguiente vez sale otra frase */
   const sin = tareaHecha(reg(2), 'sentido'); assert.notStrictEqual(fraseDe(FRAGIL, 'sentido', sin.u.sentido), fraseDe(FRAGIL, 'sentido', 0));
+  /* T8 · la primera vez no siempre es «sí»: en `sentido` y en `ejemplo` hay palabras que empiezan por «no» */
+  const primeras = t => A.PALABRAS.map(p => fraseDe(p, t, 0).ok);
+  for (const t of ['sentido', 'ejemplo']) { const pr = primeras(t), no = pr.filter(x => !x).length; assert.ok(no >= pr.length / 3 && no <= pr.length * 2 / 3, `${t}: empiezan por «no» ${no} de ${pr.length}`); }
   /* y con todas las fichas de verdad */
   for (const p of A.PALABRAS) { assert.strictEqual(new Set([0, 1, 2, 3].map(k => fraseDe(p, 'sentido', k).t)).size, 4); assert.strictEqual(new Set([0, 1, 2, 3, 4, 5].map(k => fraseDe(p, 'ejemplo', k).t)).size, 6); }
 });

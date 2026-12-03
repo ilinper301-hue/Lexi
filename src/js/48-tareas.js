@@ -15,6 +15,9 @@ const fichasPresentadas = pr => PALABRAS.filter(p => MODO_DOCENTE || estadoPal(p
    y cada palabra se trata como si estuviera en «La usamos» (alterna entender y usar) para que se vean todas las tareas. */
 let DOC_REG = {};
 const registroJuego = (pr, id) => (MODO_DOCENTE ? DOC_REG[id] || { ...palabraNueva(), e: 4 } : estadoPal(pr, id));
+/* T8 · En Modo Docente cada palabra empieza en un punto al azar de sus frases (solo en memoria): si no, al recargar saldría siempre la misma. */
+const DOC_DESF = {};
+const desfDocente = id => (MODO_DOCENTE ? (DOC_DESF[id] ??= Math.floor(Math.random() * 12)) : 0);
 /** Solo en Modo Docente: recuerda en memoria que esta tarea ya salió (no guarda nada). */
 function anotarDocente(id, tarea) { if (MODO_DOCENTE) DOC_REG[id] = tareaHecha(registroJuego(null, id), tarea); }
 /** Monta la cola: las palabras con menos valoraciones primero; cada una con la tarea y la frase que tocan (reglas T1-T7 de 32-eleccion.js)
@@ -44,12 +47,12 @@ function juegoSeguirOtro() { JUEGO.otro = ''; JUEGO.i++; pintar(); window.scroll
 function tareaHTML(q, p) {
   const pal = `<p class="pal-ch">${esc(p.palabra)}</p>`;
   if (q.t === 'sentido') {
-    const s = fraseDe(p, 'sentido', q.k);
+    const s = fraseDe(p, 'sentido', q.k + desfDocente(q.id));
     return { cuerpo: `${pal}<p class="gr">${esc(s.t)}</p><p class="mu gr-p">Pulgar arriba o abajo</p>`,
       res: `<div class="veredicto ${s.ok ? 'si' : 'no'}"><b>${s.ok ? '👍 Sí tiene sentido' : '👎 No tiene sentido'}</b><span>${esc(s.por)}</span></div>` };
   }
   if (q.t === 'ejemplo') {
-    const e = fraseDe(p, 'ejemplo', q.k);
+    const e = fraseDe(p, 'ejemplo', q.k + desfDocente(q.id));
     /* `pregunta` (opcional en la ficha): para enlaces, nombres, parejas… Si falta, la de siempre */
     const preg = p.pregunta || `¿Es un ejemplo de «${p.palabra}»?`;
     return { cuerpo: `<p class="pal-ch">${esc(preg)}</p><p class="gr">${esc(e.t)}</p><p class="mu gr-p">Pulgar arriba o abajo</p>`,

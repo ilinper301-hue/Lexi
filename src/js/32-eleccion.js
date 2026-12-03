@@ -44,14 +44,16 @@ function elegirTarea(a, p, dia, op = {}) {
 }
 
 /** T7 · Frase que sale la vez número `k` (k = veces que ya se ha hecho esa tarea con la palabra; al acabar la lista se vuelve a empezar).
-    `sentido` y `acaba`, en el orden de la ficha; `ejemplo`, un sí y un no alternados; `habla`, su única pregunta. */
+    `sentido` y `acaba`, en el orden de la ficha; `ejemplo`, un sí y un no alternados; `habla`, su única pregunta.
+    T8 · En `sentido` y `ejemplo` cada palabra empieza por un sitio propio (`arranque`): así la primera vez no es siempre «sí». */
+const arranque = p => [...String(p.id)].reduce((s, c) => s + c.charCodeAt(0), 0) % 2;
 function fraseDe(p, tarea, k) {
   k = Math.max(0, k | 0);
-  if (tarea === 'sentido') return p.sentido[k % p.sentido.length];
+  if (tarea === 'sentido') return p.sentido[(k + arranque(p)) % p.sentido.length];
   if (tarea === 'acaba') return p.acaba[k % p.acaba.length];
   if (tarea === 'ejemplo') {
-    const lista = p.ejemplos.filter(x => x.ok === (k % 2 === 0));
-    return lista.length ? lista[Math.floor(k / 2) % lista.length] : p.ejemplos[k % p.ejemplos.length];
+    const j = k + arranque(p), lista = p.ejemplos.filter(x => x.ok === (j % 2 === 0));
+    return lista.length ? lista[Math.floor(j / 2) % lista.length] : p.ejemplos[j % p.ejemplos.length];
   }
   return p.habla;
 }

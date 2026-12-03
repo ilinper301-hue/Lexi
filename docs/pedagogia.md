@@ -159,6 +159,9 @@ Cajas por días, como en Calculi. Pensado para el colegio: si pasan semanas sin 
   `ejemplo` alternando un sí y un no (6); `acaba` (2). La cuenta avanza al salir de la tarea, se
   valore o no: nunca sale la misma frase dos veces seguidas. `habla` tiene una sola pregunta, pero por
   T3 nunca se hace dos veces seguidas.
+- **T8.** En `sentido` y `ejemplo` cada palabra empieza por un sitio propio de su lista (unas por un
+  «sí», otras por un «no»), para que la primera vez la respuesta no sea siempre «sí». Desde ahí sigue
+  T7. En Modo Docente el punto de partida es al azar en cada visita.
 
 ## 6. Ficha de palabra (formato de datos)
 
