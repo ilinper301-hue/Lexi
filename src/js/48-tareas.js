@@ -6,6 +6,7 @@ const NJUEGO = 2;
 const TAREA_ROT = { sentido: '¿Tiene sentido?', ejemplo: '¿Es o no es?', elige: '¿Qué palabra va?', gesto: 'Haz el gesto', acaba: 'Acaba la frase', relaciona: 'Se parece a…', habla: 'Cuéntaselo a tu compañero' };
 const CON_RESPUESTA = { sentido: true, ejemplo: true, elige: true, gesto: true, relaciona: true, acaba: false, habla: false };
 const VAL_TXT = { todos: 'Casi todos', mitad: 'La mitad', pocos: 'Pocos' };
+const VAL_FAM = { todos: 'Lo sabe', mitad: 'A medias', pocos: 'Todavía no' };
 
 /** Palabras con las que se puede jugar: las ya presentadas (en Modo Docente, todas las de la semana). */
 function palabrasJugables(pr) { return palabrasSemana(semanaVista()).filter(p => MODO_DOCENTE || estadoPal(pr, p.id).e >= 2); }
@@ -62,7 +63,7 @@ function tareaHTML(q, p) {
     const otras = (q.otras ? q.otras.map(palabraPorId) : distractoresElige(p, fichasPresentadas(MODO_DOCENTE ? null : perfilAct()), q.k)), a = otras[0] || p, b = otras[1] || p;
     const op = [p, a, b], r = q.k % 3, orden = [op[r], op[(r + 1) % 3], op[(r + 2) % 3]];
     const html = orden.map((x, j) => `<div class="opc${q.rev && x.id === p.id ? ' on' : ''}"><i>${j + 1}</i><span>${esc(x.palabra)}</span></div>`).join('');
-    return { cuerpo: `<img class="esc-img" src="${esc(imgPal(p))}" alt=""><p class="mu gr-p">Dedos: 1, 2 o 3</p><div class="opcs">${html}</div>`,
+    return { cuerpo: `<img class="esc-img" src="${esc(imgPal(p))}" alt="${esc(PISTAS_IMAGEN[p.id] || '')}"><p class="mu gr-p">Dedos: 1, 2 o 3</p><div class="opcs">${html}</div>`,
       res: `<div class="veredicto si"><b>La palabra es «${esc(p.palabra)}»</b></div>` };
   }
   if (q.t === 'gesto' && q.forma === 2) { /* G5: sin palabra ni imagen hasta «Ver la respuesta» */
@@ -77,7 +78,7 @@ function tareaHTML(q, p) {
     const r = q.rel || preguntaRelaciona(p, fichasPresentadas(MODO_DOCENTE ? null : perfilAct()), q.k); if (!r) return { cuerpo: pal, res: '' };
     const par = r.tipo === 'parecida', mayus = p.palabra.charAt(0).toUpperCase() + p.palabra.slice(1);
     const pregunta = par ? `¿Cómo decimos <b>${esc(r.q)}</b> con una palabra nuestra?` : `¿Qué palabra nuestra es lo contrario de <b>${esc(r.q)}</b>?`;
-    const img = `<img class="esc-img" src="${esc(imgPal(p))}" alt="">`;
+    const img = `<img class="esc-img" src="${esc(imgPal(p))}" alt="${q.rev ? '' : esc(PISTAS_IMAGEN[p.id] || '')}">`;
     return { cuerpo: `<p class="nota-g">${par ? 'Se parece a…' : 'Lo contrario de…'}</p><p class="gr">${pregunta}</p><p class="mu gr-p">Piensa, haz su gesto en silencio… y a la de tres la decimos</p>${q.pista && !q.rev ? img : ''}`,
       res: `<div class="veredicto si"><b>${esc(mayus)} ${par ? 'se parece a' : 'es lo contrario de'} ${esc(r.q)}</b>${r.tambien && r.tambien.length ? `<span>También vale: ${r.tambien.map(x => '«' + esc(x) + '»').join(', ')}</span>` : ''}</div>${img}<p class="gr">¿Quién dice una frase con «${esc(p.palabra)}»?</p>` };
   }
@@ -97,9 +98,12 @@ SC.juego = function () {
   const q = j.cola[j.i], p = palabraPorId(q.id), t = tareaHTML(q, p);
   const pts = j.cola.map((_, k) => `<i class="${k === j.i ? 'on' : k < j.i ? 'hecho' : ''}"></i>`).join('');
   const valorar = !CON_RESPUESTA[q.t] || q.rev;
+  const familia = !MODO_DOCENTE && perfilAct()?.t === 'fam';
+  const etiquetas = familia ? VAL_FAM : VAL_TXT;
   return `<main class="pantalla infantil ancha pres"><p class="rotulo">${j.hoy || 'Jugamos'} · ${j.i + 1} de ${j.cola.length} · ${q.t === 'gesto' && q.forma === 2 ? '¿Qué palabra es?' : q.t === 'relaciona' && q.rel && q.rel.tipo === 'contraria' ? 'Lo contrario de…' : TAREA_ROT[q.t]}</p>
   <div class="cuerpo">${t.cuerpo}${q.rev ? t.res : ''}</div><div class="pts" aria-hidden="true">${pts}</div>
-  ${valorar ? `<p class="mu gr-p" style="text-align:center;margin:0">¿Cuántos lo han hecho bien?</p><div class="vals">${Object.keys(VAL_TXT).map(v => `<button class="btn" onclick="juegoValorar('${v}')">${VAL_TXT[v]}</button>`).join('')}</div>
+  ${familia && !q.rev ? '<p class="mu gr-p">Si acompañas, deja unos segundos para pensar. Si le cuesta, ofrece una pista y deja que lo intente de nuevo.</p>' : ''}
+  ${valorar ? `<p class="mu gr-p" style="text-align:center;margin:0">${familia ? '¿Cómo le ha ido?' : '¿Cuántos lo han hecho bien?'}</p><div class="vals">${Object.keys(etiquetas).map(v => `<button class="btn" onclick="juegoValorar('${v}')">${etiquetas[v]}</button>`).join('')}</div>
   <button class="btn sec" onclick="juegoValorar('')">Seguir sin valorar</button>`
     : `${q.t === 'relaciona' && !q.pista ? '<button class="btn sec" onclick="juegoPista()">Una pista</button>' : ''}<button class="btn grande" onclick="juegoRevelar()">Ver la respuesta</button>`}
   ${j.hoy ? '<button class="btn sec" onclick="hoyAvanzar()">Saltar esta parte</button>' : ''}</main>`;

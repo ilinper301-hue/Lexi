@@ -247,7 +247,7 @@ t('74. `relaciona` es tarea de usar: cuenta como día bueno de usar (E3) y «poc
   a = valorar(a, 'relaciona', 'todos', d(30)); assert.strictEqual(a.e, 4, 'dos días buenos de usar: sube');
   a = valorar(a, 'relaciona', 'pocos', d(40)); assert.strictEqual(a.e, 3, 'pocos en La usamos baja un paso');
 });
-t('el listado PAQUETE_1 es el de las 60 palabras de 1.º de docs/', () => {
+t('el listado PAQUETE_1 coincide con las 180 palabras de 1.º de docs/', () => {
   const { leerDocs } = require('../tools/validar-docs.js'), doc = leerDocs(path.resolve(__dirname, '..', 'docs')).todas.filter(p => p.curso === 1).map(p => sinT(p.palabra));
   igual([...A.PAQUETE_1].sort(), doc.sort());
 });

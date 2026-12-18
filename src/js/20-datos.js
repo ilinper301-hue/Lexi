@@ -221,7 +221,16 @@ const PIN_OK = p => /^\d{4}$/.test(p || '');
 /** H3 · Ajuste del tutor «Palabras nuevas por sesión» (1 o 2). Se guarda también en Modo Docente. */
 function fijarNuevas(n) { if (EST.bloq) return false; n = n === 1 ? 1 : 2; if (EST.ajustes.nuevas !== n) { EST.ajustes.nuevas = n; marcarAjustes(); } return guardarAjustes(); }
 /** H7 · Se ha terminado una sesión «Hoy»: se apunta el día. En Modo Docente no guarda nada. */
-function terminarSesionHoy() { const p = perfilAct(); if (MODO_DOCENTE || !p || EST.bloq) return false; p.ses = hoy(); if (typeof jardinRegistrar === 'function') jardinRegistrar(p); tocar(p); const ok = guardar(); if (ok && typeof syncYa === 'function') syncYa(); return ok; } /* SI3: al cerrar «Hoy» se sincroniza al momento */
+function terminarSesionHoy(completa = true) {
+  const p = perfilAct();
+  if (MODO_DOCENTE || !p || EST.bloq) return false;
+  if (completa) p.ses = hoy();
+  if (typeof jardinRegistrar === 'function') jardinRegistrar(p);
+  tocar(p);
+  const ok = guardar();
+  if (ok && typeof syncYa === 'function') syncYa(); /* SI3: al cerrar «Hoy» se sincroniza al momento */
+  return ok;
+}
 function fijarPin(pin) { if (!PIN_OK(pin) || EST.bloq) return false; if (EST.ajustes.pin !== pin) { EST.ajustes.pin = pin; marcarAjustes(); } guardarAjustes(); return true; }
 
 /* ===== Copia de seguridad ===== */

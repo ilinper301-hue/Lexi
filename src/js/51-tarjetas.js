@@ -20,7 +20,7 @@ SC.tarj = function () {
   if (!sem.includes(TARJ.s) && !(TARJ.s === 0 && hay)) TARJ.s = sem[0] || 0;
   const l = palabrasTarjetas(TARJ.s, pr && pr.pal), b = (v, t, f) => `<button class="btn${v ? '' : ' sec'}" onclick="${f};pintar()" aria-pressed="${!!v}">${t}</button>`;
   return `<main class="pantalla tutor"><h1 class="h-t hoja-ctl">Imprimir tarjetas</h1>
-  <div class="tarjeta hoja-ctl"><b>Semana</b><div class="dos">${sem.map(s => b(s === TARJ.s, s, `TARJ.s=${s}`)).join('')}${hay ? b(TARJ.s === 0, 'Todas las presentadas', 'TARJ.s=0') : ''}</div>
+  <div class="tarjeta hoja-ctl"><label for="tarjetas-semana">Semana</label><select class="campo" id="tarjetas-semana" onchange="TARJ.s=Number(this.value);pintar();$('#tarjetas-semana').focus()">${opcionesSemana(sem, TARJ.s)}${hay ? `<option value="0"${TARJ.s === 0 ? ' selected' : ''}>Todas las presentadas</option>` : ''}</select>
   <b>Tamaño</b><div class="dos">${b(TARJ.tam === 'g', 'Grandes', "TARJ.tam='g'")}${b(TARJ.tam === 'p', 'Pequeñas', "TARJ.tam='p'")}</div>
   <p class="mu pq">${TARJ.tam === 'g' ? 'Una por hoja, A4 apaisado: imagen, palabra y explicación.' : 'Seis por hoja para recortar: imagen y palabra.'} Sin datos de la clase: valen de un año para otro.</p>
   <button class="btn" onclick="window.print()" ${l.length ? '' : 'disabled'}>Imprimir o guardar en PDF</button></div>

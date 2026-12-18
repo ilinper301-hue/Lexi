@@ -38,7 +38,15 @@ for (const [sem, lista] of Object.entries(porSemana)) {
 }
 const ids = Object.values(porSemana).flat().map(p => p.id);
 ok(new Set(ids).size === ids.length, 'ids repetidos');
-ok(ids.length > 0, 'no hay palabras');
+ok(ids.length === 180 && Object.keys(porSemana).length === 30, '1.º debe publicar 180 palabras repartidas en 30 semanas');
+const pistas = new Function(fs.readFileSync(path.join(R, 'src/js/06-pistas-imagen.js'), 'utf8') + '\nreturn PISTAS_IMAGEN;')();
+ok(Object.keys(pistas).length === ids.length, 'debe haber una pista por ilustración');
+const normal = texto => texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+for (const p of Object.values(porSemana).flat()) {
+  const pista = pistas[p.id] || '';
+  ok(pista.length > 0, p.id + ': falta la pista de la ilustración');
+  ok(!(` ${normal(pista).replace(/[^a-z ]/g, ' ')} `).includes(` ${normal(p.palabra)} `), p.id + ': la pista revela la palabra');
+}
 
 // 4. El comprobador de verdad detecta fallos
 const mala = JSON.parse(JSON.stringify(Object.values(porSemana)[0][0]));

@@ -10,18 +10,57 @@ function semanaEnCurso(pr) {
 }
 const semanaHoy = () => semanaEnCurso(MODO_DOCENTE ? null : perfilAct());
 const semanaVista = () => SEMANA_VER || semanaHoy();
-function verSemana(d) { SEMANA_VER = Math.min(ultimaSemana(), Math.max(1, semanaVista() + d)); pintar(); window.scrollTo(0, 0); }
+function verSemana(n, control) {
+  SEMANA_VER = Math.min(ultimaSemana(), Math.max(1, Number(n)));
+  pintar();
+  const destino = $(control);
+  (destino && !destino.disabled ? destino : $('#selector-semana')).focus();
+  window.scrollTo(0, 0);
+}
 function abrirSemana() { SEMANA_VER = 0; go('semana'); }
 let PRES = { id: '', i: 0 };
 const PRES_PASOS = 9;
 /** Las palabras de una semana, en el orden de docs/semana-NN.md (campo `orden`). */
 const palabrasSemana = n => PALABRAS.filter(p => p.semana === n).sort((x, y) => lugarPaquete(x) - lugarPaquete(y));
 const imgPal = p => 'img/palabras/' + p.escena.img;
+const opcionesSemana = (semanas, seleccionada) => semanas.map(n =>
+  `<option value="${n}"${n === seleccionada ? ' selected' : ''}>Semana ${n}</option>`).join('');
+const CACHE_ILUSTRACIONES = 'lexi-pwa-ilustraciones';
+
+async function prepararSemanaSinRed(n) {
+  const boton = $('#preparar-semana'), aviso = $('#estado-semana');
+  if (!boton || boton.getAttribute('aria-disabled') === 'true') return;
+  boton.setAttribute('aria-disabled', 'true');
+  aviso.textContent = 'Guardando las ilustraciones…';
+  try {
+    if (!navigator.serviceWorker || !navigator.serviceWorker.controller || !window.caches) {
+      aviso.textContent = 'Abre Lexi con conexión para activar el uso sin red y vuelve a intentarlo.';
+      return;
+    }
+    const cache = await caches.open(CACHE_ILUSTRACIONES);
+    await Promise.all(palabrasSemana(n).map(async p => {
+      const url = imgPal(p);
+      if (await cache.match(url)) return;
+      const respuesta = await fetch(url);
+      if (!respuesta.ok || !/^image\//i.test(respuesta.headers.get('Content-Type') || '')) throw new Error(url);
+      await cache.put(url, respuesta);
+    }));
+    aviso.textContent = `Semana ${n} lista sin conexión. Se han guardado sus seis ilustraciones.`;
+  } catch {
+    aviso.textContent = 'No se han podido guardar todas las ilustraciones. Vuelve a intentarlo con conexión.';
+  } finally {
+    boton.removeAttribute('aria-disabled');
+  }
+}
 
 SC.semana = function () {
   const pr = MODO_DOCENTE ? null : perfilAct(), n = semanaVista(), lista = palabrasSemana(n);
   setTimeout(() => lista.forEach(p => { const im = new Image(); im.src = imgPal(p); }), 0); /* el service worker las guarda para usarlas sin conexión */
-  return `<main class="pantalla infantil ancha"><div class="sem-nav"><button class="btn sec" onclick="verSemana(-1)" aria-label="Semana anterior"${n <= 1 ? ' disabled' : ''}>‹</button><h1 class="h-pant">Semana ${n}</h1><button class="btn sec" onclick="verSemana(1)" aria-label="Semana siguiente"${n >= ultimaSemana() ? ' disabled' : ''}>›</button></div>
+  const opciones = opcionesSemana(semanasConFicha(), n);
+  return `<main class="pantalla infantil ancha"><div class="sem-nav"><button id="sem-anterior" class="btn sec" onclick="verSemana(${n - 1}, '#sem-anterior')" aria-label="Semana anterior"${n <= 1 ? ' disabled' : ''}>‹</button><h1 class="h-pant">Semana ${n}</h1><button id="sem-siguiente" class="btn sec" onclick="verSemana(${n + 1}, '#sem-siguiente')" aria-label="Semana siguiente"${n >= ultimaSemana() ? ' disabled' : ''}>›</button></div>
+  <div class="sem-herramientas"><select id="selector-semana" class="campo" aria-label="Ir a otra semana" onchange="verSemana(this.value, '#selector-semana')">${opciones}</select>
+  <button id="preparar-semana" class="btn sec" onclick="prepararSemanaSinRed(${n})">Preparar sin conexión</button></div>
+  <p id="estado-semana" class="mu estado-semana" role="status"></p>
   ${lista.some(x => MODO_DOCENTE || estadoPal(pr, x.id).e >= 2) ? '<button class="btn grande" onclick="empezarJuego()">Jugamos</button>' : '<p class="mu">Presenta alguna palabra para poder jugar con ella.</p>'}
   <p class="mu">Toca una palabra para presentarla a la clase.</p>
   <div class="palabras">${lista.map(p => `<button class="pal" onclick="abrirPalabra('${p.id}')"><img src="${esc(imgPal(p))}" alt="" loading="lazy">

@@ -50,10 +50,12 @@ SC.casa = function () {
   const saludo = MODO_DOCENTE ? '¡Modo Docente!' : `¡Hola, ${esc(p.n)}!`;
   const frase = MODO_DOCENTE ? 'Todo abierto y sin guardar' : '¿Aprendemos palabras?';
   const hecha = p && p.ses === hoy(), cambia = p && p.t === 'doc' ? 'Cambiar de clase' : 'Cambiar de niño';
+  const repaso = p && p.t === 'doc' ? pendientes(p.pal, hoy(), [], Infinity).length : 0;
   return `<main class="casa infantil">${cabeceraCasa(p)}
   <div class="casa-cols"><div class="col-i">
     <div class="greet">${mascota(132)}<div><h1 class="hi">${saludo}</h1><p>${frase}</p></div></div>
-    ${tarjeta(' hero', 'play', hecha ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()', hecha ? 'Ya la hemos hecho' : `Seguimos con la semana ${semanaHoy()}`)}</div>
+    ${tarjeta(' hero', 'play', hecha ? 'Hoy · hecha' : 'Hoy', 'empezarHoy()', hecha ? 'Ya la hemos hecho' : `Seguimos con la semana ${semanaHoy()}`)}
+    ${p && p.t === 'doc' ? `<div class="repaso-inicio"><span class="mu">${repaso === 1 ? '1 palabra pendiente de repaso' : `${repaso} palabras pendientes de repaso`}</span>${repaso ? '<button class="btn sec" onclick="empezarHoy(true)">Hoy, solo repaso</button>' : ''}</div>` : ''}</div>
   <div class="col-d"><div class="home-grid">${tarjeta('', 'book', `Palabras de la semana ${semanaHoy()}`, 'abrirSemana()', 'Descubre las palabras nuevas')}${tarjeta('', 'sprout', tituloMuro(), 'abrirMuro()', 'Tu lista de palabras')}</div>
     <div class="duo">${tarjeta(' sm', 'flower', tituloJardines(), "go('jardines')")}${tarjeta(' sm', 'compass', 'Explorar', "go('explorar')")}</div>
     ${MODO_DOCENTE ? '' : `<button class="cambia" onclick="go('quien')">${ico('users', 24)}${cambia}</button>`}

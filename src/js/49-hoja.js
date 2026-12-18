@@ -15,7 +15,7 @@ function hojaFamilias(semana, conImg = true, palabras = PALABRAS) {
 SC.hoja = function () {
   const sem = semanasConFicha(); if (!sem.includes(HOJA.s)) HOJA.s = sem[0] || 0;
   return `<main class="pantalla tutor"><h1 class="h-t hoja-ctl">Hoja para las familias</h1>
-  <div class="tarjeta hoja-ctl"><b>Semana</b><div class="dos">${sem.map(s => `<button class="btn${s === HOJA.s ? '' : ' sec'}" onclick="HOJA.s=${s};pintar()" aria-pressed="${s === HOJA.s}">${s}</button>`).join('')}</div>
+  <div class="tarjeta hoja-ctl"><label for="hoja-semana">Semana</label><select class="campo" id="hoja-semana" onchange="HOJA.s=Number(this.value);pintar();$('#hoja-semana').focus()">${opcionesSemana(sem, HOJA.s)}</select>
   <button class="btn${HOJA.img ? ' sec' : ''}" id="hoja-sin" onclick="HOJA.img=!HOJA.img;pintar()" aria-pressed="${!HOJA.img}">Sin imágenes (gasta menos tinta)</button>
   <button class="btn" onclick="window.print()">Imprimir o guardar en PDF</button>
   <p class="mu pq">Se envía por el canal del centro: Lexi no envía nada. No lleva notas ni nombres.</p></div>

@@ -5,18 +5,24 @@
 let HOY = null;
 const PARTES_HOY = ['preg', 'rec', 'nueva', 'jug', 'cierre']; /* «preg» = ¿alguien ha encontrado alguna de nuestras palabras? (EN1); se salta si no hay palabras o está apagada */
 
-function empezarHoy() {
+function empezarHoy(soloRepaso = false) {
   const pr = MODO_DOCENTE ? null : perfilAct(), e0 = {}; /* paso de cada palabra al empezar: así el cierre sabe cuáles han subido (H5) */
+  if (soloRepaso && (!pr || pr.t !== 'doc' || !recordamosHoy(pr.pal, hoy()).length)) return;
   if (pr) Object.keys(pr.pal).forEach(id => { e0[id] = pr.pal[id].e; });
-  HOY = { parte: '', rec: [], nuevas: [], sube: [], e0, j: 0 }; hoyAvanzar();
+  HOY = { parte: '', rec: [], nuevas: [], sube: [], e0, j: 0, soloRepaso }; hoyAvanzar();
 }
 function hoyAvanzar() {
   if (!HOY) return go('casa');
-  const sig = PARTES_HOY[PARTES_HOY.indexOf(HOY.parte) + 1];
+  const partes = HOY.soloRepaso ? ['rec', 'cierre'] : PARTES_HOY;
+  const sig = partes[partes.indexOf(HOY.parte) + 1];
   if (!sig) return hoyTerminar();
   HOY.parte = sig; hoyEntrar();
 }
-function hoyTerminar() { terminarSesionHoy(); HOY = null; go('casa'); toast('Sesión terminada'); }
+function hoyTerminar() {
+  const repaso = HOY && HOY.soloRepaso;
+  terminarSesionHoy(!repaso); HOY = null; go('casa');
+  toast(repaso ? 'Repaso terminado' : 'Sesión terminada');
+}
 function hoyCola(fichas, pr, titulo) {
   const cola = colaTareas(fichas, id => registroJuego(pr, id), fichasPresentadas(pr), hoy());
   if (!cola.length) return false;

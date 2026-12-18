@@ -1,5 +1,11 @@
 # Plan de ejecución · Lexi
 
+## 1.º en la app
+
+- [x] Las 30 semanas de 1.º están disponibles en «Hoy», «Palabras de la semana», «Explorar» y las hojas del tutor.
+- [x] «Palabras de la semana» permite saltar a una semana y preparar sus ilustraciones sin conexión. El selector y las flechas conservan el foco al navegar.
+- [x] «Hoy, solo repaso» muestra y trabaja palabras pendientes sin marcar la sesión completa del día. Familias tiene indicaciones para quien acompaña y sus propias etiquetas de valoración. Las imágenes que actúan como pistas tienen una descripción para lectores de pantalla.
+
 Si Iván escribe «Continúa», sigue por el primer paso sin marcar. Antes de cada tarea: una línea con
 modelo + esfuerzo + motivo.
 

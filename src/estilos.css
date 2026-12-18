@@ -98,6 +98,11 @@ body{font-family:var(--fi);-webkit-text-size-adjust:100%}
 /* ===== Palabras de la semana y presentación ===== */
 .pantalla.ancha{max-width:1100px}
 .sem-nav{display:flex;align-items:center;justify-content:center;gap:12px}.sem-nav .h-pant{margin:0}.sem-nav .btn{min-width:56px}
+.sem-herramientas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px}
+.sem-herramientas .campo{width:auto;min-height:44px}
+.sem-herramientas [aria-disabled=true]{opacity:.65}
+.estado-semana:empty{margin:0}
+.repaso-inicio{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
 .palabras{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
 .pal{display:flex;flex-direction:column;gap:8px;padding:8px;border-radius:18px;border:2px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer;text-align:left;box-shadow:var(--sh)}
 .pal:active{border-color:var(--aci)}
